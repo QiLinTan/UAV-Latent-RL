@@ -26,7 +26,7 @@ def main():
    for seed in range(a.count):
     obs,info=env.reset(seed=seed);b=env.base_env
     if info['density_stage']!=stage or info['start_curriculum_source']!='original':raise RuntimeError('wrong validation setup')
-    init={'position':b.pos[0].tolist(),'quaternion':b.quat[0].tolist(),'target':np.asarray(b.TARGET_POS).tolist(),'geometry_sha256':info['geometry_sha256'],'map_pool_index':info['map_pool_index']}
+    init={'position':b.pos[0].tolist(),'quaternion':b.quat[0].tolist(),'physical_state20':np.asarray(b._getDroneStateVector(0)).tolist(),'target':np.asarray(b.TARGET_POS).tolist(),'geometry_sha256':info['geometry_sha256'],'map_pool_index':info['map_pool_index']}
     prior=np.asarray(b.pos[0]).copy();path=0.;clear=[];start=time.perf_counter();reason='running';n=0;lower_ticks=0
     while reason=='running' and n<600:
      if a.kind=='a1':act=agent.action(obs)
