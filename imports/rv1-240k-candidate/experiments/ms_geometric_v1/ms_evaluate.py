@@ -27,18 +27,20 @@ def main():
     obs,info=env.reset(seed=seed);b=env.base_env
     if info['density_stage']!=stage or info['start_curriculum_source']!='original':raise RuntimeError('wrong validation setup')
     init={'position':b.pos[0].tolist(),'quaternion':b.quat[0].tolist(),'target':np.asarray(b.TARGET_POS).tolist(),'geometry_sha256':info['geometry_sha256'],'map_pool_index':info['map_pool_index']}
-    prior=np.asarray(b.pos[0]).copy();path=0.;clear=[];start=time.perf_counter();reason='running';n=0
+    prior=np.asarray(b.pos[0]).copy();path=0.;clear=[];start=time.perf_counter();reason='running';n=0;lower_ticks=0
     while reason=='running' and n<600:
      if a.kind=='a1':act=agent.action(obs)
      else:
       x=encoder(obs)
       if a.kind=='a2':x[268:]=0
       act=agent.action(x)
-     obs,reward,t,u,info=env.step(act);cur=np.asarray(b.pos[0]);path+=float(np.linalg.norm(cur-prior));prior=cur.copy();n+=1;reason=info['done_reason']
+     obs,reward,t,u,info=env.step(act);n+=1;reason=info['done_reason']
+     for tick in env.last_ticks:
+      cur=np.asarray(tick['position']);path+=float(np.linalg.norm(cur-prior));prior=cur.copy();lower_ticks+=1
      value=float(info['min_tree_clearance'])
      if np.isfinite(value):clear.append(value)
     if reason=='running':raise RuntimeError('unexpected evaluation horizon')
-    result={'stage':stage,'seed':seed,'initial':init,'reason':reason,'success':reason=='success','upper_steps':n,'duration_s':n/15.,'path_m':path,'min_tree_clearance_as_env_m':min(clear) if clear else None,'final_goal_distance_m':float(info['goal_distance']),'wall_s':time.perf_counter()-start}
+    result={'stage':stage,'seed':seed,'initial':init,'reason':reason,'success':reason=='success','upper_steps':n,'lower_ticks':lower_ticks,'duration_s':lower_ticks/120.,'path_m':path,'min_tree_clearance_as_env_m':min(clear) if clear else None,'final_goal_distance_m':float(info['goal_distance']),'wall_s':time.perf_counter()-start}
     results.append(result);(a.output/'results.json').write_text(json.dumps(results,indent=2));print(json.dumps(result),flush=True)
   (a.output/'summary.json').write_text(json.dumps({'protocol':protocol,'results_count':len(results),'success':sum(r['success'] for r in results),'counts_by_stage':{str(s):{reason:sum(r['stage']==s and r['reason']==reason for r in results) for reason in sorted({r['reason'] for r in results if r['stage']==s})} for s in [0,3]}},indent=2))
  finally:env.close()
