@@ -18,7 +18,7 @@ def main():
   if data['schema']!=SCHEMA or data['contract']['mode']!=('near' if a.kind=='a2' else 'near_far'):raise ValueError('incompatible checkpoint')
   agent=GeometricTD3(cfg['td3']);agent.restore(data['agent']);step=data['trainer']['step']
  pool=ForestPool(ROOT/cfg['forest_pool_path']);env=make_course_env(pool,training=False);encoder=ObservationEncoder(env.lidar.config)
- protocol={'kind':a.kind,'checkpoint_step':step,'checkpoint_sha256':hashlib.sha256(a.checkpoint.read_bytes()).hexdigest(),'split':'validation','stages':[0,3],'seeds':list(range(a.count)),'start':'original level4','deterministic':True,'limit_upper_steps':600,'pool_fingerprint':pool.fingerprint,'note':'preliminary single-seed comparison; not held-out test'}
+ protocol={'kind':a.kind,'checkpoint_step':step,'checkpoint_sha256':hashlib.sha256(a.checkpoint.read_bytes()).hexdigest(),'split':'validation','stages':[0,3],'seeds':list(range(a.count)),'start':'original level4','deterministic':True,'limit_upper_steps':2000,'pool_fingerprint':pool.fingerprint,'note':'preliminary single-seed comparison; not held-out test'}
  (a.output/'protocol.json').write_text(json.dumps(protocol,indent=2));results=[]
  try:
   for stage in [0,3]:
@@ -28,7 +28,7 @@ def main():
     if info['density_stage']!=stage or info['start_curriculum_source']!='original':raise RuntimeError('wrong validation setup')
     init={'position':b.pos[0].tolist(),'quaternion':b.quat[0].tolist(),'physical_state20':np.asarray(b._getDroneStateVector(0)).tolist(),'target':np.asarray(b.TARGET_POS).tolist(),'geometry_sha256':info['geometry_sha256'],'map_pool_index':info['map_pool_index']}
     prior=np.asarray(b.pos[0]).copy();path=0.;clear=[];start=time.perf_counter();reason='running';n=0;lower_ticks=0
-    while reason=='running' and n<600:
+    while reason=='running' and n<2000:
      if a.kind=='a1':act=agent.action(obs)
      else:
       x=encoder(obs)
