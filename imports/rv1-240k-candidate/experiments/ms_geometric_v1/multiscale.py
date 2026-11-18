@@ -46,12 +46,12 @@ class Encoder:
         if np.any(h & ~s): raise ValueError('hit on unscanned ray')
         if np.any(s & ~h & (np.abs(r-self.c.max_range)>1e-5)): raise ValueError('scanned no-hit must be max range')
         if np.any(~np.isfinite(d)) or np.any(np.abs(np.linalg.norm(d,axis=1)-1)>1e-5): raise ValueError('unit directions required')
-        if np.any(s & (~np.isfinite(r) | (r<c.start_range) | (r>c.max_range+1e-5))): raise ValueError('invalid scanned range')
+        if np.any(s & (~np.isfinite(r) | (r<c.start_range-1e-7) | (r>c.max_range+1e-5))): raise ValueError('invalid scanned range')
         grid=np.zeros((c.n,)*3,np.uint8); origin=np.array([0.,0.,c.origin_height]); eps=1e-10
         # DDA: positive-length traversal only, simultaneous axis ties advance together.
         for direction,dist,is_hit,valid in zip(d,r,h,s):
             if not valid: continue
-            dist=min(float(dist),c.max_range)
+            dist=max(c.start_range,min(float(dist),c.max_range))
             start=origin+direction*(c.start_range+eps)
             cell=np.floor((start+self.half)/c.voxel).astype(int)
             step=np.sign(direction).astype(int)
@@ -88,3 +88,4 @@ def rv1_directions():
     az=np.arange(128)*2*np.pi/128; el=np.linspace(-np.pi/6,np.pi/6,32)
     a,e=np.meshgrid(az,el)
     return np.stack((np.cos(e)*np.cos(a),np.cos(e)*np.sin(a),np.sin(e)),axis=-1)
+

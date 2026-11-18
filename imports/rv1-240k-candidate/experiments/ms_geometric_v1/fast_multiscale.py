@@ -8,8 +8,8 @@ class FastEncoder(Encoder):
   if np.any(h & ~s): raise ValueError('hit on unscanned ray')
   if np.any(s & ~h & (np.abs(r-c.max_range)>1e-5)): raise ValueError('scanned no-hit must be max range')
   if np.any(~np.isfinite(d)) or np.any(np.abs(np.linalg.norm(d,axis=1)-1)>1e-5): raise ValueError('unit directions required')
-  if np.any(s & (~np.isfinite(r)|(r<c.start_range)|(r>c.max_range+1e-5))): raise ValueError('invalid scanned range')
-  d=d[s]; r=np.minimum(r[s],c.max_range); h=h[s]; origin=np.array([0.,0.,c.origin_height]); eps=1e-10
+  if np.any(s & (~np.isfinite(r)|(r<c.start_range-1e-7)|(r>c.max_range+1e-5))): raise ValueError('invalid scanned range')
+  d=d[s]; r=np.clip(r[s],c.start_range,c.max_range); h=h[s]; origin=np.array([0.,0.,c.origin_height]); eps=1e-10
   cell=np.floor((origin+d*(c.start_range+eps)+self.half)/c.voxel).astype(int); step=np.sign(d).astype(int)
   boundary=-self.half+(cell+(step>0))*c.voxel
   tmax=np.full(d.shape,np.inf); td=np.full(d.shape,np.inf); nz=step!=0
