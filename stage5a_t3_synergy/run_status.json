@@ -1,0 +1,25 @@
+{
+  "ticket": "Stage5A-Tier1-T3-Seed43-240k",
+  "status": "complete",
+  "updated_at": "2026-11-26T14:24:27.651820+08:00",
+  "completed_groups": [
+    "T3-Diff-UKQP",
+    "T3-Blackbox-UKQP"
+  ],
+  "group": "T3-Blackbox-UKQP",
+  "step": 240000,
+  "checkpoint_step": 240000,
+  "random_first_1000": "efa2c792a4da9b68ec8e806b5216c3a68f7235b517fab1ea33a99638f3fab45d",
+  "total_fallbacks": 0,
+  "rolling_cpu_fallbacks_10k": 0,
+  "latest_q_abs_max": null,
+  "start_level": 4,
+  "obstacle_stage": 1,
+  "total_solver_retries": 0,
+  "evaluation_completed": 1696,
+  "evaluation_total": 1696,
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "latest_shard": "shards/t3_blackbox_ukqp_seed43_240k/240000/D4",
+  "tier2_recommendation": false
+}

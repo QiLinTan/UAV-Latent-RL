@@ -1,0 +1,132 @@
+{
+  "status": "complete",
+  "total": 1248,
+  "completed": 1248,
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "training_steps": 0,
+  "cohorts": {
+    "T3-Diff-UKQP/80000": {
+      "fixed80": {
+        "success": 31,
+        "timeout": 49
+      }
+    },
+    "T3-Diff-UKQP/120000": {
+      "fixed80": {
+        "success": 80
+      }
+    },
+    "T3-Diff-UKQP/160000": {
+      "fixed80": {
+        "success": 79,
+        "timeout": 1
+      }
+    },
+    "T3-Diff-UKQP/200000": {
+      "fixed80": {
+        "success": 80
+      },
+      "A_forest": {
+        "success": 80
+      },
+      "A_aperture": {
+        "success": 13,
+        "timeout": 11
+      },
+      "B": {
+        "success": 20
+      },
+      "C": {
+        "success": 20
+      },
+      "D1": {
+        "success": 19,
+        "collision": 1
+      },
+      "D2": {
+        "success": 11,
+        "timeout": 8,
+        "collision": 1
+      },
+      "D3": {
+        "success": 16,
+        "collision": 3,
+        "timeout": 1
+      },
+      "D4": {
+        "collision": 20
+      }
+    },
+    "T3-Diff-UKQP/240000": {
+      "fixed80": {
+        "success": 80
+      }
+    },
+    "T3-Blackbox-UKQP/80000": {
+      "fixed80": {
+        "timeout": 73,
+        "xy_bound": 6,
+        "success": 1
+      }
+    },
+    "T3-Blackbox-UKQP/120000": {
+      "fixed80": {
+        "success": 20,
+        "timeout": 51,
+        "xy_bound": 9
+      }
+    },
+    "T3-Blackbox-UKQP/160000": {
+      "fixed80": {
+        "success": 61,
+        "timeout": 16,
+        "xy_bound": 3
+      }
+    },
+    "T3-Blackbox-UKQP/200000": {
+      "fixed80": {
+        "success": 78,
+        "timeout": 2
+      },
+      "A_forest": {
+        "success": 79,
+        "timeout": 1
+      },
+      "A_aperture": {
+        "success": 20,
+        "timeout": 4
+      },
+      "B": {
+        "success": 15,
+        "timeout": 5
+      },
+      "C": {
+        "success": 18,
+        "timeout": 2
+      },
+      "D1": {
+        "success": 20
+      },
+      "D2": {
+        "timeout": 3,
+        "success": 17
+      },
+      "D3": {
+        "success": 13,
+        "collision": 4,
+        "timeout": 3
+      },
+      "D4": {
+        "success": 18,
+        "timeout": 2
+      }
+    },
+    "T3-Blackbox-UKQP/240000": {
+      "fixed80": {
+        "success": 73,
+        "timeout": 7
+      }
+    }
+  }
+}

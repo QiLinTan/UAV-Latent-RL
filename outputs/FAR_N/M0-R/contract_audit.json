@@ -1,0 +1,300 @@
+{
+  "status": "PASS",
+  "replay_independently_compatible": true,
+  "network_keys": {
+    "actor": 14,
+    "actor_target": 14,
+    "critic": 20,
+    "critic_target": 20
+  },
+  "parent_step": 240000,
+  "parent_actor_updates": 237500,
+  "parent_critic_updates": 477501,
+  "historical_replay": {
+    "0": {
+      "path": "/mnt/c/Users/admin/Documents/Codex/2026-11-15/rv1_p_long240k/run/replay0_240000.pt",
+      "sha256": "86f7426b879f15398ad9120cd39614ee2e70f36bbc82c95bc03960edbc5511f5",
+      "bytes": 127700841,
+      "main_size": 2000,
+      "main_capacity": 60000,
+      "pending": 12,
+      "fraction": 0.2,
+      "success": {
+        "10": {
+          "size": 1988,
+          "capacity": 5000
+        },
+        "20": {
+          "size": 0,
+          "capacity": 5000
+        },
+        "30": {
+          "size": 0,
+          "capacity": 5000
+        },
+        "40": {
+          "size": 0,
+          "capacity": 5000
+        }
+      },
+      "observed_example_sample_counts": {
+        "main": 13,
+        "10": 3
+      }
+    },
+    "3": {
+      "path": "/mnt/c/Users/admin/Documents/Codex/2026-11-15/rv1_p_long240k/run/replay3_240000.pt",
+      "sha256": "65985d3a9ea94a9393c1cb96a9b3b19d521b9c661fe69f78fb82a33040bf5842",
+      "bytes": 2484637673,
+      "main_size": 60000,
+      "main_capacity": 60000,
+      "pending": 254,
+      "fraction": 0.2,
+      "success": {
+        "10": {
+          "size": 5000,
+          "capacity": 5000
+        },
+        "20": {
+          "size": 5000,
+          "capacity": 5000
+        },
+        "30": {
+          "size": 5000,
+          "capacity": 5000
+        },
+        "40": {
+          "size": 5000,
+          "capacity": 5000
+        }
+      },
+      "observed_example_sample_counts": {
+        "main": 13,
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "40": 0
+      }
+    }
+  },
+  "original_optimizer": {
+    "actor": {
+      "lr": 0.0003,
+      "moments_count": 14
+    },
+    "critic": {
+      "lr": 0.0003,
+      "moments_count": 20
+    }
+  },
+  "shared_replay": [
+    {
+      "schema": "state18_accel3_axis8plus2_valid_v1",
+      "steps": 2000,
+      "stage_counts": {
+        "0": 2000
+      },
+      "outcomes": {
+        "success": 4,
+        "timeout": 1
+      },
+      "parent_sha256": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+      "model_sha256": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+      "seed": 1092,
+      "bank": "left"
+    },
+    {
+      "schema": "state18_accel3_axis8plus2_valid_v1",
+      "steps": 4000,
+      "stage_counts": {
+        "3": 1350,
+        "1": 1292,
+        "2": 1358
+      },
+      "outcomes": {
+        "success": 12
+      },
+      "parent_sha256": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+      "model_sha256": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+      "seed": 1193,
+      "bank": "right"
+    }
+  ],
+  "parent_course": {
+    "start_level": 4,
+    "parent_stage": 0,
+    "visits": {
+      "70": 6,
+      "83": 6,
+      "18": 10,
+      "2": 6,
+      "16": 10,
+      "104": 7,
+      "93": 8,
+      "81": 9,
+      "6": 8,
+      "12": 11,
+      "92": 11,
+      "25": 10,
+      "91": 6,
+      "5": 5,
+      "62": 8,
+      "31": 7,
+      "89": 11,
+      "23": 8,
+      "9": 11,
+      "121": 10,
+      "21": 4,
+      "20": 6,
+      "24": 9,
+      "110": 8,
+      "42": 10,
+      "10": 13,
+      "118": 6,
+      "82": 10,
+      "72": 8,
+      "63": 8,
+      "3": 8,
+      "107": 12,
+      "103": 9,
+      "13": 5,
+      "30": 3,
+      "43": 9,
+      "80": 9,
+      "51": 9,
+      "96": 11,
+      "22": 12,
+      "120": 12,
+      "84": 11,
+      "7": 7,
+      "0": 9,
+      "39": 5,
+      "46": 6,
+      "97": 9,
+      "108": 9,
+      "57": 8,
+      "26": 4,
+      "41": 6,
+      "54": 13,
+      "28": 12,
+      "74": 8,
+      "86": 10,
+      "4": 9,
+      "27": 7,
+      "78": 7,
+      "101": 5,
+      "34": 2,
+      "73": 14,
+      "40": 6,
+      "99": 7,
+      "98": 9,
+      "33": 7,
+      "14": 7,
+      "35": 5,
+      "55": 8,
+      "127": 8,
+      "85": 6,
+      "119": 9,
+      "66": 7,
+      "1": 9,
+      "36": 6,
+      "77": 8,
+      "60": 10,
+      "64": 5,
+      "122": 3,
+      "95": 9,
+      "32": 12,
+      "38": 7,
+      "17": 8,
+      "123": 9,
+      "102": 7,
+      "126": 8,
+      "88": 7,
+      "117": 9,
+      "67": 9,
+      "75": 8,
+      "113": 10,
+      "116": 15,
+      "71": 11,
+      "87": 6,
+      "68": 4,
+      "29": 7,
+      "52": 7,
+      "56": 4,
+      "50": 4,
+      "49": 6,
+      "115": 3,
+      "37": 9,
+      "58": 8,
+      "19": 5,
+      "53": 10,
+      "11": 7,
+      "59": 8,
+      "114": 7,
+      "100": 10,
+      "105": 4,
+      "94": 7,
+      "90": 5,
+      "106": 4,
+      "65": 6,
+      "15": 5,
+      "61": 6,
+      "124": 10,
+      "76": 3,
+      "45": 5,
+      "111": 5,
+      "48": 7,
+      "109": 7,
+      "79": 5,
+      "69": 4,
+      "44": 3,
+      "125": 4,
+      "47": 7,
+      "112": 2,
+      "8": 4
+    },
+    "draws": 967,
+    "stage_counts": [
+      49597,
+      53790,
+      52503,
+      84110
+    ]
+  },
+  "adaptive_start": {
+    "seed": 991,
+    "stage": 3,
+    "start_level": 4,
+    "global_adaptation_step": 0
+  },
+  "historical_loop": {
+    "actor_origin": "P-T 240k checkpoint",
+    "input_dim": 18,
+    "environment_replay_since_episode_start": true,
+    "sample_halves": [
+      0.5,
+      0.5
+    ],
+    "updates_per_upper_interaction": 1,
+    "cnn_frozen": false,
+    "noise": 0.05
+  },
+  "E0_loop": {
+    "sample_halves": [
+      0.5,
+      0.5
+    ],
+    "updates_per_upper_interaction": 1,
+    "cnn_frozen_through": 1000,
+    "noise": 0.05,
+    "environment_restart_seed": 991
+  },
+  "map_pool": {
+    "path": "/mnt/e/Postgraduate/Codex_documents/2026-11-02/uav-latent-rl-u-tequila-1/work/prepared-check/project/data/map_atlas/generated/ego20x10_curr_v1/manifest.json",
+    "fingerprint": "f8a871f25663cc0d6141c7cc9e42cefc1d7579b72a50a778833261a659dbdec2",
+    "counts": {
+      "train": 128,
+      "validation": 20
+    }
+  }
+}

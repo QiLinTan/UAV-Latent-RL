@@ -1,0 +1,128 @@
+{
+  "migration": {
+    "E0": {
+      "max_actor_critic_target_error": 0.0,
+      "optimizer_moments_exact": true
+    }
+  },
+  "left_size": 2000,
+  "right_size": 4000,
+  "left_success": {
+    "10": 1000,
+    "20": 0,
+    "30": 0,
+    "40": 0
+  },
+  "right_success": {
+    "10": 0,
+    "20": 1000,
+    "30": 1000,
+    "40": 1000
+  },
+  "metadata": {
+    "group": "E0",
+    "features": [],
+    "seed": 991,
+    "device": "cuda",
+    "feature_schema": "state18_accel3_axis8plus2_valid_v1",
+    "reward_arm": "weak",
+    "weight": 0.055541355095709,
+    "sidecars": {
+      "cost_left.npz": "1f4bed70569404826a3f32cb28361506039642e364e41e96e6ce18ed3ec455d4",
+      "cost_right.npz": "8dad74699061b5644d1fc4acd2625d57fad8193c78e93433115a94c99924f34b",
+      "m3_calibration.json": "bf7c00372e951095b515502a4b9e9b345fa1044788d41ebb7bbc7e0a8e58ebb4"
+    },
+    "agent_source": {
+      "train.py": "de970a0a1e07d3bb58665c6479a681c878cfee5545f84d5fc577f7ffcc4b5bcd",
+      "network.py": "60a387fe4f9efdb49f18ee68f47cb824873634f5bc05aecb1aa8ddc7aabd4a41",
+      "features.py": "2f971169bb09fdf807e14417e2977baa9ca7acf18353aada46db8ab8c4e16634",
+      "common.py": "64b42876acce8f41a8dfa50b2b051b4a3f213bd2b857dce524b6da8b625d88fe",
+      "evaluate.py": "842759e15d177953f6b2fd8d281b4f6dff7c2d64816244f8ec238a6d771bd000",
+      "reward.py": "3d27c32074108b27c0d56998f90a03c17dd91a27e1e1f6053b35752d2dcd21a9"
+    },
+    "parent": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+    "model": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+    "replays": {
+      "replay_left.pt": "ceee82cc5044ee93b5d3996bd572f4ed22d9ea3addc343423a7ec9b7c0e92fc9",
+      "replay_right.pt": "e6117159833b2309905023d23ce08a6a891e9c0b85a5c6a2720863056873736a"
+    },
+    "evaluation": {
+      "sentinels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "full_maps": 40,
+      "challenge_cases": 12
+    },
+    "cnn_frozen_through": 1000,
+    "config": {
+      "batch_size": 256,
+      "buffer_size": 60000,
+      "success_replay_size": 20000,
+      "success_replay_fraction": 0.2,
+      "warmup": 5000,
+      "update_after": 5000,
+      "gamma": 0.99,
+      "tau": 0.005,
+      "policy_delay": 2,
+      "policy_noise": 0.2,
+      "noise_clip": 0.5,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0003,
+      "grad_clip_norm": 1.0,
+      "hidden": [
+        256,
+        256
+      ],
+      "exploration_start": 0.2,
+      "exploration_end": 0.05,
+      "noise_decay_steps": 100000
+    }
+  }
+}

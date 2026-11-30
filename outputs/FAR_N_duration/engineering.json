@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "case": "dev_cruise_002",
+      "parent_chain_difference": 0.0,
+      "one_vs_archived_difference": 5.922658807833159e-08,
+      "fixed15_vs_archived_difference": 5.898846033858263e-08,
+      "one_protocol_trace_exact": true
+    },
+    {
+      "case": "dev_turns_002",
+      "parent_chain_difference": 0.0,
+      "one_vs_archived_difference": 5.9587821343853875e-08,
+      "fixed15_vs_archived_difference": 5.9477067937407924e-08,
+      "one_protocol_trace_exact": true
+    },
+    {
+      "case": "dev_side_104",
+      "parent_chain_difference": 0.0,
+      "one_vs_archived_difference": 5.9241940686405314e-08,
+      "fixed15_vs_archived_difference": 5.9342894820346714e-08,
+      "one_protocol_trace_exact": true
+    },
+    {
+      "case": "dev_side_108",
+      "parent_chain_difference": 0.0,
+      "one_vs_archived_difference": 5.927345259060246e-08,
+      "fixed15_vs_archived_difference": 5.894662336025647e-08,
+      "one_protocol_trace_exact": true
+    },
+    {
+      "case": "dev_narrow_109",
+      "parent_chain_difference": 0.0,
+      "one_vs_archived_difference": 5.9233234317446204e-08,
+      "fixed15_vs_archived_difference": 5.8816976622466655e-08,
+      "one_protocol_trace_exact": true
+    },
+    {
+      "case": "dev_front_101",
+      "parent_chain_difference": 0.0,
+      "one_vs_archived_difference": 5.900569233219244e-08,
+      "fixed15_vs_archived_difference": 5.920030732298187e-08,
+      "one_protocol_trace_exact": true
+    }
+  ],
+  "parent_sha256": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+  "model_sha256": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3"
+}

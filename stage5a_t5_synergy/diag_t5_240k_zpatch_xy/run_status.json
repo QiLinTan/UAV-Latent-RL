@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "training_steps": 0,
+  "solver_retries": 0,
+  "total": 319,
+  "completed": 319,
+  "xy_cases": 17,
+  "flip_cases": 11,
+  "patch_cases": 284
+}

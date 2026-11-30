@@ -1,0 +1,1846 @@
+{
+  "M0_R": {
+    "MR0": {
+      "success": 40,
+      "intervention_rate": 0.05705842236872016,
+      "longest_stall_s": 0.3333333333333333,
+      "paired_time_change": 0.0,
+      "jerk_mean": 2.3459414452889633
+    },
+    "MR1": {
+      "nodes": {
+        "node_00000": {
+          "step": 0,
+          "actual_critic_updates": 0,
+          "actual_actor_updates": 0,
+          "action_difference_mps_mean": 2.9377555562868527e-07,
+          "action_difference_mps_p95": 1.2282201684656196e-06,
+          "q1_current_minus_parent": -1.862645149230957e-08,
+          "left_counts": {
+            "main": 26,
+            "10": 6
+          },
+          "right_counts": {}
+        },
+        "node_00100": {
+          "step": 100,
+          "actual_critic_updates": 100,
+          "actual_actor_updates": 50,
+          "action_difference_mps_mean": 0.325051127366867,
+          "action_difference_mps_p95": 0.6270525519824944,
+          "q1_current_minus_parent": 0.002396516501903534,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        },
+        "node_00250": {
+          "step": 250,
+          "actual_critic_updates": 250,
+          "actual_actor_updates": 125,
+          "action_difference_mps_mean": 0.32925849666429874,
+          "action_difference_mps_p95": 0.6360899214807969,
+          "q1_current_minus_parent": 0.008339006453752518,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        },
+        "node_00500": {
+          "step": 500,
+          "actual_critic_updates": 500,
+          "actual_actor_updates": 250,
+          "action_difference_mps_mean": 0.333280750877609,
+          "action_difference_mps_p95": 0.6472786878613335,
+          "q1_current_minus_parent": 0.012382317334413528,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        },
+        "node_01000": {
+          "step": 1000,
+          "actual_critic_updates": 1000,
+          "actual_actor_updates": 500,
+          "action_difference_mps_mean": 0.31234203219960455,
+          "action_difference_mps_p95": 0.6326444015115866,
+          "q1_current_minus_parent": 0.01806984841823578,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        }
+      },
+      "validations": {
+        "eval_01000": {
+          "outcomes": {
+            "success": 39,
+            "timeout": 1
+          },
+          "success": 39,
+          "common": 39,
+          "paired_time_change": 0.06249513277782115,
+          "intervention_rate": 0.15806451612903225,
+          "interventions_per_flight_s": 2.3736726634488816,
+          "turn_events_per_flight_s": 0.03369899078543221,
+          "jerk_mean": 2.3508445853968203,
+          "longest_stall_s": 1.3333333333333333,
+          "parent_intervention_rate": 0.05705842236872016,
+          "parent_longest_stall_s": 0.3333333333333333,
+          "failed_gate": [
+            "paired_time_increase_above_5_percent",
+            "intervention_increase_above_2pp",
+            "longest_stall_increase_above_0_50_s"
+          ]
+        }
+      },
+      "status": {
+        "status": "STOPPED_GATE",
+        "step": 1000,
+        "summary": {
+          "outcomes": {
+            "success": 39,
+            "timeout": 1
+          },
+          "success": 39,
+          "common": 39,
+          "paired_time_change": 0.06249513277782115,
+          "intervention_rate": 0.15806451612903225,
+          "interventions_per_flight_s": 2.3736726634488816,
+          "turn_events_per_flight_s": 0.03369899078543221,
+          "jerk_mean": 2.3508445853968203,
+          "longest_stall_s": 1.3333333333333333,
+          "parent_intervention_rate": 0.05705842236872016,
+          "parent_longest_stall_s": 0.3333333333333333,
+          "failed_gate": [
+            "paired_time_increase_above_5_percent",
+            "intervention_increase_above_2pp",
+            "longest_stall_increase_above_0_50_s"
+          ]
+        }
+      }
+    },
+    "MR2": {
+      "nodes": {
+        "node_00000": {
+          "step": 0,
+          "actual_critic_updates": 0,
+          "actual_actor_updates": 0,
+          "action_difference_mps_mean": 2.9377555562868527e-07,
+          "action_difference_mps_p95": 1.2282201684656196e-06,
+          "q1_current_minus_parent": -1.862645149230957e-08,
+          "left_counts": {
+            "main": 26,
+            "10": 6
+          },
+          "right_counts": {}
+        },
+        "node_00100": {
+          "step": 100,
+          "actual_critic_updates": 100,
+          "actual_actor_updates": 50,
+          "action_difference_mps_mean": 0.10302509565172885,
+          "action_difference_mps_p95": 0.26067450698732564,
+          "q1_current_minus_parent": -0.0012796372175216675,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "10": 7,
+            "20": 6,
+            "30": 6,
+            "40": 6
+          }
+        },
+        "node_00250": {
+          "step": 250,
+          "actual_critic_updates": 250,
+          "actual_actor_updates": 125,
+          "action_difference_mps_mean": 0.11757519195194827,
+          "action_difference_mps_p95": 0.31999981986015846,
+          "q1_current_minus_parent": 6.107054650783539e-05,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "10": 7,
+            "20": 6,
+            "30": 6,
+            "40": 6
+          }
+        },
+        "node_00500": {
+          "step": 500,
+          "actual_critic_updates": 500,
+          "actual_actor_updates": 250,
+          "action_difference_mps_mean": 0.12343203416973354,
+          "action_difference_mps_p95": 0.4127907567622153,
+          "q1_current_minus_parent": 0.0014395732432603836,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "10": 7,
+            "20": 6,
+            "30": 6,
+            "40": 6
+          }
+        },
+        "node_01000": {
+          "step": 1000,
+          "actual_critic_updates": 1000,
+          "actual_actor_updates": 500,
+          "action_difference_mps_mean": 0.1227602420992469,
+          "action_difference_mps_p95": 0.44600832936998863,
+          "q1_current_minus_parent": -0.00019817054271697998,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "10": 7,
+            "20": 6,
+            "30": 6,
+            "40": 6
+          }
+        },
+        "node_05000": {
+          "step": 5000,
+          "actual_critic_updates": 5000,
+          "actual_actor_updates": 2500,
+          "action_difference_mps_mean": 0.23259453903788946,
+          "action_difference_mps_p95": 0.5935124893700411,
+          "q1_current_minus_parent": 0.001782495528459549,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "10": 7,
+            "20": 6,
+            "30": 6,
+            "40": 6
+          }
+        }
+      },
+      "validations": {
+        "eval_01000": {
+          "outcomes": {
+            "success": 40
+          },
+          "success": 40,
+          "common": 40,
+          "paired_time_change": 0.0006448614970271382,
+          "intervention_rate": 0.05383508745362308,
+          "interventions_per_flight_s": 0.8085900850099982,
+          "turn_events_per_flight_s": 0.0466275576447397,
+          "jerk_mean": 2.4013683357681366,
+          "longest_stall_s": 0.3333333333333333,
+          "parent_intervention_rate": 0.05705842236872016,
+          "parent_longest_stall_s": 0.3333333333333333,
+          "failed_gate": []
+        },
+        "eval_05000": {
+          "outcomes": {
+            "success": 39,
+            "timeout": 1
+          },
+          "success": 39,
+          "common": 39,
+          "paired_time_change": 0.007210135056241018,
+          "intervention_rate": 0.07015861305791221,
+          "interventions_per_flight_s": 1.0535936850851684,
+          "turn_events_per_flight_s": 0.060933388727323096,
+          "jerk_mean": 2.418464753731223,
+          "longest_stall_s": 1.0666666666666667,
+          "parent_intervention_rate": 0.05705842236872016,
+          "parent_longest_stall_s": 0.3333333333333333,
+          "failed_gate": [
+            "longest_stall_increase_above_0_50_s"
+          ]
+        }
+      },
+      "status": {
+        "status": "STOPPED_GATE",
+        "step": 5000,
+        "summary": {
+          "outcomes": {
+            "success": 39,
+            "timeout": 1
+          },
+          "success": 39,
+          "common": 39,
+          "paired_time_change": 0.007210135056241018,
+          "intervention_rate": 0.07015861305791221,
+          "interventions_per_flight_s": 1.0535936850851684,
+          "turn_events_per_flight_s": 0.060933388727323096,
+          "jerk_mean": 2.418464753731223,
+          "longest_stall_s": 1.0666666666666667,
+          "parent_intervention_rate": 0.05705842236872016,
+          "parent_longest_stall_s": 0.3333333333333333,
+          "failed_gate": [
+            "longest_stall_increase_above_0_50_s"
+          ]
+        }
+      }
+    },
+    "MR3": {
+      "nodes": {
+        "node_00000": {
+          "step": 0,
+          "actual_critic_updates": 0,
+          "actual_actor_updates": 0,
+          "action_difference_mps_mean": 2.9377555562868527e-07,
+          "action_difference_mps_p95": 1.2282201684656196e-06,
+          "q1_current_minus_parent": -1.862645149230957e-08,
+          "left_counts": {
+            "main": 26,
+            "10": 6
+          },
+          "right_counts": {}
+        },
+        "node_00100": {
+          "step": 100,
+          "actual_critic_updates": 100,
+          "actual_actor_updates": 50,
+          "action_difference_mps_mean": 0.19973435910743415,
+          "action_difference_mps_p95": 0.5871844791754683,
+          "q1_current_minus_parent": 0.0014924481511116028,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        },
+        "node_00250": {
+          "step": 250,
+          "actual_critic_updates": 250,
+          "actual_actor_updates": 125,
+          "action_difference_mps_mean": 0.27356540127531037,
+          "action_difference_mps_p95": 0.6049374466353182,
+          "q1_current_minus_parent": 0.007197285071015358,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        },
+        "node_00500": {
+          "step": 500,
+          "actual_critic_updates": 500,
+          "actual_actor_updates": 250,
+          "action_difference_mps_mean": 0.2980820078514815,
+          "action_difference_mps_p95": 0.6183310914357525,
+          "q1_current_minus_parent": 0.013465698808431625,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        },
+        "node_01000": {
+          "step": 1000,
+          "actual_critic_updates": 1000,
+          "actual_actor_updates": 500,
+          "action_difference_mps_mean": 0.2708711160044879,
+          "action_difference_mps_p95": 0.6069980272800934,
+          "q1_current_minus_parent": 0.008887050673365593,
+          "left_counts": {
+            "main": 103,
+            "10": 25
+          },
+          "right_counts": {
+            "main": 103,
+            "20": 9,
+            "30": 8,
+            "40": 8
+          }
+        }
+      },
+      "validations": {
+        "eval_01000": {
+          "outcomes": {
+            "success": 38,
+            "timeout": 2
+          },
+          "success": 38,
+          "common": 38,
+          "paired_time_change": 0.0776965998956285,
+          "intervention_rate": 0.1987157592731744,
+          "interventions_per_flight_s": 2.9838447730575255,
+          "turn_events_per_flight_s": 0.07077527993845627,
+          "jerk_mean": 2.361318587498377,
+          "longest_stall_s": 1.6,
+          "parent_intervention_rate": 0.05705842236872016,
+          "parent_longest_stall_s": 0.3333333333333333,
+          "failed_gate": [
+            "arrivals_below_39",
+            "paired_time_increase_above_5_percent",
+            "intervention_increase_above_2pp",
+            "longest_stall_increase_above_0_50_s"
+          ]
+        }
+      },
+      "status": {
+        "status": "STOPPED_GATE",
+        "step": 1000,
+        "summary": {
+          "outcomes": {
+            "success": 38,
+            "timeout": 2
+          },
+          "success": 38,
+          "common": 38,
+          "paired_time_change": 0.0776965998956285,
+          "intervention_rate": 0.1987157592731744,
+          "interventions_per_flight_s": 2.9838447730575255,
+          "turn_events_per_flight_s": 0.07077527993845627,
+          "jerk_mean": 2.361318587498377,
+          "longest_stall_s": 1.6,
+          "parent_intervention_rate": 0.05705842236872016,
+          "parent_longest_stall_s": 0.3333333333333333,
+          "failed_gate": [
+            "arrivals_below_39",
+            "paired_time_increase_above_5_percent",
+            "intervention_increase_above_2pp",
+            "longest_stall_increase_above_0_50_s"
+          ]
+        }
+      }
+    }
+  },
+  "R1": {
+    "collections": {
+      "nominal": {
+        "registered": 120,
+        "complete": 120,
+        "failures": []
+      },
+      "triggered": {
+        "registered": 60,
+        "complete": 60,
+        "failures": []
+      }
+    },
+    "groups": {
+      "nominal/dev/cruise": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": 7.876774479376181e-05,
+            "p95": 8.96494252902169e-05,
+            "max": 9.337955957366972e-05
+          },
+          "60": {
+            "median": 0.003077132942784111,
+            "p95": 0.004037575618402432,
+            "max": 0.004471224877063307
+          },
+          "120": {
+            "median": 0.021088012029386816,
+            "p95": 0.028653365175461968,
+            "max": 0.031918814857141875
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 6.122546659659278e-05,
+            "p95": 7.634032161312199e-05,
+            "max": 7.775613921268132e-05
+          },
+          "60": {
+            "median": 0.0008411765443163688,
+            "p95": 0.0011298428296283797,
+            "max": 0.0013170884273945305
+          },
+          "120": {
+            "median": 0.00158364602450356,
+            "p95": 0.0020888647116209962,
+            "max": 0.0023561580246935776
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 0,
+        "exposure_ticks": 31200,
+        "interventions": 0,
+        "flight_time_s": 260.0,
+        "interventions_per_flight_s": 0.0
+      },
+      "nominal/dev/front": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": 2.165697015188428e-05,
+            "p95": 5.903384112988519e-05,
+            "max": 6.034218595196705e-05
+          },
+          "60": {
+            "median": 0.000603169384350899,
+            "p95": 0.0027937049415152947,
+            "max": 0.003273353705457005
+          },
+          "120": {
+            "median": 0.012002074165915033,
+            "p95": 0.027343488836494588,
+            "max": 0.03313685820443801
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.0001248957738533285,
+            "p95": 0.0001682717942151246,
+            "max": 0.00017099016723420846
+          },
+          "60": {
+            "median": 0.0028777177426824174,
+            "p95": 0.004082600535932767,
+            "max": 0.0044198452590871184
+          },
+          "120": {
+            "median": 0.008849559689296793,
+            "p95": 0.021826605283677157,
+            "max": 0.02626616955841321
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 2832,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 10.114285714285714
+      },
+      "nominal/dev/narrow": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": 0.0002483994154909297,
+            "p95": 0.0002654404421531975,
+            "max": 0.0002686587479114877
+          },
+          "60": {
+            "median": 0.009203036408367282,
+            "p95": 0.010763123136318019,
+            "max": 0.011036605806097555
+          },
+          "120": {
+            "median": 0.0408708973032077,
+            "p95": 0.06927346057717323,
+            "max": 0.08294613406193907
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.0001386970867245374,
+            "p95": 0.00020758471418269586,
+            "max": 0.0002083623492969977
+          },
+          "60": {
+            "median": 0.002514181926539072,
+            "p95": 0.004157820679305568,
+            "max": 0.004334900077068493
+          },
+          "120": {
+            "median": 0.008416790913528427,
+            "p95": 0.01339993479858805,
+            "max": 0.014643492898381183
+          }
+        },
+        "A_candidates_pass_1s": 5,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3155,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 11.267857142857142
+      },
+      "nominal/dev/side": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": 0.000231195350560931,
+            "p95": 0.0003118559491578132,
+            "max": 0.0003164966571365113
+          },
+          "60": {
+            "median": 0.011685961688028268,
+            "p95": 0.012149176484955948,
+            "max": 0.012296698890827074
+          },
+          "120": {
+            "median": 0.09166234795306272,
+            "p95": 0.10182701359336074,
+            "max": 0.10407011924692355
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.0001886957536676448,
+            "p95": 0.00029642135017411415,
+            "max": 0.0003048110745549337
+          },
+          "60": {
+            "median": 0.004322735253639021,
+            "p95": 0.006479544480740883,
+            "max": 0.006734768311608796
+          },
+          "120": {
+            "median": 0.013420743577833294,
+            "p95": 0.025992344169528107,
+            "max": 0.02812929196979619
+          }
+        },
+        "A_candidates_pass_1s": 16,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 2713,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 9.689285714285715
+      },
+      "nominal/dev/terminal": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": 7.497253486959954e-05,
+            "p95": 0.00017807027083024946,
+            "max": 0.0001973395552026247
+          },
+          "60": {
+            "median": 0.0027984989021139495,
+            "p95": 0.005926339130112165,
+            "max": 0.007089807904049061
+          },
+          "120": {
+            "median": 0.0012202265839328374,
+            "p95": 0.05482117205033668,
+            "max": 0.07220354430405529
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": -0.0001374991842364448,
+            "p95": 3.711718596211827e-05,
+            "max": 6.034345235611527e-05
+          },
+          "60": {
+            "median": -0.0022484642095533247,
+            "p95": 0.0006973132549898591,
+            "max": 0.0007454897550510653
+          },
+          "120": {
+            "median": 0.0010391134668443214,
+            "p95": 0.003608282884932049,
+            "max": 0.004607172860441433
+          }
+        },
+        "A_candidates_pass_1s": 2,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 0,
+        "exposure_ticks": 24160,
+        "interventions": 0,
+        "flight_time_s": 201.33333333333334,
+        "interventions_per_flight_s": 0.0
+      },
+      "nominal/dev/turns": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": -2.763204600242375e-05,
+            "p95": -1.2402035207603745e-05,
+            "max": -1.224536268784604e-05
+          },
+          "60": {
+            "median": 0.0005308174452600678,
+            "p95": 0.0008340940732998845,
+            "max": 0.0009612161696899157
+          },
+          "120": {
+            "median": 0.007160152498902672,
+            "p95": 0.009623785836151732,
+            "max": 0.01005303578444261
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": -1.2022910787390373e-05,
+            "p95": 4.0639057374836085e-06,
+            "max": 4.238113371801688e-06
+          },
+          "60": {
+            "median": 4.550008980896969e-05,
+            "p95": 0.00014025036720033404,
+            "max": 0.00017639035569816386
+          },
+          "120": {
+            "median": 0.001236208029358199,
+            "p95": 0.0023258942373600927,
+            "max": 0.0024869135237146622
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 110,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 0.39285714285714285
+      },
+      "nominal/train/cruise": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": 6.706718667670586e-05,
+            "p95": 0.00010048170196408357,
+            "max": 0.00010280212713009718
+          },
+          "60": {
+            "median": 0.002629753850015515,
+            "p95": 0.005029524013412612,
+            "max": 0.005162108897388329
+          },
+          "120": {
+            "median": 0.017823611776622617,
+            "p95": 0.0363905004397635,
+            "max": 0.037514825782928085
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 6.820521683659209e-05,
+            "p95": 8.39971108815618e-05,
+            "max": 8.531758835772507e-05
+          },
+          "60": {
+            "median": 0.0008434068892624325,
+            "p95": 0.0014799000810378437,
+            "max": 0.001544088294901158
+          },
+          "120": {
+            "median": 0.0019236570529357344,
+            "p95": 0.0027996630932353383,
+            "max": 0.0028101524240744524
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 0,
+        "exposure_ticks": 31200,
+        "interventions": 0,
+        "flight_time_s": 260.0,
+        "interventions_per_flight_s": 0.0
+      },
+      "nominal/train/front": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 3,
+        "A_gain": {
+          "24": {
+            "median": 2.1880744514479744e-05,
+            "p95": 7.39807396200387e-05,
+            "max": 7.835172014836189e-05
+          },
+          "60": {
+            "median": 0.00046319094789160076,
+            "p95": 0.0030837867483740396,
+            "max": 0.0032303319595587965
+          },
+          "120": {
+            "median": 0.002319201335398091,
+            "p95": 0.026541665336644746,
+            "max": 0.036865643508503965
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 8.111823480616565e-05,
+            "p95": 0.00017092846085460243,
+            "max": 0.0001737790984961407
+          },
+          "60": {
+            "median": 0.0024843170759774047,
+            "p95": 0.005222263893051071,
+            "max": 0.005253850490171352
+          },
+          "120": {
+            "median": 0.008391982719378799,
+            "p95": 0.027684607893246567,
+            "max": 0.03446350380019325
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3424,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 12.228571428571428
+      },
+      "nominal/train/narrow": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 4,
+        "A_gain": {
+          "24": {
+            "median": 0.00012171562066987107,
+            "p95": 0.00025119757731220107,
+            "max": 0.0002522900802475192
+          },
+          "60": {
+            "median": 0.004771962722530443,
+            "p95": 0.009777824950704872,
+            "max": 0.009855103393142883
+          },
+          "120": {
+            "median": 0.017131454749135466,
+            "p95": 0.04454337290232278,
+            "max": 0.045224381171673045
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 8.983553289709789e-05,
+            "p95": 0.00020109572823381327,
+            "max": 0.00020230317730174363
+          },
+          "60": {
+            "median": 0.002626029755111947,
+            "p95": 0.003761874249908104,
+            "max": 0.0037626095204501553
+          },
+          "120": {
+            "median": 0.006873447454072812,
+            "p95": 0.01574187328532247,
+            "max": 0.021103069720550316
+          }
+        },
+        "A_candidates_pass_1s": 3,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3635,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 12.982142857142858
+      },
+      "nominal/train/side": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 3,
+        "A_gain": {
+          "24": {
+            "median": 0.00021138191380964955,
+            "p95": 0.00029923061694323564,
+            "max": 0.0003329651581944759
+          },
+          "60": {
+            "median": 0.011378110922064977,
+            "p95": 0.013159163907349124,
+            "max": 0.013610657756945699
+          },
+          "120": {
+            "median": 0.07972157204828778,
+            "p95": 0.11509066149207749,
+            "max": 0.11824170368667497
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.00017112320276346793,
+            "p95": 0.0002378401154581765,
+            "max": 0.0002811750375952826
+          },
+          "60": {
+            "median": 0.004170451419683641,
+            "p95": 0.006402485839695071,
+            "max": 0.006560081792358119
+          },
+          "120": {
+            "median": 0.01289350976606074,
+            "p95": 0.030978290304011193,
+            "max": 0.03531332242900609
+          }
+        },
+        "A_candidates_pass_1s": 11,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3344,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 11.942857142857143
+      },
+      "nominal/train/terminal": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": 9.852661304504684e-05,
+            "p95": 0.00016827749748306862,
+            "max": 0.00017644585733350704
+          },
+          "60": {
+            "median": 0.0035388488181339606,
+            "p95": 0.006258361871139498,
+            "max": 0.007235631090100281
+          },
+          "120": {
+            "median": 0.00282755732490636,
+            "p95": 0.06845596692901562,
+            "max": 0.07714475985430713
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": -8.880402552433053e-05,
+            "p95": 8.424857117018675e-05,
+            "max": 0.00010697937523829193
+          },
+          "60": {
+            "median": -0.001565167243752802,
+            "p95": 0.000944334648887182,
+            "max": 0.0010976850197983445
+          },
+          "120": {
+            "median": 0.002507876042340984,
+            "p95": 0.004195267794744509,
+            "max": 0.004239209110303566
+          }
+        },
+        "A_candidates_pass_1s": 4,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 0,
+        "exposure_ticks": 25870,
+        "interventions": 0,
+        "flight_time_s": 215.58333333333334,
+        "interventions_per_flight_s": 0.0
+      },
+      "nominal/train/turns": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 0,
+        "A_gain": {
+          "24": {
+            "median": -2.4569382174544074e-05,
+            "p95": -1.252885017883899e-05,
+            "max": -8.145115836910577e-06
+          },
+          "60": {
+            "median": 0.0005561870341268538,
+            "p95": 0.0007413331432390535,
+            "max": 0.0007628678859816773
+          },
+          "120": {
+            "median": 0.008664247217746723,
+            "p95": 0.009286428898233766,
+            "max": 0.009596075071628185
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": -8.034801233458566e-06,
+            "p95": -1.899118883774698e-06,
+            "max": -1.694167820254222e-06
+          },
+          "60": {
+            "median": 0.00013925893478128337,
+            "p95": 0.0001652290356951802,
+            "max": 0.0001673278843852266
+          },
+          "120": {
+            "median": 0.0007565127061262,
+            "p95": 0.0017451821883927461,
+            "max": 0.0019423390489445858
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 136,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 0.4857142857142857
+      },
+      "triggered/dev/front": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 10,
+        "A_gain": {
+          "24": {
+            "median": 0.0,
+            "p95": 3.718444802580649e-05,
+            "max": 6.760808731964829e-05
+          },
+          "60": {
+            "median": 0.0,
+            "p95": 0.001757036818631571,
+            "max": 0.0031946123975119534
+          },
+          "120": {
+            "median": 0.0,
+            "p95": 5.25515089722094e-05,
+            "max": 9.554819813129001e-05
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.0,
+            "p95": 1.1450688423453293e-05,
+            "max": 2.0819433497187845e-05
+          },
+          "60": {
+            "median": 0.0,
+            "p95": 0.00024862034485004746,
+            "max": 0.00045203699063645075
+          },
+          "120": {
+            "median": 0.0,
+            "p95": 0.0007056175789525096,
+            "max": 0.001282941052640929
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3828,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 13.67142857142857
+      },
+      "triggered/dev/narrow": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 10,
+        "A_gain": {
+          "24": {
+            "median": 2.8112467762131388e-05,
+            "p95": 0.000282098409012077,
+            "max": 0.00029285353827646077
+          },
+          "60": {
+            "median": 0.0007182796220484011,
+            "p95": 0.007220157727296183,
+            "max": 0.007375735496616187
+          },
+          "120": {
+            "median": 0.003109173425872358,
+            "p95": 0.019220298646307293,
+            "max": 0.02123290479460005
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 6.082141565588728e-05,
+            "p95": 0.0002760837267169691,
+            "max": 0.0002928327691531507
+          },
+          "60": {
+            "median": 0.0015397901160212335,
+            "p95": 0.00656501137981309,
+            "max": 0.00704534880182317
+          },
+          "120": {
+            "median": 0.004662484699733405,
+            "p95": 0.016242496797761016,
+            "max": 0.017530883818717147
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3927,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 14.025
+      },
+      "triggered/dev/side": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 10,
+        "A_gain": {
+          "24": {
+            "median": 0.0002633645983078914,
+            "p95": 0.0003318874711536246,
+            "max": 0.00034960451265231285
+          },
+          "60": {
+            "median": 0.009535444999004161,
+            "p95": 0.012139581359504789,
+            "max": 0.013568466829541048
+          },
+          "120": {
+            "median": 0.09685838328265173,
+            "p95": 0.10800323808789145,
+            "max": 0.10814184411280481
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.0002485187877607764,
+            "p95": 0.00029386379876981115,
+            "max": 0.00029687333248684666
+          },
+          "60": {
+            "median": 0.00638943976786388,
+            "p95": 0.0075243780627813,
+            "max": 0.00764142159772252
+          },
+          "120": {
+            "median": 0.02206835883515068,
+            "p95": 0.03128410357305167,
+            "max": 0.032182536849251875
+          }
+        },
+        "A_candidates_pass_1s": 15,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3764,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 13.442857142857143
+      },
+      "triggered/train/front": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 10,
+        "A_gain": {
+          "24": {
+            "median": 0.0,
+            "p95": 3.7929062662289605e-05,
+            "max": 6.896193211325397e-05
+          },
+          "60": {
+            "median": 0.0,
+            "p95": 0.0018186251484745473,
+            "max": 0.003306591179044638
+          },
+          "120": {
+            "median": 0.0,
+            "p95": 0.0015721969760519065,
+            "max": 0.002858539956458017
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.0,
+            "p95": 4.6673809180042245e-05,
+            "max": 5.579705286695713e-05
+          },
+          "60": {
+            "median": 0.0,
+            "p95": 0.0010294021233962164,
+            "max": 0.0012439962742165633
+          },
+          "120": {
+            "median": 0.0,
+            "p95": 0.0029154821551095706,
+            "max": 0.0036001725151679764
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3820,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 13.642857142857142
+      },
+      "triggered/train/narrow": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 10,
+        "A_gain": {
+          "24": {
+            "median": 4.588209722555803e-05,
+            "p95": 0.0002660370028382708,
+            "max": 0.00027086729514280705
+          },
+          "60": {
+            "median": 0.001582528399050931,
+            "p95": 0.006682601669961618,
+            "max": 0.007059957862772137
+          },
+          "120": {
+            "median": 0.004737002809458879,
+            "p95": 0.017605492049476923,
+            "max": 0.018177001062254394
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 6.971061569460701e-05,
+            "p95": 0.0002620958730929601,
+            "max": 0.0002708640853867905
+          },
+          "60": {
+            "median": 0.0016629891512531803,
+            "p95": 0.006391178455220947,
+            "max": 0.006530362805404977
+          },
+          "120": {
+            "median": 0.00512637276434158,
+            "p95": 0.019712888962456793,
+            "max": 0.022537738012617492
+          }
+        },
+        "A_candidates_pass_1s": 0,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3933,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 14.04642857142857
+      },
+      "triggered/train/side": {
+        "n": 10,
+        "labels": 0,
+        "preview_active": 10,
+        "A_gain": {
+          "24": {
+            "median": 0.00027817216885361873,
+            "p95": 0.000343553789677431,
+            "max": 0.00034489935037029795
+          },
+          "60": {
+            "median": 0.008147044696391603,
+            "p95": 0.012361229872163926,
+            "max": 0.012644240883213254
+          },
+          "120": {
+            "median": 0.0875231675909236,
+            "p95": 0.11270958453443668,
+            "max": 0.1164643202359592
+          }
+        },
+        "B_gain": {
+          "24": {
+            "median": 0.0002157551921690981,
+            "p95": 0.00032615044639841,
+            "max": 0.0003270882569648137
+          },
+          "60": {
+            "median": 0.00565364132421986,
+            "p95": 0.008776085604273431,
+            "max": 0.009003703532354024
+          },
+          "120": {
+            "median": 0.018097289680489625,
+            "p95": 0.03429577912945596,
+            "max": 0.0362214054572676
+          }
+        },
+        "A_candidates_pass_1s": 14,
+        "B_candidates_pass_1s_before_continuation": 0,
+        "labels_by_candidate": {},
+        "followed_3s": 10,
+        "exposure_ticks": 33600,
+        "interventions": 3775,
+        "flight_time_s": 280.0,
+        "interventions_per_flight_s": 13.482142857142858
+      }
+    },
+    "qualified_development_classes": [],
+    "dev_positive_by_scene": {
+      "front": 0,
+      "narrow": 0,
+      "side": 0,
+      "terminal": 0,
+      "turns": 0
+    },
+    "data_integrity": true,
+    "pooled": {
+      "dev/A/cruise": {
+        "24": {
+          "n": 10,
+          "median": 7.876774479376181e-05,
+          "p95": 8.96494252902169e-05,
+          "max": 9.337955957366972e-05
+        },
+        "60": {
+          "n": 10,
+          "median": 0.003077132942784111,
+          "p95": 0.004037575618402432,
+          "max": 0.004471224877063307
+        },
+        "120": {
+          "n": 10,
+          "median": 0.021088012029386816,
+          "p95": 0.028653365175461968,
+          "max": 0.031918814857141875
+        }
+      },
+      "dev/B/cruise": {
+        "24": {
+          "n": 10,
+          "median": 6.122546659659278e-05,
+          "p95": 7.634032161312199e-05,
+          "max": 7.775613921268132e-05
+        },
+        "60": {
+          "n": 10,
+          "median": 0.0008411765443163688,
+          "p95": 0.0011298428296283797,
+          "max": 0.0013170884273945305
+        },
+        "120": {
+          "n": 10,
+          "median": 0.00158364602450356,
+          "p95": 0.0020888647116209962,
+          "max": 0.0023561580246935776
+        }
+      },
+      "dev/A/front": {
+        "24": {
+          "n": 20,
+          "median": 1.0203058233848594e-06,
+          "p95": 6.0705481020351123e-05,
+          "max": 6.760808731964829e-05
+        },
+        "60": {
+          "n": 20,
+          "median": 0.0,
+          "p95": 0.003198549462909206,
+          "max": 0.003273353705457005
+        },
+        "120": {
+          "n": 20,
+          "median": 0.0005301854112760296,
+          "p95": 0.020906411761001928,
+          "max": 0.03313685820443801
+        }
+      },
+      "dev/B/front": {
+        "24": {
+          "n": 20,
+          "median": 1.0409716748593922e-05,
+          "p95": 0.00016525137974947592,
+          "max": 0.00017099016723420846
+        },
+        "60": {
+          "n": 20,
+          "median": 0.00043188209371836095,
+          "p95": 0.0037078841768723786,
+          "max": 0.0044198452590871184
+        },
+        "120": {
+          "n": 20,
+          "median": 0.0024603878949576163,
+          "p95": 0.01689375608952602,
+          "max": 0.02626616955841321
+        }
+      },
+      "dev/A/narrow": {
+        "24": {
+          "n": 20,
+          "median": 0.00017311770323580333,
+          "p95": 0.00027014826538498406,
+          "max": 0.00029285353827646077
+        },
+        "60": {
+          "n": 20,
+          "median": 0.004953793611906843,
+          "p95": 0.010459253503229649,
+          "max": 0.011036605806097555
+        },
+        "120": {
+          "n": 20,
+          "median": 0.017154024440526827,
+          "p95": 0.054081601149655746,
+          "max": 0.08294613406193907
+        }
+      },
+      "dev/B/narrow": {
+        "24": {
+          "n": 20,
+          "median": 7.540053409504921e-05,
+          "p95": 0.0002574736795656563,
+          "max": 0.0002928327691531507
+        },
+        "60": {
+          "n": 20,
+          "median": 0.0017177198984505981,
+          "p95": 0.006031303133135225,
+          "max": 0.00704534880182317
+        },
+        "120": {
+          "n": 20,
+          "median": 0.006987879349165782,
+          "p95": 0.014810955663365323,
+          "max": 0.017530883818717147
+        }
+      },
+      "dev/A/side": {
+        "24": {
+          "n": 20,
+          "median": 0.00025705064957026735,
+          "p95": 0.00031815204991230144,
+          "max": 0.00034960451265231285
+        },
+        "60": {
+          "n": 20,
+          "median": 0.010353815779085895,
+          "p95": 0.012360287287762773,
+          "max": 0.013568466829541048
+        },
+        "120": {
+          "n": 20,
+          "median": 0.09431750562801522,
+          "p95": 0.10784923139354327,
+          "max": 0.10814184411280481
+        }
+      },
+      "dev/B/side": {
+        "24": {
+          "n": 20,
+          "median": 0.0002415885073716595,
+          "p95": 0.000297270219590251,
+          "max": 0.0003048110745549337
+        },
+        "60": {
+          "n": 20,
+          "median": 0.005754089757740388,
+          "p95": 0.007394329690624391,
+          "max": 0.00764142159772252
+        },
+        "120": {
+          "n": 20,
+          "median": 0.019685474063389163,
+          "p95": 0.030285844377273663,
+          "max": 0.032182536849251875
+        }
+      },
+      "dev/A/terminal": {
+        "24": {
+          "n": 10,
+          "median": 7.497253486959954e-05,
+          "p95": 0.00017807027083024946,
+          "max": 0.0001973395552026247
+        },
+        "60": {
+          "n": 10,
+          "median": 0.0027984989021139495,
+          "p95": 0.005926339130112165,
+          "max": 0.007089807904049061
+        },
+        "120": {
+          "n": 10,
+          "median": 0.0012202265839328374,
+          "p95": 0.05482117205033668,
+          "max": 0.07220354430405529
+        }
+      },
+      "dev/B/terminal": {
+        "24": {
+          "n": 10,
+          "median": -0.0001374991842364448,
+          "p95": 3.711718596211827e-05,
+          "max": 6.034345235611527e-05
+        },
+        "60": {
+          "n": 10,
+          "median": -0.0022484642095533247,
+          "p95": 0.0006973132549898591,
+          "max": 0.0007454897550510653
+        },
+        "120": {
+          "n": 10,
+          "median": 0.0010391134668443214,
+          "p95": 0.003608282884932049,
+          "max": 0.004607172860441433
+        }
+      },
+      "dev/A/turns": {
+        "24": {
+          "n": 10,
+          "median": -2.763204600242375e-05,
+          "p95": -1.2402035207603745e-05,
+          "max": -1.224536268784604e-05
+        },
+        "60": {
+          "n": 10,
+          "median": 0.0005308174452600678,
+          "p95": 0.0008340940732998845,
+          "max": 0.0009612161696899157
+        },
+        "120": {
+          "n": 10,
+          "median": 0.007160152498902672,
+          "p95": 0.009623785836151732,
+          "max": 0.01005303578444261
+        }
+      },
+      "dev/B/turns": {
+        "24": {
+          "n": 10,
+          "median": -1.2022910787390373e-05,
+          "p95": 4.0639057374836085e-06,
+          "max": 4.238113371801688e-06
+        },
+        "60": {
+          "n": 10,
+          "median": 4.550008980896969e-05,
+          "p95": 0.00014025036720033404,
+          "max": 0.00017639035569816386
+        },
+        "120": {
+          "n": 10,
+          "median": 0.001236208029358199,
+          "p95": 0.0023258942373600927,
+          "max": 0.0024869135237146622
+        }
+      },
+      "train/A/cruise": {
+        "24": {
+          "n": 10,
+          "median": 6.706718667670586e-05,
+          "p95": 0.00010048170196408357,
+          "max": 0.00010280212713009718
+        },
+        "60": {
+          "n": 10,
+          "median": 0.002629753850015515,
+          "p95": 0.005029524013412612,
+          "max": 0.005162108897388329
+        },
+        "120": {
+          "n": 10,
+          "median": 0.017823611776622617,
+          "p95": 0.0363905004397635,
+          "max": 0.037514825782928085
+        }
+      },
+      "train/B/cruise": {
+        "24": {
+          "n": 10,
+          "median": 6.820521683659209e-05,
+          "p95": 8.39971108815618e-05,
+          "max": 8.531758835772507e-05
+        },
+        "60": {
+          "n": 10,
+          "median": 0.0008434068892624325,
+          "p95": 0.0014799000810378437,
+          "max": 0.001544088294901158
+        },
+        "120": {
+          "n": 10,
+          "median": 0.0019236570529357344,
+          "p95": 0.0027996630932353383,
+          "max": 0.0028101524240744524
+        }
+      },
+      "train/A/front": {
+        "24": {
+          "n": 20,
+          "median": 0.0,
+          "p95": 6.943142151500937e-05,
+          "max": 7.835172014836189e-05
+        },
+        "60": {
+          "n": 20,
+          "median": 0.0,
+          "p95": 0.0032341449205330886,
+          "max": 0.003306591179044638
+        },
+        "120": {
+          "n": 20,
+          "median": 0.0,
+          "p95": 0.015070578479023461,
+          "max": 0.036865643508503965
+        }
+      },
+      "train/B/front": {
+        "24": {
+          "n": 20,
+          "median": 6.044887819633971e-06,
+          "p95": 0.00016776108569733773,
+          "max": 0.0001737790984961407
+        },
+        "60": {
+          "n": 20,
+          "median": 0.00038356019175234124,
+          "p95": 0.0051871676740285365,
+          "max": 0.005253850490171352
+        },
+        "120": {
+          "n": 20,
+          "median": 0.0012239304631771475,
+          "p95": 0.020152501329972518,
+          "max": 0.03446350380019325
+        }
+      },
+      "train/A/narrow": {
+        "24": {
+          "n": 20,
+          "median": 9.52923876407219e-05,
+          "p95": 0.0002606700113887861,
+          "max": 0.00027086729514280705
+        },
+        "60": {
+          "n": 20,
+          "median": 0.003990493163448683,
+          "p95": 0.009691960014662637,
+          "max": 0.009855103393142883
+        },
+        "120": {
+          "n": 20,
+          "median": 0.01141189770157447,
+          "p95": 0.043786697047489144,
+          "max": 0.045224381171673045
+        }
+      },
+      "train/B/narrow": {
+        "24": {
+          "n": 20,
+          "median": 7.994972801705913e-05,
+          "p95": 0.00025235341498870413,
+          "max": 0.0002708640853867905
+        },
+        "60": {
+          "n": 20,
+          "median": 0.002396359762139255,
+          "p95": 0.006236529177238693,
+          "max": 0.006530362805404977
+        },
+        "120": {
+          "n": 20,
+          "median": 0.006130262499507211,
+          "p95": 0.021174803135153675,
+          "max": 0.022537738012617492
+        }
+      },
+      "train/A/side": {
+        "24": {
+          "n": 20,
+          "median": 0.00022567633907266682,
+          "p95": 0.00034205872224091216,
+          "max": 0.00034489935037029795
+        },
+        "60": {
+          "n": 20,
+          "median": 0.010957233540842548,
+          "p95": 0.012692561726899877,
+          "max": 0.013610657756945699
+        },
+        "120": {
+          "n": 20,
+          "median": 0.08542411964021879,
+          "p95": 0.11655318940849499,
+          "max": 0.11824170368667497
+        }
+      },
+      "train/B/side": {
+        "24": {
+          "n": 20,
+          "median": 0.00017112320276346793,
+          "p95": 0.0003251084346579614,
+          "max": 0.0003270882569648137
+        },
+        "60": {
+          "n": 20,
+          "median": 0.004563309757050327,
+          "p95": 0.008523176795294995,
+          "max": 0.009003703532354024
+        },
+        "120": {
+          "n": 20,
+          "median": 0.014575867113269636,
+          "p95": 0.035358726580419164,
+          "max": 0.0362214054572676
+        }
+      },
+      "train/A/terminal": {
+        "24": {
+          "n": 10,
+          "median": 9.852661304504684e-05,
+          "p95": 0.00016827749748306862,
+          "max": 0.00017644585733350704
+        },
+        "60": {
+          "n": 10,
+          "median": 0.0035388488181339606,
+          "p95": 0.006258361871139498,
+          "max": 0.007235631090100281
+        },
+        "120": {
+          "n": 10,
+          "median": 0.00282755732490636,
+          "p95": 0.06845596692901562,
+          "max": 0.07714475985430713
+        }
+      },
+      "train/B/terminal": {
+        "24": {
+          "n": 10,
+          "median": -8.880402552433053e-05,
+          "p95": 8.424857117018675e-05,
+          "max": 0.00010697937523829193
+        },
+        "60": {
+          "n": 10,
+          "median": -0.001565167243752802,
+          "p95": 0.000944334648887182,
+          "max": 0.0010976850197983445
+        },
+        "120": {
+          "n": 10,
+          "median": 0.002507876042340984,
+          "p95": 0.004195267794744509,
+          "max": 0.004239209110303566
+        }
+      },
+      "train/A/turns": {
+        "24": {
+          "n": 10,
+          "median": -2.4569382174544074e-05,
+          "p95": -1.252885017883899e-05,
+          "max": -8.145115836910577e-06
+        },
+        "60": {
+          "n": 10,
+          "median": 0.0005561870341268538,
+          "p95": 0.0007413331432390535,
+          "max": 0.0007628678859816773
+        },
+        "120": {
+          "n": 10,
+          "median": 0.008664247217746723,
+          "p95": 0.009286428898233766,
+          "max": 0.009596075071628185
+        }
+      },
+      "train/B/turns": {
+        "24": {
+          "n": 10,
+          "median": -8.034801233458566e-06,
+          "p95": -1.899118883774698e-06,
+          "max": -1.694167820254222e-06
+        },
+        "60": {
+          "n": 10,
+          "median": 0.00013925893478128337,
+          "p95": 0.0001652290356951802,
+          "max": 0.0001673278843852266
+        },
+        "120": {
+          "n": 10,
+          "median": 0.0007565127061262,
+          "p95": 0.0017451821883927461,
+          "max": 0.0019423390489445858
+        }
+      }
+    },
+    "gate_pass": false,
+    "takeover_3s": {
+      "anchors": 40,
+      "by_scene": {
+        "front": {
+          "anchors": 10,
+          "anchors_with_eligible_candidates": 1,
+          "best_gain_m": -0.003199439273186222,
+          "median_of_best_gain_m": -0.003199439273186222,
+          "safe_gain_anchors": 0
+        },
+        "narrow": {
+          "anchors": 10,
+          "anchors_with_eligible_candidates": 10,
+          "best_gain_m": 0.10603669257862736,
+          "median_of_best_gain_m": 0.030005104802655724,
+          "safe_gain_anchors": 2
+        },
+        "side": {
+          "anchors": 10,
+          "anchors_with_eligible_candidates": 10,
+          "best_gain_m": 0.24429053537577028,
+          "median_of_best_gain_m": 0.07984739525133322,
+          "safe_gain_anchors": 6
+        },
+        "turns": {
+          "anchors": 10,
+          "anchors_with_eligible_candidates": 10,
+          "best_gain_m": 0.017248958447858342,
+          "median_of_best_gain_m": 0.003736832055561412,
+          "safe_gain_anchors": 0
+        }
+      }
+    }
+  }
+}

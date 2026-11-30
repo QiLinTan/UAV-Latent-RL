@@ -3,3 +3,20 @@ docs/perception_freeze/** -text
 tools/perception_reproduce.py text eol=lf
 tests/test_perception_freeze.py text eol=lf
 PERCEPTION_FREEZE_MANIFEST.md text eol=lf
+
+# Byte-preserving Stage 1–5A sources and benchmark archives
+STAGE5A_CLOSURE_MANIFEST.md -text
+outputs/** -text
+stage3_5_cross_layer_eval/** -text
+stage4_2_td3_wiring/** -text
+stage4_diff_ukqp/** -text
+stage5a_3seed_closure/** -text
+stage5a_t3_synergy/** -text
+stage5a_t5_synergy/** -text
+uk_qp_ff_stage1/** -text
+uk_qp_stage1/** -text
+uk_qp_stage3_speed_calib/** -text
+uk_qp_v2_1/** -text
+uk_qp_v2_2_decoupled/** -text
+uk_qp_v2_ff/** -text
+work/** -text

@@ -1,0 +1,23 @@
+{
+  "ticket": "Stage5A-Tier1-T3-Seed43-240k",
+  "status": "paused",
+  "updated_at": "2026-11-26T12:09:23.908076+08:00",
+  "group": "T3-Blackbox-UKQP",
+  "step": 179422,
+  "checkpoint_step": 178000,
+  "random_first_1000": "efa2c792a4da9b68ec8e806b5216c3a68f7235b517fab1ea33a99638f3fab45d",
+  "total_fallbacks": 101,
+  "latest_q_abs_max": 27.431135177612305,
+  "start_level": 3,
+  "obstacle_stage": 0,
+  "completed_groups": [
+    "T3-Diff-UKQP"
+  ],
+  "reason": "CPU fallback rate 101/10000 exceeds 1.0% at step 179422",
+  "exception": "TrainingGate",
+  "gate_triggered": true,
+  "pause_gate": "configured_training_gate",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage5a_t3_synergy/train_stage5a.py\", line 259, in main\n    results.append(run_group(cfg, group, frozen, progress))\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage5a_t3_synergy/train_stage5a.py\", line 174, in run_group\n    record_fallback(core, step, trace[\"fallback\"])\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage5a_t3_synergy/train_stage5a.py\", line 61, in record_fallback\n    raise TrainingGate(f\"CPU fallback rate {len(frames)}/{FALLBACK_SPAN} exceeds 1.0% at step {step}\")\nTrainingGate: CPU fallback rate 101/10000 exceeds 1.0% at step 179422\n",
+  "rolling_cpu_fallbacks_10k": 101,
+  "roll_fallback_rate": 0.0101
+}

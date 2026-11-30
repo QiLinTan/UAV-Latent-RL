@@ -1,0 +1,85 @@
+{
+  "status": "STOPPED_GATE",
+  "step": 5000,
+  "group": "E2",
+  "reason": "fixed_success_drop_gt_two",
+  "result": {
+    "cases": 40,
+    "outcomes": {
+      "success": 33,
+      "timeout": 7
+    },
+    "success": 33,
+    "severe": 0,
+    "solver_bad": 0,
+    "jerk_mean": 2.488624659457939,
+    "tracking_rmse_mean": 0.12267052769630245,
+    "mean_success_seconds": 23.13813131313131,
+    "near": 904,
+    "decisions": 15677,
+    "intervention_rate": 0.06933724564648848,
+    "near_intervention_rate": 0.7599557522123894,
+    "correction_mean": 0.033370074119374225,
+    "correction_p95": 0.28169480520232937,
+    "near_correction_mean": 0.341166602641737,
+    "flips": 209,
+    "ref_misses": 142,
+    "actual_misses": 128,
+    "quick_flip_returns": 51,
+    "timing": {
+      "actor_us": {
+        "p50": 714.827,
+        "p95": 1004.5749999999987,
+        "p99": 2266.155399999996,
+        "maximum": 10776.947
+      },
+      "feature_us": {
+        "p50": 903.127,
+        "p95": 1425.552599999997,
+        "p99": 3293.881799999998,
+        "maximum": 14507.518
+      }
+    },
+    "feature_reasons": {
+      "valid": 15677
+    },
+    "challenges": {
+      "front": {
+        "cases": 3,
+        "severe": 0,
+        "progress": 2.0284740838063184,
+        "intervention_rate": 0.46111111111111114,
+        "correction_mean": 0.21940280381401323,
+        "max_slow_s": 0.0
+      },
+      "narrow": {
+        "cases": 3,
+        "severe": 0,
+        "progress": 1.879504918711783,
+        "intervention_rate": 0.5833333333333334,
+        "correction_mean": 0.3486751598199576,
+        "max_slow_s": 0.3333333333333333
+      },
+      "side": {
+        "cases": 3,
+        "severe": 0,
+        "progress": 2.8281004546127435,
+        "intervention_rate": 0.22777777777777777,
+        "correction_mean": 0.11567318318029707,
+        "max_slow_s": 0.0
+      },
+      "turns": {
+        "cases": 3,
+        "severe": 0,
+        "progress": 1.3097563940625145,
+        "intervention_rate": 0.0,
+        "correction_mean": 0.0,
+        "max_slow_s": 0.0
+      }
+    }
+  },
+  "training_outcomes": {
+    "success": 11,
+    "timeout": 1
+  }
+}

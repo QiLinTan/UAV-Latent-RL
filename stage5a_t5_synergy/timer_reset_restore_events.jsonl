@@ -1,0 +1,1 @@
+{"step":172000,"tape_check":"Checkpoint controller drift exceeds reconstruction roundoff","tape_rigid_errors":{"position":1.836042429204099e-11,"quat":2.6602981970103023e-12,"velocity":2.7589500128932798e-11,"omega":5.343207186382301e-11},"restored_bullet_exact":true,"restored_controller_exact":true,"restored_lidar_exact":true}

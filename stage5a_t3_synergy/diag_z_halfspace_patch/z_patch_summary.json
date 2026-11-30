@@ -1,0 +1,404 @@
+{
+  "ticket": "Stage5A-Diag-ZHalfspace-Patch",
+  "status": "complete",
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "training_steps": 0,
+  "pair_count": 104,
+  "solver_time_limit_ms": 66.66666666666667,
+  "retries": 0,
+  "cohorts": {
+    "D1": {
+      "unpatched": {
+        "episodes": 20,
+        "arrival": 14,
+        "collision": 6,
+        "timeout": 0,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 14,
+          "collision": 6
+        },
+        "true_opening_passes": null,
+        "minimum_clearance_p10_m": -0.0004856458082925826,
+        "jerk_rms_mps3": 108.33600879500813,
+        "jerk_pre_contact_mps3": 2.9327523084511435,
+        "tracking_rmse_mps": 0.059018818791196664,
+        "M_max": 16,
+        "solver_p99_ms": 1.1702896801034497,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 2477
+      },
+      "patched": {
+        "episodes": 20,
+        "arrival": 14,
+        "collision": 4,
+        "timeout": 2,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 14,
+          "collision": 4,
+          "timeout": 2
+        },
+        "true_opening_passes": null,
+        "minimum_clearance_p10_m": -5.0878472841705355e-05,
+        "jerk_rms_mps3": 98.84747955313117,
+        "jerk_pre_contact_mps3": 2.674350175137508,
+        "tracking_rmse_mps": 0.05364509260852691,
+        "M_max": 17,
+        "solver_p99_ms": 1.4988538700020717,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 2962
+      }
+    },
+    "D2": {
+      "unpatched": {
+        "episodes": 20,
+        "arrival": 14,
+        "collision": 3,
+        "timeout": 3,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 14,
+          "collision": 3,
+          "timeout": 3
+        },
+        "true_opening_passes": 13,
+        "minimum_clearance_p10_m": -0.03735520587719507,
+        "jerk_rms_mps3": 4.589148754767347,
+        "jerk_pre_contact_mps3": 4.066992198241787,
+        "tracking_rmse_mps": 0.08292733316744196,
+        "M_max": 16,
+        "solver_p99_ms": 1.3573960700432428,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 4832
+      },
+      "patched": {
+        "episodes": 20,
+        "arrival": 17,
+        "collision": 0,
+        "timeout": 3,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 17,
+          "timeout": 3
+        },
+        "true_opening_passes": 16,
+        "minimum_clearance_p10_m": 0.007738605631650599,
+        "jerk_rms_mps3": 4.0339639535476515,
+        "jerk_pre_contact_mps3": 4.0339639535476515,
+        "tracking_rmse_mps": 0.08159408424368099,
+        "M_max": 17,
+        "solver_p99_ms": 1.6666115199978961,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 5035
+      }
+    },
+    "D3": {
+      "unpatched": {
+        "episodes": 20,
+        "arrival": 18,
+        "collision": 2,
+        "timeout": 0,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 18,
+          "collision": 2
+        },
+        "true_opening_passes": null,
+        "minimum_clearance_p10_m": 0.13234899719541493,
+        "jerk_rms_mps3": 3.1917326363655976,
+        "jerk_pre_contact_mps3": 2.2297913741886393,
+        "tracking_rmse_mps": 0.04131535286797545,
+        "M_max": 33,
+        "solver_p99_ms": 1.179439000225102,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 5501
+      },
+      "patched": {
+        "episodes": 20,
+        "arrival": 20,
+        "collision": 0,
+        "timeout": 0,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 20
+        },
+        "true_opening_passes": null,
+        "minimum_clearance_p10_m": 0.13839369014676858,
+        "jerk_rms_mps3": 2.268201149256444,
+        "jerk_pre_contact_mps3": 2.268201149256444,
+        "tracking_rmse_mps": 0.04245513108312138,
+        "M_max": 13,
+        "solver_p99_ms": 1.2829877599979507,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 5639
+      }
+    },
+    "A_aperture": {
+      "unpatched": {
+        "episodes": 24,
+        "arrival": 23,
+        "collision": 0,
+        "timeout": 1,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 23,
+          "timeout": 1
+        },
+        "true_opening_passes": 22,
+        "minimum_clearance_p10_m": 0.13544796347618104,
+        "jerk_rms_mps3": 4.593493231318411,
+        "jerk_pre_contact_mps3": 4.593493231318411,
+        "tracking_rmse_mps": 0.08714368622067899,
+        "M_max": 14,
+        "solver_p99_ms": 1.4292196601127216,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 3324
+      },
+      "patched": {
+        "episodes": 24,
+        "arrival": 23,
+        "collision": 0,
+        "timeout": 1,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 23,
+          "timeout": 1
+        },
+        "true_opening_passes": 22,
+        "minimum_clearance_p10_m": 0.13544796347618104,
+        "jerk_rms_mps3": 4.593493231318411,
+        "jerk_pre_contact_mps3": 4.593493231318411,
+        "tracking_rmse_mps": 0.08714368622067899,
+        "M_max": 14,
+        "solver_p99_ms": 1.558218769999655,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 3324
+      }
+    },
+    "B": {
+      "unpatched": {
+        "episodes": 20,
+        "arrival": 20,
+        "collision": 0,
+        "timeout": 0,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 20
+        },
+        "true_opening_passes": null,
+        "minimum_clearance_p10_m": 0.16586343767086428,
+        "jerk_rms_mps3": 3.057919345525818,
+        "jerk_pre_contact_mps3": 3.057919345525818,
+        "tracking_rmse_mps": 0.05649330262613387,
+        "M_max": 14,
+        "solver_p99_ms": 1.3044385200009814,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 6853
+      },
+      "patched": {
+        "episodes": 20,
+        "arrival": 20,
+        "collision": 0,
+        "timeout": 0,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 20
+        },
+        "true_opening_passes": null,
+        "minimum_clearance_p10_m": 0.16586343767086428,
+        "jerk_rms_mps3": 3.057919345525818,
+        "jerk_pre_contact_mps3": 3.057919345525818,
+        "tracking_rmse_mps": 0.05649330262613387,
+        "M_max": 14,
+        "solver_p99_ms": 1.1874904799964254,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 6853
+      }
+    },
+    "all": {
+      "unpatched": {
+        "episodes": 104,
+        "arrival": 89,
+        "collision": 11,
+        "timeout": 4,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 89,
+          "collision": 11,
+          "timeout": 4
+        },
+        "true_opening_passes": 35,
+        "minimum_clearance_p10_m": 0.0002821071352667619,
+        "jerk_rms_mps3": 35.70306237249581,
+        "jerk_pre_contact_mps3": 3.3807613441390405,
+        "tracking_rmse_mps": 0.06540674957972384,
+        "M_max": 33,
+        "solver_p99_ms": 1.297410419920196,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 22987
+      },
+      "patched": {
+        "episodes": 104,
+        "arrival": 94,
+        "collision": 4,
+        "timeout": 6,
+        "out_of_bounds": 0,
+        "other_terminal": 0,
+        "terminal_counts": {
+          "success": 94,
+          "collision": 4,
+          "timeout": 6
+        },
+        "true_opening_passes": 38,
+        "minimum_clearance_p10_m": 0.02060797447378776,
+        "jerk_rms_mps3": 34.987155999416046,
+        "jerk_pre_contact_mps3": 3.3440156270832375,
+        "tracking_rmse_mps": 0.06457678785258027,
+        "M_max": 17,
+        "solver_p99_ms": 1.478084799996113,
+        "solver_over_66_67_ms": 0,
+        "fallbacks": 0,
+        "decisions": 23813
+      }
+    }
+  },
+  "original_collision_cases": [
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_02",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "collision",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_04",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "collision",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_06",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "timeout",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_08",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "collision",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_10",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "collision",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_12",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "timeout",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D2",
+      "scenario_id": "suite_d_d2_08",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "success",
+      "unpatched_opening_passed": false,
+      "patched_opening_passed": true
+    },
+    {
+      "suite": "D2",
+      "scenario_id": "suite_d_d2_12",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "success",
+      "unpatched_opening_passed": false,
+      "patched_opening_passed": true
+    },
+    {
+      "suite": "D2",
+      "scenario_id": "suite_d_d2_17",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "success",
+      "unpatched_opening_passed": false,
+      "patched_opening_passed": true
+    },
+    {
+      "suite": "D3",
+      "scenario_id": "suite_d_d3_05",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "success",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D3",
+      "scenario_id": "suite_d_d3_18",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "success",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    }
+  ],
+  "new_collisions": [],
+  "new_timeouts": [
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_06",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "timeout",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_12",
+      "unpatched_terminal": "collision",
+      "patched_terminal": "timeout",
+      "unpatched_opening_passed": null,
+      "patched_opening_passed": null
+    }
+  ],
+  "opening_losses": [],
+  "baseline_pre_contact_proxy_cases": 93,
+  "methodology": {
+    "unpatched": "Read only from Tier 1. The eleven original collisions use their archived high-rate contact replays. Other archived episodes use full Jerk as a pre-contact proxy because no intra-episode contact signal was recorded.",
+    "timing": "Native QP assembly/solve/validation elapsed time, matching Tier 1. Different host sessions, so timing is descriptive."
+  }
+}

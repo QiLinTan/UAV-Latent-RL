@@ -1,0 +1,70 @@
+{
+  "ticket": "Stage4.1b-GPU-Forward-Speedup",
+  "stage41_assets": {
+    "diff_uk_qp_gpu.py": "f63a77683c3fb44b75b0b800504d958cc73c7f1ed21c9b38024fb77f791c1e01",
+    "stage4_1_gate_report.json": "9c3073b58a19f45b806e3bc67c704c87e49edcfd841b7f313ccc6b87f66a173a",
+    "contract_audit.json": "91223975c20cc08c5b218d92d09d6260a5b4b15203fd2a1bc873da0584e31d9c",
+    "real_frames_1000.npz": "87a1e75e5414cffa204ae703ce84f848c908550da5b1751bdfd9044e01a749e7"
+  },
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "triton": "3.6.0",
+  "toolchain": {
+    "nvcc": null,
+    "g++": null,
+    "gcc": null,
+    "clang++": null,
+    "cl": null,
+    "ninja": null
+  },
+  "original_650_step_admm": {
+    "batch": 256,
+    "K": 36,
+    "profiled_steps": 10,
+    "segment": "steps 321\u2013330; CUDA events captured inside one graph; shares of instrumented groups",
+    "components": {
+      "matrix_multiply": {
+        "segment_10_ms": 0.8499200083315372,
+        "mean_step_ms": 0.08499200083315372,
+        "share": 0.2550192546050148
+      },
+      "cholesky_solve": {
+        "segment_10_ms": 0.12390400283038616,
+        "mean_step_ms": 0.012390400283038616,
+        "share": 0.03717750627663421
+      },
+      "relaxation_and_elementwise": {
+        "segment_10_ms": 0.6686719972640276,
+        "mean_step_ms": 0.06686719972640276,
+        "share": 0.20063562764250237
+      },
+      "l2_ball_projection": {
+        "segment_10_ms": 0.4225600017234683,
+        "mean_step_ms": 0.04225600017234683,
+        "share": 0.12678950443460701
+      },
+      "sort_cumsum_4": {
+        "segment_10_ms": 1.0332159772515297,
+        "mean_step_ms": 0.10332159772515297,
+        "share": 0.3100173731430673
+      },
+      "sort_cumsum_8": {
+        "segment_10_ms": 0.165888000279665,
+        "mean_step_ms": 0.016588800027966498,
+        "share": 0.04977484206105952
+      },
+      "dual_update": {
+        "segment_10_ms": 0.06860800134018064,
+        "mean_step_ms": 0.006860800134018063,
+        "share": 0.020585891837114786
+      }
+    }
+  },
+  "torch_compile": {
+    "api_available": true,
+    "gpu_probe_passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage4_diff_ukqp/stage4_1b_fast/profile_original.py\", line 29, in compile_probe\n    torch.testing.assert_close(f(x, x), x * 4)\n  File \"/opt/uav-training-20261103/venv/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py\", line 1038, in compile_wrapper\n    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1\n  File \"/opt/uav-training-20261103/venv/lib/python3.10/site-packages/torch/_inductor/compile_fx.py\", line 1053, in _compile_fx_inner\n    raise InductorError(e, currentframe()).with_traceback(\n  File \"/opt/uav-training-20261103/venv/lib/python3.10/site-packages/torch/_inductor/compile_fx.py\", line 1037, in _compile_fx_inner\n    mb_compiled_graph = fx_codegen_and_compile(\n  File \"/opt/uav-training-20261103/venv/lib/python3.10/site-packages/torch/_inductor/compile_fx.py\", line 1798, in fx_codegen_and_compile\n    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)\ntorch._inductor.exc.InductorError: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS=\"+dynamo\"\n\n"
+  },
+  "corrected_moreau_gradient": "Use sigma * (shifted_y - prox) = mu + sigma * (primal - prox)."
+}

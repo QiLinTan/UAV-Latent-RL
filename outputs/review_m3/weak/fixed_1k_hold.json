@@ -1,0 +1,24 @@
+{
+  "evaluated_checkpoint": 1000,
+  "success": 33,
+  "severe": 0,
+  "last_status_before_hold": {
+    "status": "TRAINING",
+    "step": 3800,
+    "group": "E0",
+    "counts": {
+      "3": 1334,
+      "1": 334,
+      "2": 1212,
+      "0": 920
+    },
+    "outcomes": {
+      "success": 8,
+      "timeout": 1
+    },
+    "steps_per_second": 9.493204885361221,
+    "feature_norms": {}
+  },
+  "signal_sent": true,
+  "reason": "fixed_full_1k_gate_failed"
+}

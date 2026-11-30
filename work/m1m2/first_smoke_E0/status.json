@@ -1,0 +1,6 @@
+{
+  "status": "FAILED",
+  "step": 100,
+  "group": "E0",
+  "error": "AssertionError('Tensor-likes are not equal!\\n\\nMismatched elements: 324 / 432 (75.0%)\\nGreatest absolute difference: 0.00858733057975769 at index (12, 1, 1, 0)\\nGreatest relative difference: 5.806556224822998 at index (6, 1, 0, 1)')"
+}

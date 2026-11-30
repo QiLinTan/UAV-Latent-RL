@@ -1,0 +1,2344 @@
+{
+  "M1_s3_00_parent": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 0,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 22.766666666666666,
+      "final_distance": 0.1999907350393897,
+      "geometry": "7cdc35acaf9921d9074626de6fbabedfef20968007d1bf9f089ac8ae7066d1f4",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2000_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 342,
+      "mean_correction": 0.018670801906038377,
+      "fraction_corrected": 0.06140350877192982,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M1_s3_00_E0_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 0,
+      "arm": "E0_1k",
+      "outcome": "success",
+      "elapsed": 26.708333333333332,
+      "final_distance": 0.19787711263593402,
+      "geometry": "7cdc35acaf9921d9074626de6fbabedfef20968007d1bf9f089ac8ae7066d1f4",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2000_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 401,
+      "mean_correction": 0.07843796980057695,
+      "fraction_corrected": 0.16957605985037408,
+      "first_low_progress": 211,
+      "low_progress": 0.046679244299760114,
+      "first_window": {
+        "correction": 0.48351049328491336,
+        "active": 15,
+        "raw_speed": 0.7999999877821203,
+        "safe_speed": 0.47934254435027046,
+        "actual_speed": 0.3158763774820936,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 13,
+      "jerk_goal_component_not_yet_available": 2,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.4697746293008002,
+        0.015305307702188029,
+        0.020041897366391476,
+        0.03621960636482008
+      ],
+      "active_projection": 15
+    }
+  },
+  "M1_s3_00_E1_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 0,
+      "arm": "E1_1k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 3.4412675238073716,
+      "geometry": "7cdc35acaf9921d9074626de6fbabedfef20968007d1bf9f089ac8ae7066d1f4",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2000_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.33561146748678544,
+      "fraction_corrected": 0.8535773710482529,
+      "first_low_progress": 324,
+      "low_progress": 0.04693825314880229,
+      "first_window": {
+        "correction": 0.5365791726921375,
+        "active": 15,
+        "raw_speed": 0.7975411342681846,
+        "safe_speed": 0.5611437256089464,
+        "actual_speed": 0.27454237958325695,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 1,
+      "projection_removes_goal_component": 10,
+      "jerk_goal_component_not_yet_available": 3,
+      "tracking_goal_component_not_yet_available": 2,
+      "means": [
+        0.3723727794997004,
+        0.053880606473799636,
+        0.05062493052420081,
+        0.04002061625499378
+      ],
+      "active_projection": 15
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.0011605218605236433,
+      "direct_action_delta_over_point1": 0,
+      "full_distance_to_e0": 0.5999929527883715,
+      "muted_distance_to_e0": 0.5999495034354866,
+      "muted_action_closer_to_e0": 12,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -9.101291942315015e-11,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M1_s3_09_parent": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 9,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 25.7,
+      "final_distance": 0.19770183359851387,
+      "geometry": "441765361676df2110d8ec914ee9739629aba6cdc375066b4f281ae1c189d412",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2009_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 386,
+      "mean_correction": 0.1444086925048942,
+      "fraction_corrected": 0.31865284974093266,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M1_s3_09_E0_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 9,
+      "arm": "E0_1k",
+      "outcome": "success",
+      "elapsed": 27.333333333333332,
+      "final_distance": 0.19905482439353775,
+      "geometry": "441765361676df2110d8ec914ee9739629aba6cdc375066b4f281ae1c189d412",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2009_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 410,
+      "mean_correction": 0.1407618205703023,
+      "fraction_corrected": 0.28292682926829266,
+      "first_low_progress": 137,
+      "low_progress": 0.03293603844478987,
+      "first_window": {
+        "correction": 0.8419229630196656,
+        "active": 15,
+        "raw_speed": 0.7999999796376496,
+        "safe_speed": 0.07604315633660381,
+        "actual_speed": 0.08088852534814794,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 15,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.606875317749909,
+        -0.03747948655213362,
+        0.008473148351286174,
+        0.022873052957573557
+      ],
+      "active_projection": 15
+    }
+  },
+  "M1_s3_09_E1_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 9,
+      "arm": "E1_1k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 3.850976699773278,
+      "geometry": "441765361676df2110d8ec914ee9739629aba6cdc375066b4f281ae1c189d412",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2009_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.34136734286944626,
+      "fraction_corrected": 0.7287853577371048,
+      "first_low_progress": 331,
+      "low_progress": 0.02993365101534229,
+      "first_window": {
+        "correction": 0.7636434395411248,
+        "active": 15,
+        "raw_speed": 0.7784813973925553,
+        "safe_speed": 0.07581836242739248,
+        "actual_speed": 0.18784472581190922,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 14,
+      "projection_removes_goal_component": 1,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        -0.14913598531863811,
+        -0.09816030273431293,
+        -0.046204348399803516,
+        0.015698403579773243
+      ],
+      "active_projection": 15
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.0023289347450115836,
+      "direct_action_delta_over_point1": 0,
+      "full_distance_to_e0": 0.7720982992335707,
+      "muted_distance_to_e0": 0.7727700152457166,
+      "muted_action_closer_to_e0": 15,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -0.0,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M1_s3_11_parent": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 11,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 21.208333333333332,
+      "final_distance": 0.1967215272748435,
+      "geometry": "83b9b11bf8540793d93d0847acd7293c7ad0515918a654b4aa739bd57c7e9c4e",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2011_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 319,
+      "mean_correction": 0.006595380049152741,
+      "fraction_corrected": 0.018808777429467086,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M1_s3_11_E0_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 11,
+      "arm": "E0_1k",
+      "outcome": "success",
+      "elapsed": 26.641666666666666,
+      "final_distance": 0.19803134662860203,
+      "geometry": "83b9b11bf8540793d93d0847acd7293c7ad0515918a654b4aa739bd57c7e9c4e",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2011_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 400,
+      "mean_correction": 0.14943427575714718,
+      "fraction_corrected": 0.3725,
+      "first_low_progress": 296,
+      "low_progress": 0.033304348631074454,
+      "first_window": {
+        "correction": 0.6336645369556565,
+        "active": 15,
+        "raw_speed": 0.7966656924314519,
+        "safe_speed": 0.33380797709329385,
+        "actual_speed": 0.3430102717296455,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 13,
+      "jerk_goal_component_not_yet_available": 2,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.5118859879683806,
+        -0.051101652614520696,
+        -0.013731447973745054,
+        0.020975905081165782
+      ],
+      "active_projection": 15
+    }
+  },
+  "M1_s3_11_E1_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 11,
+      "arm": "E1_1k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 0.6895571545115503,
+      "geometry": "83b9b11bf8540793d93d0847acd7293c7ad0515918a654b4aa739bd57c7e9c4e",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2011_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.32356867641255704,
+      "fraction_corrected": 0.7004991680532446,
+      "first_low_progress": 192,
+      "low_progress": 0.04793276588615569,
+      "first_window": {
+        "correction": 0.8117449991717474,
+        "active": 15,
+        "raw_speed": 0.7999999890549984,
+        "safe_speed": 0.11179362935162249,
+        "actual_speed": 0.07845426594933932,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 15,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.5398887725958099,
+        0.0008594057039861856,
+        0.03339993256021159,
+        0.039309819166279764
+      ],
+      "active_projection": 15
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.00026220213502121275,
+      "direct_action_delta_over_point1": 0,
+      "full_distance_to_e0": 0.1953152092209934,
+      "muted_distance_to_e0": 0.19503737215562356,
+      "muted_action_closer_to_e0": 24,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": 1.609823385706477e-14,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M1_s3_13_parent": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 13,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 21.65833333333333,
+      "final_distance": 0.197622028721326,
+      "geometry": "877f011bd8f371f9f1d240bf5c20c108441883712cff376da965d05baead3b97",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2013_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 325,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M1_s3_13_E0_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 13,
+      "arm": "E0_1k",
+      "outcome": "success",
+      "elapsed": 22.266666666666666,
+      "final_distance": 0.19747530655535472,
+      "geometry": "877f011bd8f371f9f1d240bf5c20c108441883712cff376da965d05baead3b97",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2013_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 334,
+      "mean_correction": 0.03640572916368213,
+      "fraction_corrected": 0.12874251497005987,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M1_s3_13_E1_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 13,
+      "arm": "E1_1k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 1.9371716382468311,
+      "geometry": "877f011bd8f371f9f1d240bf5c20c108441883712cff376da965d05baead3b97",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2013_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.2084562303889775,
+      "fraction_corrected": 0.5956738768718802,
+      "first_low_progress": 366,
+      "low_progress": 0.028561496148042487,
+      "first_window": {
+        "correction": 0.2811106512860452,
+        "active": 14,
+        "raw_speed": 0.745665652694329,
+        "safe_speed": 0.5523521139175038,
+        "actual_speed": 0.28644275795742924,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 13,
+      "projection_removes_goal_component": 0,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        -0.22676203232584466,
+        -0.3671535225074038,
+        -0.12777143513124986,
+        0.006245601830031079
+      ],
+      "active_projection": 14
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.004626614299292375,
+      "direct_action_delta_over_point1": 0,
+      "full_distance_to_e0": 0.253994082205863,
+      "muted_distance_to_e0": 0.2686109846082622,
+      "muted_action_closer_to_e0": 18,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": 6.778552458307219e-05,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M1_s3_16_parent": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 16,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 22.675,
+      "final_distance": 0.19645553331919396,
+      "geometry": "3a315a75fa1a2babb9694b0e0d61343f10c398819026b936d864bb7c07bb0ee3",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2016_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 341,
+      "mean_correction": 0.07540677582396432,
+      "fraction_corrected": 0.16422287390029325,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M1_s3_16_E0_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 16,
+      "arm": "E0_1k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 1.3355227423840683,
+      "geometry": "3a315a75fa1a2babb9694b0e0d61343f10c398819026b936d864bb7c07bb0ee3",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2016_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.22154939420033373,
+      "fraction_corrected": 0.4459234608985025,
+      "first_low_progress": 362,
+      "low_progress": 0.019502205757481628,
+      "first_window": {
+        "correction": 0.516753748130138,
+        "active": 15,
+        "raw_speed": 0.7591058910533548,
+        "safe_speed": 0.37467673310103755,
+        "actual_speed": 0.49554838820164165,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 4,
+      "projection_removes_goal_component": 5,
+      "jerk_goal_component_not_yet_available": 6,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.31233811213358315,
+        -0.03783258638315092,
+        0.004803982939282031,
+        0.01406962579249409
+      ],
+      "active_projection": 15
+    }
+  },
+  "M1_s3_16_E1_1k": {
+    "rollout": {
+      "study": "M1",
+      "stage": 3,
+      "seed": 16,
+      "arm": "E1_1k",
+      "outcome": "success",
+      "elapsed": 39.55,
+      "final_distance": 0.19737436731494598,
+      "geometry": "3a315a75fa1a2babb9694b0e0d61343f10c398819026b936d864bb7c07bb0ee3",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2016_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 594,
+      "mean_correction": 0.3349380861290573,
+      "fraction_corrected": 0.6026936026936027,
+      "first_low_progress": 69,
+      "low_progress": 0.047263208131743895,
+      "first_window": {
+        "correction": 0.8509667641602817,
+        "active": 15,
+        "raw_speed": 0.7999999845131825,
+        "safe_speed": 0.004357386723130314,
+        "actual_speed": 0.055142629840743494,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 15,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.7040238548954947,
+        -0.0020775653911396788,
+        0.030113095780804972,
+        0.04006932463706696
+      ],
+      "active_projection": 15
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.00024890319350219254,
+      "direct_action_delta_over_point1": 0,
+      "full_distance_to_e0": 0.5744474385779536,
+      "muted_distance_to_e0": 0.5743601027521608,
+      "muted_action_closer_to_e0": 13,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -2.0872192862952943e-14,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M2_s0_02_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 2,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 20.666666666666668,
+      "final_distance": 0.19885642737702786,
+      "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2002_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 310,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_02_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 2,
+      "arm": "E0_5k",
+      "outcome": "success",
+      "elapsed": 21.558333333333334,
+      "final_distance": 0.1981717686924818,
+      "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2002_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 324,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_02_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 2,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 20.466666666666665,
+      "final_distance": 0.1993735558468438,
+      "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2002_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 307,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_02_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 2,
+      "arm": "E2_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 0.39180301335404183,
+      "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2002_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null,
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.357080614613108,
+      "direct_action_delta_over_point1": 38,
+      "full_distance_to_e0": 0.9743603394641235,
+      "muted_distance_to_e0": 0.6394226431555612,
+      "muted_action_closer_to_e0": 42,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -0.0,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M2_s0_03_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 3,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 21.308333333333334,
+      "final_distance": 0.19776919202770857,
+      "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2003_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 320,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_03_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 3,
+      "arm": "E0_5k",
+      "outcome": "success",
+      "elapsed": 23.808333333333334,
+      "final_distance": 0.1990039078173552,
+      "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2003_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 358,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_03_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 3,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 21.85,
+      "final_distance": 0.19877830006596275,
+      "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2003_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 328,
+      "mean_correction": 0.06341026756827965,
+      "fraction_corrected": 0.2225609756097561,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_03_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 3,
+      "arm": "E2_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 1.5954120841742185,
+      "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2003_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": 330,
+      "low_progress": -0.12260929323023384,
+      "first_window": {
+        "correction": 0.0,
+        "active": 0,
+        "raw_speed": 0.4966370452254704,
+        "safe_speed": 0.4966370452254704,
+        "actual_speed": 0.3088144302860885,
+        "turns": 2
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 9,
+      "projection_removes_goal_component": 0,
+      "jerk_goal_component_not_yet_available": 6,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        -0.025774458400580777,
+        -0.025774458400580777,
+        -0.11316183541650625,
+        -0.10938076123609582
+      ],
+      "active_projection": 0
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.5671598325194354,
+      "direct_action_delta_over_point1": 41,
+      "full_distance_to_e0": 0.8921687161903432,
+      "muted_distance_to_e0": 0.8360563891675923,
+      "muted_action_closer_to_e0": 33,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -0.0,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M2_s0_08_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 8,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 21.1,
+      "final_distance": 0.19995135285072183,
+      "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2008_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 317,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_08_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 8,
+      "arm": "E0_5k",
+      "outcome": "success",
+      "elapsed": 22.208333333333332,
+      "final_distance": 0.19975332302733884,
+      "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2008_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 334,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_08_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 8,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 20.766666666666666,
+      "final_distance": 0.19690281057580533,
+      "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2008_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 312,
+      "mean_correction": 0.0010488868690011817,
+      "fraction_corrected": 0.003205128205128205,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_08_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 8,
+      "arm": "E2_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 1.817769525252822,
+      "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2008_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.000878542391375414,
+      "fraction_corrected": 0.004991680532445923,
+      "first_low_progress": 348,
+      "low_progress": -0.087704831305224,
+      "first_window": {
+        "correction": 0.0,
+        "active": 0,
+        "raw_speed": 0.7111735896445723,
+        "safe_speed": 0.7111735896445723,
+        "actual_speed": 0.3415103221045512,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 7,
+      "projection_removes_goal_component": 0,
+      "jerk_goal_component_not_yet_available": 5,
+      "tracking_goal_component_not_yet_available": 6,
+      "means": [
+        0.23133482322526722,
+        0.23133482322526722,
+        0.012303331399280765,
+        -0.06814936799388267
+      ],
+      "active_projection": 0
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.460866299634187,
+      "direct_action_delta_over_point1": 40,
+      "full_distance_to_e0": 1.1200659312660346,
+      "muted_distance_to_e0": 0.8590536640762033,
+      "muted_action_closer_to_e0": 42,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -0.0,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M2_s0_18_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 18,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 20.858333333333334,
+      "final_distance": 0.19821941349360792,
+      "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2018_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 313,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_18_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 18,
+      "arm": "E0_5k",
+      "outcome": "success",
+      "elapsed": 22.133333333333333,
+      "final_distance": 0.19934585471967117,
+      "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2018_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 332,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_18_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 18,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 21.45,
+      "final_distance": 0.19669997738404277,
+      "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2018_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 322,
+      "mean_correction": 0.0004259882291061073,
+      "fraction_corrected": 0.003105590062111801,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_18_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 18,
+      "arm": "E2_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 0.5943071372181296,
+      "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2018_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": 339,
+      "low_progress": -0.15602209336042594,
+      "first_window": {
+        "correction": 0.0,
+        "active": 0,
+        "raw_speed": 0.6246324462099336,
+        "safe_speed": 0.6246324462099336,
+        "actual_speed": 0.21386622212108808,
+        "turns": 2
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 7,
+      "projection_removes_goal_component": 0,
+      "jerk_goal_component_not_yet_available": 6,
+      "tracking_goal_component_not_yet_available": 2,
+      "means": [
+        0.05156150259631211,
+        0.05156150259631211,
+        -0.09286749326319069,
+        -0.1473879195219791
+      ],
+      "active_projection": 0
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.3905859451603599,
+      "direct_action_delta_over_point1": 44,
+      "full_distance_to_e0": 0.6548858189048289,
+      "muted_distance_to_e0": 0.7423908329469721,
+      "muted_action_closer_to_e0": 17,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -0.0,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M2_s0_19_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 19,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 21.966666666666665,
+      "final_distance": 0.1948787284795551,
+      "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2019_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 330,
+      "mean_correction": 0.02335170572666882,
+      "fraction_corrected": 0.07575757575757576,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_19_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 19,
+      "arm": "E0_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 0.7118774201442312,
+      "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2019_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.018081818241549426,
+      "fraction_corrected": 0.036605657237936774,
+      "first_low_progress": 344,
+      "low_progress": -0.2039682954030403,
+      "first_window": {
+        "correction": 0.0,
+        "active": 0,
+        "raw_speed": 0.6738682574705751,
+        "safe_speed": 0.6738682574705751,
+        "actual_speed": 0.31301055762741375,
+        "turns": 1
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 11,
+      "projection_removes_goal_component": 0,
+      "jerk_goal_component_not_yet_available": 4,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        -0.2634629994018409,
+        -0.2634629994018409,
+        -0.16485141505932122,
+        -0.19669630448024072
+      ],
+      "active_projection": 0
+    }
+  },
+  "M2_s0_19_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 19,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 21.275,
+      "final_distance": 0.1978806562811062,
+      "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2019_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 320,
+      "mean_correction": 0.021790808981167933,
+      "fraction_corrected": 0.046875,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_19_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 19,
+      "arm": "E2_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 1.1196256010798922,
+      "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2019_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.036907151048117835,
+      "fraction_corrected": 0.06988352745424292,
+      "first_low_progress": 238,
+      "low_progress": 0.04657752689362926,
+      "first_window": {
+        "correction": 0.4811302703124817,
+        "active": 14,
+        "raw_speed": 0.7606278112986381,
+        "safe_speed": 0.460711260491211,
+        "actual_speed": 0.2924334120888357,
+        "turns": 2
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 4,
+      "projection_removes_goal_component": 8,
+      "jerk_goal_component_not_yet_available": 3,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.4056696839970612,
+        -0.02050000847685347,
+        0.007801280051884995,
+        0.03335160601383003
+      ],
+      "active_projection": 14
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.09621865537895932,
+      "direct_action_delta_over_point1": 22,
+      "full_distance_to_e0": 0.34665590518744194,
+      "muted_distance_to_e0": 0.3083313534750573,
+      "muted_action_closer_to_e0": 26,
+      "lower_correction_with_muting": 10,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -0.0,
+      "low_velocity_mismatch_cases": 1
+    }
+  },
+  "M2_s3_01_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 1,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 26.716666666666665,
+      "final_distance": 0.19675570270860712,
+      "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2001_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 401,
+      "mean_correction": 0.17812709571134494,
+      "fraction_corrected": 0.3516209476309227,
+      "first_low_progress": 142,
+      "low_progress": 0.0471215137217289,
+      "first_window": {
+        "correction": 0.5675767415699556,
+        "active": 15,
+        "raw_speed": 0.7999964572293283,
+        "safe_speed": 0.3197362098971285,
+        "actual_speed": 0.3023940622154225,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 4,
+      "projection_removes_goal_component": 7,
+      "jerk_goal_component_not_yet_available": 3,
+      "tracking_goal_component_not_yet_available": 1,
+      "means": [
+        0.4172882579768721,
+        0.029739922782339098,
+        0.0321416642359595,
+        0.037491480395208214
+      ],
+      "active_projection": 15
+    }
+  },
+  "M2_s3_01_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 1,
+      "arm": "E0_5k",
+      "outcome": "success",
+      "elapsed": 27.724999999999998,
+      "final_distance": 0.19847849804009418,
+      "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2001_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 416,
+      "mean_correction": 0.13507874182764198,
+      "fraction_corrected": 0.29086538461538464,
+      "first_low_progress": 338,
+      "low_progress": 0.02693796386082803,
+      "first_window": {
+        "correction": 0.40983818454871856,
+        "active": 15,
+        "raw_speed": 0.7995127330444962,
+        "safe_speed": 0.5910144587940678,
+        "actual_speed": 0.3635193061487631,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 8,
+      "jerk_goal_component_not_yet_available": 5,
+      "tracking_goal_component_not_yet_available": 2,
+      "means": [
+        0.49025276485068614,
+        0.09557516014902448,
+        0.05026573398843617,
+        0.022172269706405026
+      ],
+      "active_projection": 15
+    }
+  },
+  "M2_s3_01_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 1,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 24.525,
+      "final_distance": 0.1989850232650757,
+      "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2001_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 368,
+      "mean_correction": 0.05695571687939046,
+      "fraction_corrected": 0.1793478260869565,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s3_01_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 1,
+      "arm": "E2_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 0.9544951563731064,
+      "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2001_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.10673540013176396,
+      "fraction_corrected": 0.20632279534109818,
+      "first_low_progress": 321,
+      "low_progress": 0.049024605061288806,
+      "first_window": {
+        "correction": 0.7483669768917195,
+        "active": 15,
+        "raw_speed": 0.7982064397768484,
+        "safe_speed": 0.12284300761222472,
+        "actual_speed": 0.06838150831696682,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 15,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.7304448617094177,
+        0.031149014292964333,
+        0.04741679171483835,
+        0.04354426710977555
+      ],
+      "active_projection": 15
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.06029995379602978,
+      "direct_action_delta_over_point1": 15,
+      "full_distance_to_e0": 0.3436169760608396,
+      "muted_distance_to_e0": 0.31609450883184487,
+      "muted_action_closer_to_e0": 32,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -7.893120051327696e-05,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M2_s3_10_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 10,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 22.983333333333334,
+      "final_distance": 0.1958104545655809,
+      "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 345,
+      "mean_correction": 0.03201890556682564,
+      "fraction_corrected": 0.09855072463768116,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s3_10_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 10,
+      "arm": "E0_5k",
+      "outcome": "success",
+      "elapsed": 25.183333333333334,
+      "final_distance": 0.19878695896970822,
+      "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 378,
+      "mean_correction": 0.04174531100288278,
+      "fraction_corrected": 0.11375661375661375,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s3_10_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 10,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 22.558333333333334,
+      "final_distance": 0.19660451557997247,
+      "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 339,
+      "mean_correction": 0.04793994854499761,
+      "fraction_corrected": 0.10619469026548672,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s3_10_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 3,
+      "seed": 10,
+      "arm": "E2_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 0.49417074925634985,
+      "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.02065205375632533,
+      "fraction_corrected": 0.04326123128119801,
+      "first_low_progress": 334,
+      "low_progress": 0.043146360073775036,
+      "first_window": {
+        "correction": 0.0,
+        "active": 0,
+        "raw_speed": 0.6430675778002956,
+        "safe_speed": 0.6430675778002956,
+        "actual_speed": 0.4389696214159982,
+        "turns": 3
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 6,
+      "projection_removes_goal_component": 0,
+      "jerk_goal_component_not_yet_available": 5,
+      "tracking_goal_component_not_yet_available": 1,
+      "means": [
+        0.1919802529656735,
+        0.1919802529656735,
+        0.0971437831262641,
+        0.05932614639069807
+      ],
+      "active_projection": 0
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.23908531184718626,
+      "direct_action_delta_over_point1": 35,
+      "full_distance_to_e0": 0.6100606888541523,
+      "muted_distance_to_e0": 0.5878267239781564,
+      "muted_action_closer_to_e0": 30,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 0,
+      "median_correction_change_after_muting": -0.0,
+      "low_velocity_mismatch_cases": 0
+    }
+  },
+  "M2_s0_10_parent": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 10,
+      "arm": "parent",
+      "outcome": "success",
+      "elapsed": 20.691666666666666,
+      "final_distance": 0.19930937739237994,
+      "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 311,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_10_E0_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 10,
+      "arm": "E0_5k",
+      "outcome": "timeout",
+      "elapsed": 40.016666666666666,
+      "final_distance": 0.39518012808869574,
+      "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 601,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": 329,
+      "low_progress": 0.04391686781803039,
+      "first_window": {
+        "correction": 0.0,
+        "active": 0,
+        "raw_speed": 0.5318005828446016,
+        "safe_speed": 0.5318005828446016,
+        "actual_speed": 0.22958510811754165,
+        "turns": 2
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 14,
+      "projection_removes_goal_component": 0,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        -0.19437676733257533,
+        -0.19437676733257533,
+        -0.04055094017191497,
+        0.03691223831111656
+      ],
+      "active_projection": 0
+    }
+  },
+  "M2_s0_10_E2_1k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 10,
+      "arm": "E2_1k",
+      "outcome": "success",
+      "elapsed": 20.741666666666667,
+      "final_distance": 0.19812200308132377,
+      "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 312,
+      "mean_correction": 0.0,
+      "fraction_corrected": 0.0,
+      "first_low_progress": null,
+      "low_progress": null,
+      "first_window": null
+    },
+    "stall_goal_components": null
+  },
+  "M2_s0_10_E2_5k": {
+    "rollout": {
+      "study": "M2",
+      "stage": 0,
+      "seed": 10,
+      "arm": "E2_5k",
+      "outcome": "success",
+      "elapsed": 24.275,
+      "final_distance": 0.19887774311890435,
+      "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+      "initial": {
+        "position": [
+          -8.0,
+          0.0,
+          1.0
+        ],
+        "quaternion": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "map_id": "ego_forest_20x10_seed2010_v1",
+        "target": [
+          8.0,
+          0.0,
+          1.0
+        ]
+      },
+      "decisions": 365,
+      "mean_correction": 0.10237754068359915,
+      "fraction_corrected": 0.15342465753424658,
+      "first_low_progress": 111,
+      "low_progress": 0.04591039234445127,
+      "first_window": {
+        "correction": 0.7734253603158951,
+        "active": 15,
+        "raw_speed": 0.7734253602912238,
+        "safe_speed": 2.4851021076978958e-11,
+        "actual_speed": 0.04167544146897535,
+        "turns": 0
+      }
+    },
+    "stall_goal_components": {
+      "steps": 15,
+      "raw_goal_low": 0,
+      "projection_removes_goal_component": 15,
+      "jerk_goal_component_not_yet_available": 0,
+      "tracking_goal_component_not_yet_available": 0,
+      "means": [
+        0.7004180338458876,
+        -0.0010954549872172746,
+        0.03392401260493037,
+        0.038241425674401856
+      ],
+      "active_projection": 15
+    },
+    "counterfactual": {
+      "samples": 45,
+      "direct_action_delta_median": 0.024050652780839295,
+      "direct_action_delta_over_point1": 11,
+      "full_distance_to_e0": 0.48579241379657306,
+      "muted_distance_to_e0": 0.4117019421949256,
+      "muted_action_closer_to_e0": 35,
+      "lower_correction_with_muting": 0,
+      "higher_correction_with_muting": 1,
+      "median_correction_change_after_muting": 6.236011707017042e-12,
+      "low_velocity_mismatch_cases": 0
+    }
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "groups": {
+    "E0": {
+      "checkpoints": {
+        "eval_01000": {
+          "success": 12,
+          "cases": 12,
+          "outcomes": {
+            "success": 12
+          },
+          "severe": 0,
+          "p_intervention": 0.1578826237054085,
+          "near_p_intervention": 0.8163265306122449,
+          "near_obs": 441,
+          "correction_mean": 0.06964630723918067,
+          "correction_p95": 0.6080547015666699,
+          "near_correction_mean": 0.39649488790863263,
+          "tracking_rmse": 0.12077346857145087,
+          "jerk_mean": 2.406129415605303,
+          "flips": 14,
+          "actual_misses": 8,
+          "quick_flip_returns": 4,
+          "mean_success_seconds": 24.118750000000002,
+          "challenge": {},
+          "feature_timing": null,
+          "actor_timing": {
+            "p50": 714.775,
+            "p95": 1300.8760000000002,
+            "p99": 2651.1544400000157,
+            "maximum": 6142.556
+          },
+          "failed_maps": []
+        },
+        "eval_05000": {
+          "success": 38,
+          "cases": 40,
+          "outcomes": {
+            "success": 38,
+            "timeout": 2
+          },
+          "severe": 0,
+          "p_intervention": 0.07402061855670103,
+          "near_p_intervention": 0.7774158523344191,
+          "near_obs": 921,
+          "correction_mean": 0.03494679017217472,
+          "correction_p95": 0.3428101296349007,
+          "near_correction_mean": 0.3427479302445882,
+          "tracking_rmse": 0.11710419847416334,
+          "jerk_mean": 2.492112623012981,
+          "flips": 139,
+          "actual_misses": 83,
+          "quick_flip_returns": 46,
+          "mean_success_seconds": 23.3890350877193,
+          "challenge": {
+            "front": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.212078639200783,
+              "intervention_rate": 0.3888888888888889,
+              "correction_mean": 0.19540854930640142,
+              "max_slow_s": 0.0
+            },
+            "narrow": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.8727033948763099,
+              "intervention_rate": 0.5666666666666667,
+              "correction_mean": 0.35305902372345227,
+              "max_slow_s": 0.26666666666666666
+            },
+            "side": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.8549054230610893,
+              "intervention_rate": 0.2611111111111111,
+              "correction_mean": 0.11840351133379921,
+              "max_slow_s": 0.0
+            },
+            "turns": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.250397737710382,
+              "intervention_rate": 0.0,
+              "correction_mean": 0.0,
+              "max_slow_s": 0.0
+            }
+          },
+          "feature_timing": null,
+          "actor_timing": {
+            "p50": 718.3125,
+            "p95": 1307.9535,
+            "p99": 3081.265470000002,
+            "maximum": 12925.337
+          },
+          "failed_maps": [
+            [
+              0,
+              10,
+              "timeout"
+            ],
+            [
+              0,
+              19,
+              "timeout"
+            ]
+          ]
+        },
+        "eval_full_01000": {
+          "success": 39,
+          "cases": 40,
+          "outcomes": {
+            "success": 39,
+            "timeout": 1
+          },
+          "severe": 0,
+          "p_intervention": 0.15806451612903225,
+          "near_p_intervention": 0.821567106283941,
+          "near_obs": 1289,
+          "correction_mean": 0.06432783119743597,
+          "correction_p95": 0.5459155045720355,
+          "near_correction_mean": 0.3865695316025754,
+          "tracking_rmse": 0.11618630728629853,
+          "jerk_mean": 2.3508445853968203,
+          "flips": 32,
+          "actual_misses": 18,
+          "quick_flip_returns": 10,
+          "mean_success_seconds": 23.32222222222222,
+          "challenge": {
+            "front": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.17802299426118,
+              "intervention_rate": 0.40555555555555556,
+              "correction_mean": 0.19529243244840508,
+              "max_slow_s": 0.0
+            },
+            "narrow": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.9373104332641826,
+              "intervention_rate": 0.5555555555555556,
+              "correction_mean": 0.34295888201245867,
+              "max_slow_s": 0.26666666666666666
+            },
+            "side": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.637852383993207,
+              "intervention_rate": 0.28888888888888886,
+              "correction_mean": 0.1287711607106292,
+              "max_slow_s": 0.0
+            },
+            "turns": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 0.7059230760991188,
+              "intervention_rate": 0.0,
+              "correction_mean": 0.0,
+              "max_slow_s": 0.13333333333333333
+            }
+          },
+          "feature_timing": null,
+          "actor_timing": {
+            "p50": 755.3199999999999,
+            "p95": 1380.8424,
+            "p99": 3966.3387599999987,
+            "maximum": 10155.64
+          },
+          "failed_maps": [
+            [
+              3,
+              16,
+              "timeout"
+            ]
+          ]
+        }
+      },
+      "status": {
+        "status": "PHASE_COMPLETE",
+        "step": 5000,
+        "group": "E0",
+        "training_outcomes": {
+          "success": 13
+        },
+        "counts": {
+          "3": 1797,
+          "1": 341,
+          "2": 1448,
+          "0": 1414
+        },
+        "feature_norms": {}
+      },
+      "smoke_00100": {
+        "step": 100,
+        "physics_and_observation_resume_exact": true,
+        "feature_norms": {},
+        "training_outcomes": {}
+      }
+    },
+    "E1": {
+      "checkpoints": {
+        "eval_01000": {
+          "success": 9,
+          "cases": 12,
+          "outcomes": {
+            "success": 9,
+            "timeout": 3
+          },
+          "severe": 0,
+          "p_intervention": 0.41707364719671813,
+          "near_p_intervention": 0.9123809523809524,
+          "near_obs": 1050,
+          "correction_mean": 0.16979975592753924,
+          "correction_p95": 0.7568458334385747,
+          "near_correction_mean": 0.4701818694842132,
+          "tracking_rmse": 0.11836292636565683,
+          "jerk_mean": 2.2624864532778584,
+          "flips": 38,
+          "actual_misses": 23,
+          "quick_flip_returns": 16,
+          "mean_success_seconds": 24.537037037037038,
+          "challenge": {},
+          "feature_timing": {
+            "p50": 65.822,
+            "p95": 118.5094999999999,
+            "p99": 311.7448999999994,
+            "maximum": 1277.72
+          },
+          "actor_timing": {
+            "p50": 778.358,
+            "p95": 1402.7638999999995,
+            "p99": 3333.0090399999917,
+            "maximum": 8645.863
+          },
+          "failed_maps": [
+            [
+              3,
+              0,
+              "timeout"
+            ],
+            [
+              3,
+              9,
+              "timeout"
+            ],
+            [
+              3,
+              11,
+              "timeout"
+            ]
+          ]
+        },
+        "eval_full_01000": {
+          "success": 36,
+          "cases": 40,
+          "outcomes": {
+            "success": 36,
+            "timeout": 4
+          },
+          "severe": 0,
+          "p_intervention": 0.35746498931877524,
+          "near_p_intervention": 0.8898619063657798,
+          "near_obs": 2969,
+          "correction_mean": 0.14931668593841452,
+          "correction_p95": 0.7717754815384329,
+          "near_correction_mean": 0.4905844934419747,
+          "tracking_rmse": 0.11989548000185199,
+          "jerk_mean": 2.30427929493789,
+          "flips": 128,
+          "actual_misses": 70,
+          "quick_flip_returns": 52,
+          "mean_success_seconds": 26.727546296296293,
+          "challenge": {
+            "front": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.2090175698999093,
+              "intervention_rate": 0.3888888888888889,
+              "correction_mean": 0.17703696696050272,
+              "max_slow_s": 0.0
+            },
+            "narrow": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.9331800759233477,
+              "intervention_rate": 0.5555555555555556,
+              "correction_mean": 0.34234220067888904,
+              "max_slow_s": 0.26666666666666666
+            },
+            "side": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.7311119833338964,
+              "intervention_rate": 0.24444444444444444,
+              "correction_mean": 0.12254691651828836,
+              "max_slow_s": 0.0
+            },
+            "turns": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 0.6823590228104964,
+              "intervention_rate": 0.0,
+              "correction_mean": 0.0,
+              "max_slow_s": 0.0
+            }
+          },
+          "feature_timing": {
+            "p50": 67.554,
+            "p95": 127.9092499999999,
+            "p99": 310.9272800000022,
+            "maximum": 1477.677
+          },
+          "actor_timing": {
+            "p50": 816.9175,
+            "p95": 1480.6228499999997,
+            "p99": 3991.374740000003,
+            "maximum": 9651.257
+          },
+          "failed_maps": [
+            [
+              3,
+              0,
+              "timeout"
+            ],
+            [
+              3,
+              9,
+              "timeout"
+            ],
+            [
+              3,
+              11,
+              "timeout"
+            ],
+            [
+              3,
+              13,
+              "timeout"
+            ]
+          ]
+        }
+      },
+      "status": {
+        "status": "STOPPED_GATE",
+        "step": 1000,
+        "group": "E1",
+        "reason": "sentinel_success_lt_10",
+        "result": {
+          "cases": 12,
+          "outcomes": {
+            "success": 9,
+            "timeout": 3
+          },
+          "success": 9,
+          "severe": 0,
+          "solver_bad": 0,
+          "jerk_mean": 2.2624864532778584,
+          "tracking_rmse_mean": 0.11836292636565683,
+          "mean_success_seconds": 24.537037037037038,
+          "near": 1050,
+          "decisions": 5119,
+          "intervention_rate": 0.41707364719671813,
+          "near_intervention_rate": 0.9123809523809524,
+          "correction_mean": 0.16979975592753924,
+          "correction_p95": 0.7568458334385747,
+          "near_correction_mean": 0.4701818694842132,
+          "flips": 38,
+          "ref_misses": 26,
+          "actual_misses": 23,
+          "quick_flip_returns": 16,
+          "timing": {
+            "actor_us": {
+              "p50": 778.358,
+              "p95": 1402.7638999999995,
+              "p99": 3333.0090399999917,
+              "maximum": 8645.863
+            },
+            "feature_us": {
+              "p50": 65.822,
+              "p95": 118.5094999999999,
+              "p99": 311.7448999999994,
+              "maximum": 1277.72
+            }
+          },
+          "feature_reasons": {},
+          "challenges": {}
+        },
+        "training_outcomes": {
+          "success": 2
+        }
+      },
+      "smoke_00100": {
+        "step": 100,
+        "physics_and_observation_resume_exact": true,
+        "feature_norms": {
+          "actor": 0.0916210412979126,
+          "q1": 0.14272111654281616,
+          "q2": 0.13766303658485413
+        },
+        "training_outcomes": {}
+      }
+    },
+    "E2": {
+      "checkpoints": {
+        "eval_01000": {
+          "success": 12,
+          "cases": 12,
+          "outcomes": {
+            "success": 12
+          },
+          "severe": 0,
+          "p_intervention": 0.07995226730310262,
+          "near_p_intervention": 0.7092511013215859,
+          "near_obs": 227,
+          "correction_mean": 0.03416849118602299,
+          "correction_p95": 0.30000000000049687,
+          "near_correction_mean": 0.2870521046338542,
+          "tracking_rmse": 0.1184846685697788,
+          "jerk_mean": 2.4258042095258667,
+          "flips": 18,
+          "actual_misses": 9,
+          "quick_flip_returns": 8,
+          "mean_success_seconds": 23.247916666666665,
+          "challenge": {},
+          "feature_timing": {
+            "p50": 1148.99,
+            "p95": 2714.6022499999995,
+            "p99": 3934.444399999993,
+            "maximum": 17474.307
+          },
+          "actor_timing": {
+            "p50": 818.9255,
+            "p95": 1452.1282999999999,
+            "p99": 3007.3624599999816,
+            "maximum": 12505.69
+          },
+          "failed_maps": []
+        },
+        "eval_05000": {
+          "success": 33,
+          "cases": 40,
+          "outcomes": {
+            "success": 33,
+            "timeout": 7
+          },
+          "severe": 0,
+          "p_intervention": 0.06933724564648848,
+          "near_p_intervention": 0.7599557522123894,
+          "near_obs": 904,
+          "correction_mean": 0.033370074119374225,
+          "correction_p95": 0.28169480520232937,
+          "near_correction_mean": 0.341166602641737,
+          "tracking_rmse": 0.12267052769630245,
+          "jerk_mean": 2.488624659457939,
+          "flips": 209,
+          "actual_misses": 128,
+          "quick_flip_returns": 51,
+          "mean_success_seconds": 23.13813131313131,
+          "challenge": {
+            "front": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.0284740838063184,
+              "intervention_rate": 0.46111111111111114,
+              "correction_mean": 0.21940280381401323,
+              "max_slow_s": 0.0
+            },
+            "narrow": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.879504918711783,
+              "intervention_rate": 0.5833333333333334,
+              "correction_mean": 0.3486751598199576,
+              "max_slow_s": 0.3333333333333333
+            },
+            "side": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.8281004546127435,
+              "intervention_rate": 0.22777777777777777,
+              "correction_mean": 0.11567318318029707,
+              "max_slow_s": 0.0
+            },
+            "turns": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.3097563940625145,
+              "intervention_rate": 0.0,
+              "correction_mean": 0.0,
+              "max_slow_s": 0.0
+            }
+          },
+          "feature_timing": {
+            "p50": 903.127,
+            "p95": 1425.552599999997,
+            "p99": 3293.881799999998,
+            "maximum": 14507.518
+          },
+          "actor_timing": {
+            "p50": 714.827,
+            "p95": 1004.5749999999987,
+            "p99": 2266.155399999996,
+            "maximum": 10776.947
+          },
+          "failed_maps": [
+            [
+              0,
+              2,
+              "timeout"
+            ],
+            [
+              0,
+              3,
+              "timeout"
+            ],
+            [
+              0,
+              8,
+              "timeout"
+            ],
+            [
+              0,
+              18,
+              "timeout"
+            ],
+            [
+              0,
+              19,
+              "timeout"
+            ],
+            [
+              3,
+              1,
+              "timeout"
+            ],
+            [
+              3,
+              10,
+              "timeout"
+            ]
+          ]
+        },
+        "eval_full_01000": {
+          "success": 40,
+          "cases": 40,
+          "outcomes": {
+            "success": 40
+          },
+          "severe": 0,
+          "p_intervention": 0.07618272007107425,
+          "near_p_intervention": 0.7526080476900149,
+          "near_obs": 671,
+          "correction_mean": 0.03203959263424333,
+          "correction_p95": 0.2849760954256606,
+          "near_correction_mean": 0.319087867718567,
+          "tracking_rmse": 0.11067250529119263,
+          "jerk_mean": 2.341135886466546,
+          "flips": 31,
+          "actual_misses": 19,
+          "quick_flip_returns": 11,
+          "mean_success_seconds": 22.48,
+          "challenge": {
+            "front": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.236686863835542,
+              "intervention_rate": 0.3611111111111111,
+              "correction_mean": 0.1650165902860416,
+              "max_slow_s": 0.0
+            },
+            "narrow": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.8992035452264346,
+              "intervention_rate": 0.5611111111111111,
+              "correction_mean": 0.34564596358717065,
+              "max_slow_s": 0.3333333333333333
+            },
+            "side": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.618073966850237,
+              "intervention_rate": 0.24444444444444444,
+              "correction_mean": 0.11846027792592698,
+              "max_slow_s": 0.0
+            },
+            "turns": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 0.7464553537799504,
+              "intervention_rate": 0.0,
+              "correction_mean": 0.0,
+              "max_slow_s": 0.0
+            }
+          },
+          "feature_timing": {
+            "p50": 989.298,
+            "p95": 2369.5747,
+            "p99": 5688.964700000007,
+            "maximum": 14588.868
+          },
+          "actor_timing": {
+            "p50": 745.148,
+            "p95": 1387.0665,
+            "p99": 4036.6318200000087,
+            "maximum": 9304.904
+          },
+          "failed_maps": []
+        }
+      },
+      "status": {
+        "status": "STOPPED_GATE",
+        "step": 5000,
+        "group": "E2",
+        "reason": "fixed_success_drop_gt_two",
+        "result": {
+          "cases": 40,
+          "outcomes": {
+            "success": 33,
+            "timeout": 7
+          },
+          "success": 33,
+          "severe": 0,
+          "solver_bad": 0,
+          "jerk_mean": 2.488624659457939,
+          "tracking_rmse_mean": 0.12267052769630245,
+          "mean_success_seconds": 23.13813131313131,
+          "near": 904,
+          "decisions": 15677,
+          "intervention_rate": 0.06933724564648848,
+          "near_intervention_rate": 0.7599557522123894,
+          "correction_mean": 0.033370074119374225,
+          "correction_p95": 0.28169480520232937,
+          "near_correction_mean": 0.341166602641737,
+          "flips": 209,
+          "ref_misses": 142,
+          "actual_misses": 128,
+          "quick_flip_returns": 51,
+          "timing": {
+            "actor_us": {
+              "p50": 714.827,
+              "p95": 1004.5749999999987,
+              "p99": 2266.155399999996,
+              "maximum": 10776.947
+            },
+            "feature_us": {
+              "p50": 903.127,
+              "p95": 1425.552599999997,
+              "p99": 3293.881799999998,
+              "maximum": 14507.518
+            }
+          },
+          "feature_reasons": {
+            "valid": 15677
+          },
+          "challenges": {
+            "front": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.0284740838063184,
+              "intervention_rate": 0.46111111111111114,
+              "correction_mean": 0.21940280381401323,
+              "max_slow_s": 0.0
+            },
+            "narrow": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.879504918711783,
+              "intervention_rate": 0.5833333333333334,
+              "correction_mean": 0.3486751598199576,
+              "max_slow_s": 0.3333333333333333
+            },
+            "side": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 2.8281004546127435,
+              "intervention_rate": 0.22777777777777777,
+              "correction_mean": 0.11567318318029707,
+              "max_slow_s": 0.0
+            },
+            "turns": {
+              "cases": 3,
+              "severe": 0,
+              "progress": 1.3097563940625145,
+              "intervention_rate": 0.0,
+              "correction_mean": 0.0,
+              "max_slow_s": 0.0
+            }
+          }
+        },
+        "training_outcomes": {
+          "success": 11,
+          "timeout": 1
+        }
+      },
+      "smoke_00100": {
+        "step": 100,
+        "physics_and_observation_resume_exact": true,
+        "feature_norms": {
+          "actor": 0.1821528971195221,
+          "q1": 0.1730046570301056,
+          "q2": 0.15161648392677307
+        },
+        "training_outcomes": {}
+      }
+    }
+  },
+  "pair_against_E0": {
+    "E1": {
+      "eval_full_01000": {
+        "common_success": 35,
+        "paired_elapsed_change": 0.14384156042729956,
+        "paired_path_change": 0.06952797067497607,
+        "improved": [
+          [
+            3,
+            16
+          ]
+        ],
+        "regressed": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            13
+          ]
+        ]
+      },
+      "eval_01000": {
+        "common_success": 9,
+        "paired_elapsed_change": 0.057926464130304556,
+        "paired_path_change": 0.031101454979326926,
+        "improved": [],
+        "regressed": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            11
+          ]
+        ]
+      }
+    },
+    "E2": {
+      "eval_05000": {
+        "common_success": 32,
+        "paired_elapsed_change": -0.009224927406745853,
+        "paired_path_change": 0.011072802620787803,
+        "improved": [
+          [
+            0,
+            10
+          ]
+        ],
+        "regressed": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            10
+          ]
+        ]
+      },
+      "eval_full_01000": {
+        "common_success": 39,
+        "paired_elapsed_change": -0.03671162091838576,
+        "paired_path_change": -0.01950881745947053,
+        "improved": [
+          [
+            3,
+            16
+          ]
+        ],
+        "regressed": []
+      },
+      "eval_01000": {
+        "common_success": 12,
+        "paired_elapsed_change": -0.03610607238490082,
+        "paired_path_change": -0.009950506223048938,
+        "improved": [],
+        "regressed": []
+      }
+    }
+  },
+  "m2_geometry": {
+    "status": "PASS",
+    "counts": {
+      "endpoints": 2300,
+      "states": 230,
+      "stage0_states": 46,
+      "outside_checks": 251,
+      "stage3_states": 92,
+      "front_states": 23,
+      "narrow_states": 23,
+      "upper_states": 23,
+      "lower_states": 23
+    },
+    "max_interior_probe_error": 0.0,
+    "max_float32_endpoint_residual": 2.1466714184015245e-08,
+    "zero_feasible_axis_count": 129,
+    "reported_invalid_for_stale_scan": true,
+    "feature_us": {
+      "p50": 847.1985,
+      "p95": 1878.782049999999,
+      "p99": 3293.6895500000037,
+      "maximum": 6991.626
+    },
+    "parent_sha256": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+    "model_sha256": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3"
+  }
+}

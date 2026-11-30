@@ -1,0 +1,134 @@
+{
+  "status": "complete",
+  "total": 896,
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "training_steps": 0,
+  "archived_index_rows": 2016,
+  "completed": 896,
+  "terminals": {
+    "T3-Diff-UKQP/43/240000/native/A_forest": {
+      "success": 80
+    },
+    "T3-Diff-UKQP/43/240000/native/A_aperture": {
+      "success": 23,
+      "timeout": 1
+    },
+    "T3-Diff-UKQP/43/240000/native/B": {
+      "success": 20
+    },
+    "T3-Diff-UKQP/43/240000/native/C": {
+      "success": 20
+    },
+    "T3-Diff-UKQP/43/240000/native/D1": {
+      "success": 14,
+      "collision": 6
+    },
+    "T3-Diff-UKQP/43/240000/native/D2": {
+      "success": 14,
+      "collision": 3,
+      "timeout": 3
+    },
+    "T3-Diff-UKQP/43/240000/native/D3": {
+      "success": 18,
+      "collision": 2
+    },
+    "T3-Diff-UKQP/43/240000/native/D4": {
+      "timeout": 18,
+      "success": 2
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/A_forest": {
+      "success": 80
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/A_aperture": {
+      "success": 23,
+      "timeout": 1
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/B": {
+      "success": 20
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/C": {
+      "success": 20
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/D1": {
+      "success": 14,
+      "collision": 4,
+      "timeout": 2
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/D2": {
+      "success": 17,
+      "timeout": 3
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/D3": {
+      "success": 20
+    },
+    "T3-Diff-UKQP/43/240000/zpatch/D4": {
+      "timeout": 18,
+      "success": 2
+    },
+    "T3-Blackbox-UKQP/43/240000/native/A_forest": {
+      "success": 70,
+      "timeout": 10
+    },
+    "T3-Blackbox-UKQP/43/240000/native/A_aperture": {
+      "success": 23,
+      "timeout": 1
+    },
+    "T3-Blackbox-UKQP/43/240000/native/B": {
+      "success": 15,
+      "timeout": 5
+    },
+    "T3-Blackbox-UKQP/43/240000/native/C": {
+      "success": 17,
+      "timeout": 3
+    },
+    "T3-Blackbox-UKQP/43/240000/native/D1": {
+      "success": 7,
+      "timeout": 13
+    },
+    "T3-Blackbox-UKQP/43/240000/native/D2": {
+      "success": 8,
+      "timeout": 12
+    },
+    "T3-Blackbox-UKQP/43/240000/native/D3": {
+      "success": 19,
+      "timeout": 1
+    },
+    "T3-Blackbox-UKQP/43/240000/native/D4": {
+      "success": 5,
+      "timeout": 15
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/A_forest": {
+      "success": 70,
+      "timeout": 10
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/A_aperture": {
+      "success": 23,
+      "timeout": 1
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/B": {
+      "success": 15,
+      "timeout": 5
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/C": {
+      "success": 17,
+      "timeout": 3
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/D1": {
+      "success": 7,
+      "timeout": 13
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/D2": {
+      "success": 8,
+      "timeout": 12
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/D3": {
+      "success": 19,
+      "timeout": 1
+    },
+    "T3-Blackbox-UKQP/43/240000/zpatch/D4": {
+      "success": 5,
+      "timeout": 15
+    }
+  }
+}

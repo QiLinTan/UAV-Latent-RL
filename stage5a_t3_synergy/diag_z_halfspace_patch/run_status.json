@@ -1,0 +1,9 @@
+{
+  "ticket": "Stage5A-Diag-ZHalfspace-Patch",
+  "status": "complete",
+  "completed": 104,
+  "total": 104,
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "training_steps": 0
+}

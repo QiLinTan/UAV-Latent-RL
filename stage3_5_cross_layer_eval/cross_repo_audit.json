@@ -1,0 +1,726 @@
+{
+  "ticket": "Stage3.5-CrossLayer-ZeroShot",
+  "status": "blocked_step_0",
+  "updated_at": "2026-11-25T09:38:42.763607+08:00",
+  "workers": 9,
+  "CUDA_VISIBLE_DEVICES": "",
+  "training_steps": 0,
+  "formal_rollouts": 0,
+  "direct_regression": [
+    {
+      "id": "A_aperture_map_00",
+      "suite": "A_aperture",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/A_aperture_map_00_jstq22kb",
+      "status": "pass",
+      "actual": {
+        "terminal_class": "collision",
+        "path_length_m": 2.8798050934000363,
+        "duration_s": 3.9999999999999885
+      },
+      "archived": {
+        "terminal_class": "collision",
+        "path_length_m": 2.8798050934000363,
+        "duration_s": 3.9999999999999885
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    },
+    {
+      "id": "A_forest_0_00",
+      "suite": "A_forest",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/A_forest_0_00_ubkhh5dy",
+      "status": "pass",
+      "actual": {
+        "terminal_class": "low_height_bound",
+        "path_length_m": 10.63803103270146,
+        "duration_s": 13.483333333333208
+      },
+      "archived": {
+        "terminal_class": "low_height_bound",
+        "path_length_m": 10.63803103270146,
+        "duration_s": 13.483333333333208
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    },
+    {
+      "id": "suite_d_d3_00",
+      "suite": "D3",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/suite_d_d3_00_1slopvry",
+      "status": "pass",
+      "actual": {
+        "terminal": "success",
+        "path_length_m": 13.576724839422408,
+        "duration_s": 17.0
+      },
+      "archived": {
+        "terminal": "success",
+        "path_length_m": 13.576724839422408,
+        "duration_s": 17.0
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    },
+    {
+      "id": "C_map_00",
+      "suite": "C",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/C_map_00_dujt_paj",
+      "status": "pass",
+      "actual": {
+        "terminal_class": "success",
+        "path_length_m": 16.7316890681131,
+        "duration_s": 21.274999999999434
+      },
+      "archived": {
+        "terminal_class": "success",
+        "path_length_m": 16.7316890681131,
+        "duration_s": 21.274999999999434
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    },
+    {
+      "id": "C_map_01",
+      "suite": "C",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/C_map_01_y2pigkwt",
+      "status": "pass",
+      "actual": {
+        "terminal_class": "success",
+        "path_length_m": 17.13987238570582,
+        "duration_s": 21.2666666666661
+      },
+      "archived": {
+        "terminal_class": "success",
+        "path_length_m": 17.13987238570582,
+        "duration_s": 21.2666666666661
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    },
+    {
+      "id": "suite_d_d4_00",
+      "suite": "D4",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/suite_d_d4_00_dgarv7rx",
+      "status": "pass",
+      "actual": {
+        "terminal": "collision",
+        "path_length_m": 15.707016507668914,
+        "duration_s": 34.766666666666666
+      },
+      "archived": {
+        "terminal": "collision",
+        "path_length_m": 15.707016507668914,
+        "duration_s": 34.766666666666666
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    },
+    {
+      "id": "B_4_00",
+      "suite": "B",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/B_4_00_9gn3pe0y",
+      "status": "pass",
+      "actual": {
+        "terminal_class": "success",
+        "path_length_m": 16.634642118530984,
+        "duration_s": 20.82499999999946
+      },
+      "archived": {
+        "terminal_class": "success",
+        "path_length_m": 16.634642118530984,
+        "duration_s": 20.82499999999946
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    },
+    {
+      "id": "B_4_01",
+      "suite": "B",
+      "execution_chain": "Direct",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Direct/B_4_01_3_wwdkm_",
+      "status": "pass",
+      "actual": {
+        "terminal_class": "success",
+        "path_length_m": 16.606714442965107,
+        "duration_s": 21.17499999999944
+      },
+      "archived": {
+        "terminal_class": "success",
+        "path_length_m": 16.606714442965107,
+        "duration_s": 21.17499999999944
+      },
+      "differences_actual_minus_archived": {
+        "path_length_m": 0.0,
+        "duration_s": 0.0
+      }
+    }
+  ],
+  "closed_topology_smoke": [
+    {
+      "id": "suite_d_d3_00",
+      "suite": "D3",
+      "execution_chain": "Baseline-FF-0.8",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Baseline-FF-0.8/suite_d_d3_00_hg73zsg_",
+      "status": "pass",
+      "actual": {
+        "terminal": "success",
+        "path_length_m": 13.557333029839427,
+        "duration_s": 17.475
+      },
+      "decisions": 263,
+      "max_M": 0,
+      "solver_wall_ms": {
+        "samples": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "fallback_count": 0,
+      "max_xi": 0.0,
+      "max_speed_slack": 0.0,
+      "state18_frames": 263,
+      "t5_modulation": {
+        "alpha_t": {
+          "mean": 0.5329446094570958,
+          "p05": 0.4453499287366867,
+          "p95": 0.641335219144821
+        },
+        "s_t": {
+          "mean": 0.971305502458217,
+          "p05": 0.8060102462768555,
+          "p95": 0.9999934911727906
+        }
+      },
+      "env_step_wall_ms": {
+        "samples": 263,
+        "p50": 14.590176,
+        "p95": 19.330007699999996,
+        "p99": 21.973366860000002,
+        "max": 23.838717
+      }
+    },
+    {
+      "id": "suite_d_d3_01",
+      "suite": "D3",
+      "execution_chain": "UK-QP-V2.2-Lat",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/UK-QP-V2.2-Lat/suite_d_d3_01_dnnzgfdm",
+      "status": "pass",
+      "actual": {
+        "terminal": "success",
+        "path_length_m": 17.420305864489606,
+        "duration_s": 28.225
+      },
+      "decisions": 424,
+      "max_M": 1,
+      "solver_wall_ms": {
+        "samples": 424,
+        "p50": 0.3801705000086031,
+        "p95": 0.6827651500024956,
+        "p99": 0.8562238600016767,
+        "max": 7.162551999996936
+      },
+      "fallback_count": 0,
+      "max_xi": 3.146442895030165e-13,
+      "max_speed_slack": 1.2132766985936463e-12,
+      "state18_frames": 424,
+      "t5_modulation": {
+        "alpha_t": {
+          "mean": 0.599559708164548,
+          "p05": 0.42399321049451827,
+          "p95": 0.7080638319253921
+        },
+        "s_t": {
+          "mean": 0.9203451739729576,
+          "p05": 0.7640872687101364,
+          "p95": 0.9999884337186813
+        }
+      },
+      "env_step_wall_ms": {
+        "samples": 424,
+        "p50": 14.651388,
+        "p95": 19.915914199999996,
+        "p99": 24.16540092,
+        "max": 26.008042
+      }
+    },
+    {
+      "id": "suite_d_d4_00",
+      "suite": "D4",
+      "execution_chain": "Baseline-FF-0.8",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/Baseline-FF-0.8/suite_d_d4_00_08pfjio8",
+      "status": "pass",
+      "actual": {
+        "terminal": "timeout",
+        "path_length_m": 8.972634830468447,
+        "duration_s": 34.925
+      },
+      "decisions": 524,
+      "max_M": 20,
+      "solver_wall_ms": {
+        "samples": 413,
+        "p50": 0.269018,
+        "p95": 0.45056459999999987,
+        "p99": 0.49994675999999993,
+        "max": 0.6587179999999999
+      },
+      "fallback_count": 0,
+      "max_xi": 0.0,
+      "max_speed_slack": 0.0,
+      "state18_frames": 524,
+      "t5_modulation": {
+        "alpha_t": {
+          "mean": 0.6979320298396904,
+          "p05": 0.5074672192335129,
+          "p95": 0.7405860960483551
+        },
+        "s_t": {
+          "mean": 0.9999023830617657,
+          "p05": 0.9996182143688201,
+          "p95": 0.9999811470508575
+        }
+      },
+      "env_step_wall_ms": {
+        "samples": 524,
+        "p50": 11.7757415,
+        "p95": 16.459875949999997,
+        "p99": 18.2344677,
+        "max": 20.061887
+      }
+    },
+    {
+      "id": "suite_d_d4_01",
+      "suite": "D4",
+      "execution_chain": "UK-QP-V2.2-Lat",
+      "output_dir": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/audit_rollouts/UK-QP-V2.2-Lat/suite_d_d4_01_udmlqel7",
+      "status": "pass",
+      "actual": {
+        "terminal": "timeout",
+        "path_length_m": 12.832947271242833,
+        "duration_s": 34.925
+      },
+      "decisions": 524,
+      "max_M": 23,
+      "solver_wall_ms": {
+        "samples": 524,
+        "p50": 0.5762165000007258,
+        "p95": 0.9378010000034464,
+        "p99": 1.3769842300048651,
+        "max": 2.1567800000070747
+      },
+      "fallback_count": 0,
+      "max_xi": 0.1851484831425066,
+      "max_speed_slack": 1.1552568122281929e-12,
+      "state18_frames": 524,
+      "t5_modulation": {
+        "alpha_t": {
+          "mean": 0.6832426536742967,
+          "p05": 0.5138000309467315,
+          "p95": 0.7256514489650726
+        },
+        "s_t": {
+          "mean": 0.9993446453382041,
+          "p05": 0.9980630189180374,
+          "p95": 0.9999925911426544
+        }
+      },
+      "env_step_wall_ms": {
+        "samples": 524,
+        "p50": 11.036513,
+        "p95": 15.324071099999998,
+        "p99": 16.976428379999998,
+        "max": 20.384755
+      }
+    }
+  ],
+  "dependencies": {
+    "torch": "2.11.0+cu128",
+    "cuda_visible_count": 0,
+    "clarabel": "0.11.1",
+    "numpy": "1.26.4",
+    "cpu_affinity_count": 32
+  },
+  "manifests": {
+    "abc": {
+      "path": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/heldout_suite/manifest.json",
+      "sha256": "102ecfcc7e3963bc23c683561c9ce810c6cd1470dae65ca3ae8e90dbcc4cc73c",
+      "fingerprint": "f970e1a6a2e40b1c5ce54254a860323771b5db11bdac691802f2ff8bd7a698f0",
+      "sizes": {
+        "A_forest": 80,
+        "B": 20,
+        "C": 20,
+        "A_aperture": 24
+      }
+    },
+    "d": {
+      "path": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/manifest.json",
+      "sha256": "eee7fe9a62f90fed6c22d42b28686c7fbad72e63b5a22821d4a49bb77f7e8f50",
+      "fingerprint": "70e7d5ee163c9829f32ae87199cdc718cb5b911364f5bfe91636fd20ba769c5a",
+      "sizes": {
+        "D1": 20,
+        "D2": 20,
+        "D3": 20,
+        "D4": 20
+      }
+    }
+  },
+  "checkpoints": [
+    {
+      "model": "RV1",
+      "seed": 43,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/formal_gpu_a1_seed43_240k_20261118a/checkpoint_240000.pt",
+      "sha256": "1ecf07ff637aa4a28d17ec23ff6f825df061f57ee505f6f2c3c5797ee1a4ad85",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/heldout_results/a1_43_240000.json",
+      "direct_abc_sha256": "0161d9833cbc992e2a423d834bca63ebb43a57c9d0b93f5fdcebb6cdc38a1bd9",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/results_verified/a1_43_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "RV1",
+      "seed": 44,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/rv1_baseline_seed44_240k/train/checkpoint_240000.pt",
+      "sha256": "ca29b9295b941cba00f7bdb1a3b29efaa673a348638de4e155e994e7a983d12c",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/heldout_results/a1_44_240000.json",
+      "direct_abc_sha256": "af099a2c6a6a299e5ccba9e415019f964584c4050428272afd6e5cb4bfc78daf",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/results_verified/a1_44_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "RV1",
+      "seed": 45,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/rv1_baseline_seed45_240k/train/checkpoint_240000.pt",
+      "sha256": "3e3d40b6eb3406975a544431211bd4ec6230444bcc6ca1d121431f896cbe983a",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/heldout_results/a1_45_240000.json",
+      "direct_abc_sha256": "bdfb3e22e2a6a95cec587f4e11f7c3dbf6494802bff19b93cc6c18a98f086623",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/results_verified/a1_45_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "T3",
+      "seed": 43,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/msgp_conv7_circ16_dual_seed43_240k/train/checkpoint_240000.pt",
+      "sha256": "2f8adae99afee0d4f1f8dbbedfcf51a1311636e13946c0b9d009dd4a705839f5",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/heldout_results/t3_43_240000.json",
+      "direct_abc_sha256": "0781398ecb12a037c53bcf146f9cc7eb2def02f1598b64b0ca55eb99a0df4a8a",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/results_verified/t3_43_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "T3",
+      "seed": 44,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/msgp_conv7_circ16_dual_seed44_240k/train/checkpoint_240000.pt",
+      "sha256": "478814e9db20c665eb3f7db07fad940618f15c4a413ad2b23ccad5baa8b0b705",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/heldout_results/t3_44_240000.json",
+      "direct_abc_sha256": "c0175d47bc3fc226e88f97a873b91c875b959d295d1acbd978118545643ccd2d",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/results_verified/t3_44_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "T3",
+      "seed": 45,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/msgp_conv7_circ16_dual_seed45_240k/train/checkpoint_240000.pt",
+      "sha256": "76542e0fe69896f439eb6e9c339b2aed8169751a5d4f3ca80d37cf43ba3adddb",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/heldout_results/t3_45_240000.json",
+      "direct_abc_sha256": "a643294a01e6cab89ba69f5578b1048f0104844d418c3e8ff395c4a123ad66b2",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/results_verified/t3_45_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "T5",
+      "seed": 43,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/msgp_conv7_circ16_dyn_v22_seed43_240k/train/checkpoint_240000.pt",
+      "sha256": "12fece7c26f36d4b410be8ce560712acb4bd850a23dc937a1aa48595caa8a9c3",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/heldout_results/dynamic_43_240000.json",
+      "direct_abc_sha256": "994543cf4d43013dbbce3fd53a0b59d5b2c22c566902f8d7bfc15e82cd6db573",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/suite_d_results/dynamic_43_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "T5",
+      "seed": 44,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/msgp_conv7_circ16_dyn_v22_seed44_240k/train/checkpoint_240000.pt",
+      "sha256": "ec4f4022dcee70029012c03a343c4f4e3ba334b90b0c074d922e6b24ed79f3bd",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/heldout_results/dynamic_44_240000.json",
+      "direct_abc_sha256": "79d8ae3218cac5014d265637f9846bd66a4edcf8a33cbccc14256f0364c8af1e",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/suite_d_results/dynamic_44_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    },
+    {
+      "model": "T5",
+      "seed": 45,
+      "step": 240000,
+      "path": "/opt/uav-training-20261103/artifacts_frozen/perception_v1/runs/msgp_conv7_circ16_dyn_v22_seed45_240k/train/checkpoint_240000.pt",
+      "sha256": "1d9beb7bc83294108f6ccaf5cc5e8ddb1b36a1ce1f95d0ee9bb16efb75c5e9c7",
+      "direct_abc": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/heldout_results/dynamic_45_240000.json",
+      "direct_abc_sha256": "faf962cd111d46b7a473c9f951e5e5a0e7eb862d9e36116c4bb720785d8ae909",
+      "direct_d": "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/suite_d_results/dynamic_45_240000",
+      "direct_abc_count": 144,
+      "direct_d_count": 80
+    }
+  ],
+  "direct_archive_fields": {
+    "dynamic_43_240000": {
+      "abc_modulation_trace_count": {
+        "A_aperture": 24,
+        "C": 20
+      },
+      "d_modulation_trace_count": 0
+    },
+    "dynamic_44_240000": {
+      "abc_modulation_trace_count": {
+        "A_aperture": 24,
+        "C": 20
+      },
+      "d_modulation_trace_count": 0
+    },
+    "dynamic_45_240000": {
+      "abc_modulation_trace_count": {
+        "A_aperture": 24,
+        "C": 20
+      },
+      "d_modulation_trace_count": 0
+    }
+  },
+  "archived_direct_total": 2016,
+  "runtime": {
+    "shared_sources": {
+      "envs/forest/core.py": {
+        "perception": "a5ecf77b0b9ce292ef175e72cd3e3372351307f4d659c03484bc1e59c8a2e867",
+        "middleware": "a5ecf77b0b9ce292ef175e72cd3e3372351307f4d659c03484bc1e59c8a2e867"
+      },
+      "envs/map_atlas/runtime.py": {
+        "perception": "4df7145a8dbfe8b17442384d4131aabffe732b936819dddf2dd846ee27453180",
+        "middleware": "4df7145a8dbfe8b17442384d4131aabffe732b936819dddf2dd846ee27453180"
+      },
+      "experiments/direct_velocity_full_v1/envs/direct_velocity_full.py": {
+        "perception": "2e015827b7f9e1f49551c7d40775e6910bd4be37c1810cf8d7c11c343da57205",
+        "middleware": "2e015827b7f9e1f49551c7d40775e6910bd4be37c1810cf8d7c11c343da57205"
+      },
+      "experiments/direct_velocity_full_v1/controls/velocity_tracking.py": {
+        "perception": "90c72062e3fc323b2621778e2e7dcd56ade36209d51f59f5aabc41023460fe01",
+        "middleware": "90c72062e3fc323b2621778e2e7dcd56ade36209d51f59f5aabc41023460fe01"
+      },
+      "experiments/rv1_range_cnn/environment.py": {
+        "perception": "a6a8b244c5843f187a63dad816bd50d78e95fca9dc149e7beb60dafdbf4cafa0",
+        "middleware": "a6a8b244c5843f187a63dad816bd50d78e95fca9dc149e7beb60dafdbf4cafa0"
+      },
+      "experiments/rv1_range_cnn/lidar.py": {
+        "perception": "2aa29ace3c00a4efb560520da094d01eae9a07b398a44c43ac77e46963c3821f",
+        "middleware": "2aa29ace3c00a4efb560520da094d01eae9a07b398a44c43ac77e46963c3821f"
+      },
+      "experiments/direct_velocity_full_v1/contracts.py": {
+        "perception": "c866c3472dc626173c07d96af75e665bf152824b99119a26b56af8d049622f09",
+        "middleware": "c866c3472dc626173c07d96af75e665bf152824b99119a26b56af8d049622f09"
+      },
+      "experiments/direct_velocity_full_v1/controls/velocity_control_adapter.py": {
+        "perception": "cca2e957a31c3b9a2527cc3508aec5be060432a8618d2a65e0a29965a354849a",
+        "middleware": "cca2e957a31c3b9a2527cc3508aec5be060432a8618d2a65e0a29965a354849a"
+      },
+      "experiments/direct_velocity_full_v1/observations/local_nav_state.py": {
+        "perception": "78231251a7c0c09e6cd6f63e16646566dbf293e3c3610cff0568a3c1c3b66466",
+        "middleware": "78231251a7c0c09e6cd6f63e16646566dbf293e3c3610cff0568a3c1c3b66466"
+      }
+    },
+    "suite_d_bound_sources": {
+      "envs/forest/core.py": "a5ecf77b0b9ce292ef175e72cd3e3372351307f4d659c03484bc1e59c8a2e867",
+      "envs/map_atlas/runtime.py": "4df7145a8dbfe8b17442384d4131aabffe732b936819dddf2dd846ee27453180",
+      "experiments/direct_velocity_full_v1/envs/direct_velocity_full.py": "2e015827b7f9e1f49551c7d40775e6910bd4be37c1810cf8d7c11c343da57205",
+      "experiments/direct_velocity_full_v1/controls/velocity_tracking.py": "90c72062e3fc323b2621778e2e7dcd56ade36209d51f59f5aabc41023460fe01",
+      "experiments/rv1_range_cnn/environment.py": "a6a8b244c5843f187a63dad816bd50d78e95fca9dc149e7beb60dafdbf4cafa0",
+      "experiments/rv1_range_cnn/lidar.py": "2aa29ace3c00a4efb560520da094d01eae9a07b398a44c43ac77e46963c3821f",
+      "experiments/ms_geometric_gpu_v1/msgp_conv7_circ16/sensor.py": "5cca2198a966bddcb33707bb849b353a56e0a00d255c27a1fcce840b1cb66b68"
+    },
+    "control_spec": {
+      "kp": [
+        5.0,
+        5.0,
+        4.0
+      ],
+      "ki": [
+        1.0,
+        1.0,
+        1.5
+      ],
+      "kaw": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "integral_limit_mps2": [
+        0.8,
+        0.8,
+        1.0
+      ],
+      "max_tilt_rad": 0.45,
+      "max_force_fraction": 0.9,
+      "min_vertical_weight_fraction": 0.45,
+      "attitude_integral_limit": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "rate_hz": {
+      "decision": 15,
+      "control": 120,
+      "physics": 240
+    },
+    "lidar": {
+      "height": 32,
+      "width": 128,
+      "horizontal_fov_deg": 360.0,
+      "vertical_min_deg": -30.0,
+      "vertical_max_deg": 30.0,
+      "azimuth_start_deg": 0.0,
+      "max_range_m": 8.0,
+      "origin_offset_m": 0.08,
+      "origin_height_m": 0.02,
+      "batch_size": 1024
+    },
+    "goal_radius_m": 0.2,
+    "bounds": {
+      "height_m": [
+        0.08,
+        2.75
+      ],
+      "xy": "map bounds",
+      "closed_D3_D4": "walls and contact, no independent XY/Z checks"
+    },
+    "suite_d_timeout": "max(20, 3 * l_geo_m / 0.8); physics ticks = 2 * ceil(T_max * 120)",
+    "state18": {
+      "indices_zero_based": [
+        13,
+        14,
+        15
+      ],
+      "frame": "current yaw-local",
+      "scale_mps": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "source": "command_applied_world at the last 120 Hz tick",
+      "direct": "applied policy command",
+      "middleware": "applied reference after native lower envelope"
+    }
+  },
+  "t5_v22": {
+    "d_brake_0_8_m": 0.221289,
+    "frozen_sources": {
+      "dynamic_v22.py": "d86ab32ae1b5b272f60f826e5ae8489de044ca52cb5337ada8bbca5b71dd40b3",
+      "modulation_v22.py": "a54e47191a368d7bcb74529e0cd0c7799d8d9eece437826da76feec403608f71"
+    }
+  },
+  "middleware": {
+    "archived_primary": "V2.2-Full",
+    "archived_selected": [
+      "V2.2-Full",
+      "V2.2-Lat"
+    ],
+    "archived_baseline_status": "complete",
+    "stage2_freeze": {
+      "parameters": {
+        "horizon": 4,
+        "a_eff": 2.2,
+        "j_eff": 12.0,
+        "lambda_j_tilde": 0.08
+      },
+      "ff": 0.8,
+      "tracking_matrix": "I_3",
+      "lambda_a_term": 0.4,
+      "lambda_a_path": 0.1,
+      "slack_penalties": [
+        40.0,
+        400.0,
+        100.0,
+        1000.0
+      ],
+      "planning_steps": 4,
+      "step_s": 0.06666666666666667,
+      "delay_s": 0.06666666666666667,
+      "collision_radius_m": 0.06,
+      "axes": {
+        "horizontal": {
+          "c0": 0.0,
+          "c1": 0.5448263735508714,
+          "c2": 0.05859048533698035,
+          "margin_m": 0.08024176423869699,
+          "acceleration_multiplier_s2": 0.09713446579592733
+        },
+        "up": {
+          "c0": 0.0,
+          "c1": 0.6179567332395869,
+          "c2": 0.0,
+          "margin_m": 0.03367372067920503,
+          "acceleration_multiplier_s2": 0.04341933777152801
+        },
+        "down": {
+          "c0": 0.0,
+          "c1": 0.6175010340696874,
+          "c2": 0.0,
+          "margin_m": 0.033405206995503214,
+          "acceleration_multiplier_s2": 0.043388957826868045
+        }
+      },
+      "c1_precision": "Use the archived binary64 value 0.5448263735508714 s. 0.544826 s is its displayed rounding."
+    },
+    "fast_jerk_limits": {
+      "acceleration": 3.2042009451573463,
+      "jerk": 20.0,
+      "ttl_ticks": 16,
+      "xy": 0.8,
+      "z": 0.3
+    },
+    "braking_model_path": "/mnt/e/Postgraduate/Codex_documents/2026-11-10/files-pasted-by-the-user-codex/outputs/m2_vcrgp_formal/E1/model.json",
+    "braking_model_sha256": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+    "gate_sha256": "c0e0c551e1a531e6483535c7df1366844e5df25923aeff5b90e241fce35bbe8b",
+    "archived_v2_slack": {
+      "safety": "one per halfspace, shared across horizon stages",
+      "speed": "one separate value shared across horizon stages"
+    },
+    "smoke_variant": "archived V2.2-Lat (undamped), explicitly named in the work order"
+  },
+  "sample_selection": "Lexicographically first case(s) of each named group, Seed43; T3 Direct and T5 smoke",
+  "blockers": [
+    "specified_lat_differs_from_archived_primary",
+    "archived_v2_has_per_halfspace_safety_slack_and_separate_speed_slack",
+    "direct_archive_lacks_all_suite_t5_modulation_and_abc_control_tick_telemetry"
+  ]
+}

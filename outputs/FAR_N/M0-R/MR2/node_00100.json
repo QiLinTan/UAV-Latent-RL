@@ -1,0 +1,19 @@
+{
+  "step": 100,
+  "actual_critic_updates": 100,
+  "actual_actor_updates": 50,
+  "action_difference_mps_mean": 0.10302509565172885,
+  "action_difference_mps_p95": 0.26067450698732564,
+  "q1_current_minus_parent": -0.0012796372175216675,
+  "left_counts": {
+    "main": 103,
+    "10": 25
+  },
+  "right_counts": {
+    "main": 103,
+    "10": 7,
+    "20": 6,
+    "30": 6,
+    "40": 6
+  }
+}

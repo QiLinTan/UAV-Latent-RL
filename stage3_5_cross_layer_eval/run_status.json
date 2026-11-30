@@ -1,0 +1,39 @@
+{
+  "ticket": "Stage3.5-CrossLayer-ZeroShot",
+  "status": "complete",
+  "workers": 9,
+  "CUDA_VISIBLE_DEVICES": "",
+  "training_steps": 0,
+  "started_at": "2026-11-25T10:21:27.693848+08:00",
+  "resume_source_sha256": "546886a5a0f10aa99774a6df37513e0af9b927df9bdc74d3e6f60203a5b61aef",
+  "fallback_limit": 0.01,
+  "binding": "4bc7aa62b9a3890c8e08141143b1e938714737d00037f8a2ad66e94ed6b307ce",
+  "sources": {
+    "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/evaluate_cross_layer.py": "920f27439f0b7984717a8db87e5035d84d90fdfb4f4980b839767dee7ea1f517",
+    "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/t4_evaluate.py": "2a12e57028ace86bf90cfb1acaf5e9ec9968dabe05711710be049fc71fbb46d5",
+    "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/t5_evaluate.py": "3939f0bb93dc846e985bbcd80c361724aad29a2fa832a4f389e43c2402ec29fa",
+    "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/dynamic_v22.py": "d86ab32ae1b5b272f60f826e5ae8489de044ca52cb5337ada8bbca5b71dd40b3",
+    "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t5_phase3/modulation_v22.py": "a54e47191a368d7bcb74529e0cd0c7799d8d9eece437826da76feec403608f71",
+    "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/run.py": "e26d40a0aea580129076a50c800b88172d1376b8dd64e09faa1602131968f9be",
+    "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/metrics.py": "8e9b797b8c07ac369e6ad53220c2ab4dc12eeb1eb7307296f91d1add20a1b835",
+    "/mnt/c/Users/admin/Documents/ChatGPT/感知/work/msgp_conv7_circ16/t4_benchmark/suite_d/geometry.py": "9c96f057c400ad4c86b765ca4ab7c98c027bab4e65c3fd539fae82e1a8d1eb31",
+    "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/uk_qp_v2_2_decoupled/decoupled_execution.py": "55e88a359efb2ae4465d1388082728db1662c7e8124a137c4feb1f47accfc0e0",
+    "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/uk_qp_ff_stage1/feedforward.py": "af1727f6ecca076f3b1fee962de245e060ac0fa96bc7d5d89c9d1dab94c92a1f",
+    "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/uk_qp_stage1/integration.py": "66e483170117ae53e5b69fe40964fb04dca195dbcf9af81e293d00df350fa376",
+    "/mnt/e/Postgraduate/Codex_documents/2026-11-10/files-pasted-by-the-user-codex/outputs/m2_vcrgp_projection/source/predictive_braking.py": "821451ad25e09d5cad4e1738f41825d5c3cf89f506b78f197f714d7b7afd26c0",
+    "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/uk_qp_v2_ff/uk_qp_v2_layer.py": "f1b5d861a073c3982f7c837a359117a263327acf823d0f2473e2aec84e887e2e",
+    "/mnt/e/Postgraduate/Codex_documents/2026-11-10/files-pasted-by-the-user-codex/outputs/vc_rg_async_td3/source/vc_rg_async_td3/execution.py": "d5b279b54c9b513a1ad9931bbc72774a8f92dbf9008261053c2a0703bfc11042",
+    "/mnt/e/Postgraduate/Codex_documents/2026-11-10/files-pasted-by-the-user-codex/outputs/m2_vcrgp_projection/source/velocity_projection.py": "6fed35c14646806261dfc6fd9b663a1e9df32f1e7def70344a9644ae0e575faf"
+  },
+  "cpu_affinity_count": 32,
+  "tier_seeds": [
+    44,
+    45
+  ],
+  "tier_total": 2688,
+  "tier1_completed": 1344,
+  "tier_completed": 2688,
+  "updated_at": "2026-11-25T10:59:08.037465+08:00",
+  "latest_episode": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/shards/T5_seed45_UK-QP-V2.2-Lat_D4/suite_d_d4_19.json.gz",
+  "formal_rollouts": 4032
+}

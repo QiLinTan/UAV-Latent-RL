@@ -1,0 +1,8 @@
+{
+  "ticket": "Stage5A-Diag-Tier1-Failures",
+  "completed": 141,
+  "total": 141,
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "status": "complete"
+}

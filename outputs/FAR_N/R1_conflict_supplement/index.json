@@ -1,0 +1,547 @@
+{
+  "registered_cases": 60,
+  "rows": [
+    {
+      "id": "dev_front_100",
+      "scene": "front",
+      "split": "dev",
+      "index": 100,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5682917452623907
+    },
+    {
+      "id": "dev_front_101",
+      "scene": "front",
+      "split": "dev",
+      "index": 101,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5657774232438366
+    },
+    {
+      "id": "dev_front_102",
+      "scene": "front",
+      "split": "dev",
+      "index": 102,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6656248361010857
+    },
+    {
+      "id": "dev_front_103",
+      "scene": "front",
+      "split": "dev",
+      "index": 103,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6773802705960416
+    },
+    {
+      "id": "dev_front_104",
+      "scene": "front",
+      "split": "dev",
+      "index": 104,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5658513399972134
+    },
+    {
+      "id": "dev_front_105",
+      "scene": "front",
+      "split": "dev",
+      "index": 105,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5672652391446009
+    },
+    {
+      "id": "dev_front_106",
+      "scene": "front",
+      "split": "dev",
+      "index": 106,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5669685840648268
+    },
+    {
+      "id": "dev_front_107",
+      "scene": "front",
+      "split": "dev",
+      "index": 107,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6661132211764963
+    },
+    {
+      "id": "dev_front_108",
+      "scene": "front",
+      "split": "dev",
+      "index": 108,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6661570085426229
+    },
+    {
+      "id": "dev_front_109",
+      "scene": "front",
+      "split": "dev",
+      "index": 109,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6257913583010974
+    },
+    {
+      "id": "dev_narrow_100",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 100,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.3316939750024891
+    },
+    {
+      "id": "dev_narrow_101",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 101,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.44981186321273425
+    },
+    {
+      "id": "dev_narrow_102",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 102,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.7912815618252736
+    },
+    {
+      "id": "dev_narrow_103",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 103,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.11497021124474267
+    },
+    {
+      "id": "dev_narrow_104",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 104,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.34307729774553614
+    },
+    {
+      "id": "dev_narrow_105",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 105,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.33855156709016254
+    },
+    {
+      "id": "dev_narrow_106",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 106,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.4602350323117139
+    },
+    {
+      "id": "dev_narrow_107",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 107,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.08209447871832204
+    },
+    {
+      "id": "dev_narrow_108",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 108,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.10876463984806013
+    },
+    {
+      "id": "dev_narrow_109",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 109,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.076870195241969
+    },
+    {
+      "id": "dev_side_100",
+      "scene": "side",
+      "split": "dev",
+      "index": 100,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.7989939672094087
+    },
+    {
+      "id": "dev_side_101",
+      "scene": "side",
+      "split": "dev",
+      "index": 101,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.7825088011575959
+    },
+    {
+      "id": "dev_side_102",
+      "scene": "side",
+      "split": "dev",
+      "index": 102,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.10379741939374669
+    },
+    {
+      "id": "dev_side_103",
+      "scene": "side",
+      "split": "dev",
+      "index": 103,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.10913174408303389
+    },
+    {
+      "id": "dev_side_104",
+      "scene": "side",
+      "split": "dev",
+      "index": 104,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.13465845949605354
+    },
+    {
+      "id": "dev_side_105",
+      "scene": "side",
+      "split": "dev",
+      "index": 105,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.12249634244841001
+    },
+    {
+      "id": "dev_side_106",
+      "scene": "side",
+      "split": "dev",
+      "index": 106,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.08744439618054256
+    },
+    {
+      "id": "dev_side_107",
+      "scene": "side",
+      "split": "dev",
+      "index": 107,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0768554237987415
+    },
+    {
+      "id": "dev_side_108",
+      "scene": "side",
+      "split": "dev",
+      "index": 108,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.1288976250402426
+    },
+    {
+      "id": "dev_side_109",
+      "scene": "side",
+      "split": "dev",
+      "index": 109,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.07962448825161747
+    },
+    {
+      "id": "train_front_100",
+      "scene": "front",
+      "split": "train",
+      "index": 100,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5685086589646098
+    },
+    {
+      "id": "train_front_101",
+      "scene": "front",
+      "split": "train",
+      "index": 101,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6292484993126518
+    },
+    {
+      "id": "train_front_102",
+      "scene": "front",
+      "split": "train",
+      "index": 102,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6056105696040827
+    },
+    {
+      "id": "train_front_103",
+      "scene": "front",
+      "split": "train",
+      "index": 103,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5933704573344937
+    },
+    {
+      "id": "train_front_104",
+      "scene": "front",
+      "split": "train",
+      "index": 104,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.593604807143126
+    },
+    {
+      "id": "train_front_105",
+      "scene": "front",
+      "split": "train",
+      "index": 105,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5658276476473156
+    },
+    {
+      "id": "train_front_106",
+      "scene": "front",
+      "split": "train",
+      "index": 106,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5934387377148054
+    },
+    {
+      "id": "train_front_107",
+      "scene": "front",
+      "split": "train",
+      "index": 107,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5937742572355339
+    },
+    {
+      "id": "train_front_108",
+      "scene": "front",
+      "split": "train",
+      "index": 108,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6081316179252935
+    },
+    {
+      "id": "train_front_109",
+      "scene": "front",
+      "split": "train",
+      "index": 109,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5673854337000597
+    },
+    {
+      "id": "train_narrow_100",
+      "scene": "narrow",
+      "split": "train",
+      "index": 100,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5119268852877766
+    },
+    {
+      "id": "train_narrow_101",
+      "scene": "narrow",
+      "split": "train",
+      "index": 101,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.42740248614476056
+    },
+    {
+      "id": "train_narrow_102",
+      "scene": "narrow",
+      "split": "train",
+      "index": 102,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.48447587228750966
+    },
+    {
+      "id": "train_narrow_103",
+      "scene": "narrow",
+      "split": "train",
+      "index": 103,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.1288604641237032
+    },
+    {
+      "id": "train_narrow_104",
+      "scene": "narrow",
+      "split": "train",
+      "index": 104,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.34527396869834087
+    },
+    {
+      "id": "train_narrow_105",
+      "scene": "narrow",
+      "split": "train",
+      "index": 105,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.07568147758207482
+    },
+    {
+      "id": "train_narrow_106",
+      "scene": "narrow",
+      "split": "train",
+      "index": 106,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.3434407397363808
+    },
+    {
+      "id": "train_narrow_107",
+      "scene": "narrow",
+      "split": "train",
+      "index": 107,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.08084635125962726
+    },
+    {
+      "id": "train_narrow_108",
+      "scene": "narrow",
+      "split": "train",
+      "index": 108,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.35987269824394547
+    },
+    {
+      "id": "train_narrow_109",
+      "scene": "narrow",
+      "split": "train",
+      "index": 109,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.09720015373430055
+    },
+    {
+      "id": "train_side_100",
+      "scene": "side",
+      "split": "train",
+      "index": 100,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.09838802425562723
+    },
+    {
+      "id": "train_side_101",
+      "scene": "side",
+      "split": "train",
+      "index": 101,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0796141580404841
+    },
+    {
+      "id": "train_side_102",
+      "scene": "side",
+      "split": "train",
+      "index": 102,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.14046086782694542
+    },
+    {
+      "id": "train_side_103",
+      "scene": "side",
+      "split": "train",
+      "index": 103,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0884133020059548
+    },
+    {
+      "id": "train_side_104",
+      "scene": "side",
+      "split": "train",
+      "index": 104,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0918028890591579
+    },
+    {
+      "id": "train_side_105",
+      "scene": "side",
+      "split": "train",
+      "index": 105,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.12160980797386282
+    },
+    {
+      "id": "train_side_106",
+      "scene": "side",
+      "split": "train",
+      "index": 106,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.1138778508542677
+    },
+    {
+      "id": "train_side_107",
+      "scene": "side",
+      "split": "train",
+      "index": 107,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.09277619426586602
+    },
+    {
+      "id": "train_side_108",
+      "scene": "side",
+      "split": "train",
+      "index": 108,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.08727446805010358
+    },
+    {
+      "id": "train_side_109",
+      "scene": "side",
+      "split": "train",
+      "index": 109,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.10514141764489968
+    }
+  ],
+  "failures": [],
+  "selection": "first P correction > 0.075 m/s after 12 decisions; otherwise max in 40 decision tape; no candidate result used"
+}

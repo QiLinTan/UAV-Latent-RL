@@ -1,0 +1,18 @@
+{
+  "epsilon": 0.025,
+  "cap": 1.0,
+  "effective_threshold_mps": 0.05,
+  "nonterminal_decisions": 13157,
+  "effective_decisions": 753,
+  "outcomes": {
+    "unchanged": 12322,
+    "directional_limit": 835
+  },
+  "median_abs_original_upper_reward": 0.39475765450211864,
+  "median_effective_cost": 0.3553727252619884,
+  "weights": {
+    "weak": 0.055541355095709,
+    "medium": 0.111082710191418,
+    "strong": 0.222165420382836
+  }
+}

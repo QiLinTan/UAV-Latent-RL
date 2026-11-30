@@ -1,0 +1,38 @@
+{
+  "results": {
+    "('turns', 2)": {
+      "scene": "turns",
+      "variant": 2,
+      "alias_snapshots": 10,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('front', 2)": {
+      "scene": "front",
+      "variant": 2,
+      "alias_snapshots": 10,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    }
+  },
+  "provenance": {
+    "archive": "19bd596be3b612ed23d0520b8bf9390ae142ab3f8be98a68babc1c5ddf6c6980",
+    "pt": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+    "model": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+    "gate": "c0e0c551e1a531e6483535c7df1366844e5df25923aeff5b90e241fce35bbe8b",
+    "script": "8ca745538008001b23d21576702da2444b2cf8034adbb7954f23932856d97fa1"
+  },
+  "smoke": true
+}

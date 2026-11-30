@@ -1,0 +1,7 @@
+{
+  "normal_frames_bitwise_identical": 128,
+  "native_fallback_injected_status": "MaxIterations",
+  "native_fallback_observation_finite": true,
+  "fallback_first_interval_matches_execution": true,
+  "blackbox_diagnostic_gpu_calls": 0
+}

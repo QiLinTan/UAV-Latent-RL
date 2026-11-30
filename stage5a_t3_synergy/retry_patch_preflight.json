@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "normal_calls": 1,
+  "successful_retry_calls": 2,
+  "exhausted_retry_calls": 2,
+  "identical_retry_input": true,
+  "recovered_frame_fallbacks": 0,
+  "exhausted_frame_fallbacks": 1,
+  "blackbox_gpu_qp_calls": 0
+}

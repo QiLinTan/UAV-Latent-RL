@@ -1,0 +1,2292 @@
+{
+  "ticket": "Stage5A-Diag-ZHalfspace-Patch",
+  "source": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/uk_qp_v2_2_decoupled/decoupled_execution.py",
+  "source_calibration": {
+    "horizontal": {
+      "c0": 0.0,
+      "c1": 0.5448263735508714,
+      "c2": 0.05859048533698035,
+      "margin_m": 0.08024176423869699,
+      "acceleration_multiplier_s2": 0.09713446579592733
+    },
+    "up": {
+      "c0": 0.0,
+      "c1": 0.6179567332395869,
+      "c2": 0.0,
+      "margin_m": 0.03367372067920503,
+      "acceleration_multiplier_s2": 0.04341933777152801
+    },
+    "down": {
+      "c0": 0.0,
+      "c1": 0.6175010340696874,
+      "c2": 0.0,
+      "margin_m": 0.033405206995503214,
+      "acceleration_multiplier_s2": 0.043388957826868045
+    }
+  },
+  "construction_chain": {
+    "source": "/mnt/e/Postgraduate/Codex_documents/2026-11-10/files-pasted-by-the-user-codex/outputs/m2_vcrgp_projection/source/predictive_braking.py",
+    "altitude_bounds_lines": [
+      49,
+      50
+    ],
+    "rays_filtered_to_horizontal_slab_line": 63,
+    "xy_sector_nearest_lines": [
+      65,
+      73
+    ],
+    "horizontal_zero_z_line": 73,
+    "explanation": "Raw hits outside the vertical slab are discarded. Surviving hits compete in XY sectors and are emitted with n_z=0. Only the absolute height bounds emit vertical rows. There is no Top-M truncation here."
+  },
+  "geometry": {
+    "radius_m": 0.06,
+    "half_height_m": 0.0125,
+    "lookahead_s": 0.06666666666666667,
+    "cylinder_rule": "one-delay swept body disk plus frozen horizontal margin; same-body local face support"
+  },
+  "archive_summary_sha256": "1d6629662cc194fe39101234113da535adf6824d62b91ded4c2364ca13764c09",
+  "selected_checkpoint_sha256": "e82423b112607f5bd0f121c6fdc0d7296c4a83057b1520a2f17173a55f1c6904",
+  "replayed_clouds_are_archived": true,
+  "unit_test": {
+    "fractions": {
+      "suite_d_d2_08": 1.0,
+      "suite_d_d2_12": 1.0,
+      "suite_d_d2_17": 0.8
+    },
+    "pass_all": true
+  },
+  "cases": [
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_02",
+      "obstacle": "thin_beam",
+      "inward_contact_normal": [
+        1.0,
+        6.766522047515235e-11,
+        -1.177950971297059e-11
+      ],
+      "frames": [
+        {
+          "decision": 57,
+          "physics_tick": 912,
+          "M": 1,
+          "original_slab_half_height": 0.031416352987289425,
+          "same_obstacle_hits": 217,
+          "same_obstacle_hit_vertical_sign": 217,
+          "sign_hits_rejected_by_slab": 217,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 58,
+          "physics_tick": 928,
+          "M": 1,
+          "original_slab_half_height": 0.03173667788505555,
+          "same_obstacle_hits": 244,
+          "same_obstacle_hit_vertical_sign": 244,
+          "sign_hits_rejected_by_slab": 244,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 59,
+          "physics_tick": 944,
+          "M": 1,
+          "original_slab_half_height": 0.03164807081222534,
+          "same_obstacle_hits": 269,
+          "same_obstacle_hit_vertical_sign": 269,
+          "sign_hits_rejected_by_slab": 269,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 60,
+          "physics_tick": 960,
+          "M": 1,
+          "original_slab_half_height": 0.031034865379333493,
+          "same_obstacle_hits": 315,
+          "same_obstacle_hit_vertical_sign": 315,
+          "sign_hits_rejected_by_slab": 315,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 61,
+          "physics_tick": 976,
+          "M": 13,
+          "original_slab_half_height": 0.0288268506526947,
+          "same_obstacle_hits": 368,
+          "same_obstacle_hit_vertical_sign": 368,
+          "sign_hits_rejected_by_slab": 323,
+          "sign_hits_projected_to_xy_count": 45,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 62,
+          "physics_tick": 992,
+          "M": 14,
+          "original_slab_half_height": 0.028626221862929138,
+          "same_obstacle_hits": 445,
+          "same_obstacle_hit_vertical_sign": 445,
+          "sign_hits_rejected_by_slab": 326,
+          "sign_hits_projected_to_xy_count": 119,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 143,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 63,
+          "physics_tick": 1008,
+          "M": 14,
+          "original_slab_half_height": 0.030908138751983644,
+          "same_obstacle_hits": 621,
+          "same_obstacle_hit_vertical_sign": 621,
+          "sign_hits_rejected_by_slab": 285,
+          "sign_hits_projected_to_xy_count": 336,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 427,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 64,
+          "physics_tick": 1024,
+          "M": 16,
+          "original_slab_half_height": 0.029751753293156904,
+          "same_obstacle_hits": 968,
+          "same_obstacle_hit_vertical_sign": 968,
+          "sign_hits_rejected_by_slab": 220,
+          "sign_hits_projected_to_xy_count": 748,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 836,
+          "supported_surface_hits": 0
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.0
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_04",
+      "obstacle": "thin_beam",
+      "inward_contact_normal": [
+        1.0,
+        -2.963569938626962e-14,
+        -0.0
+      ],
+      "frames": [
+        {
+          "decision": 58,
+          "physics_tick": 928,
+          "M": 10,
+          "original_slab_half_height": 0.029461915493011474,
+          "same_obstacle_hits": 314,
+          "same_obstacle_hit_vertical_sign": 314,
+          "sign_hits_rejected_by_slab": 277,
+          "sign_hits_projected_to_xy_count": 37,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 59,
+          "physics_tick": 944,
+          "M": 12,
+          "original_slab_half_height": 0.027583874299508135,
+          "same_obstacle_hits": 360,
+          "same_obstacle_hit_vertical_sign": 360,
+          "sign_hits_rejected_by_slab": 278,
+          "sign_hits_projected_to_xy_count": 82,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 60,
+          "physics_tick": 960,
+          "M": 13,
+          "original_slab_half_height": 0.030501288175582886,
+          "same_obstacle_hits": 435,
+          "same_obstacle_hit_vertical_sign": 435,
+          "sign_hits_rejected_by_slab": 255,
+          "sign_hits_projected_to_xy_count": 180,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 61,
+          "physics_tick": 976,
+          "M": 14,
+          "original_slab_half_height": 0.02870948009419974,
+          "same_obstacle_hits": 557,
+          "same_obstacle_hit_vertical_sign": 557,
+          "sign_hits_rejected_by_slab": 236,
+          "sign_hits_projected_to_xy_count": 321,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 151,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 62,
+          "physics_tick": 992,
+          "M": 14,
+          "original_slab_half_height": 0.02936067143922701,
+          "same_obstacle_hits": 723,
+          "same_obstacle_hit_vertical_sign": 723,
+          "sign_hits_rejected_by_slab": 219,
+          "sign_hits_projected_to_xy_count": 504,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 444,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 63,
+          "physics_tick": 1008,
+          "M": 15,
+          "original_slab_half_height": 0.029190636125033337,
+          "same_obstacle_hits": 873,
+          "same_obstacle_hit_vertical_sign": 873,
+          "sign_hits_rejected_by_slab": 208,
+          "sign_hits_projected_to_xy_count": 665,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 669,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 64,
+          "physics_tick": 1024,
+          "M": 16,
+          "original_slab_half_height": 0.03241490840911865,
+          "same_obstacle_hits": 778,
+          "same_obstacle_hit_vertical_sign": 778,
+          "sign_hits_rejected_by_slab": 128,
+          "sign_hits_projected_to_xy_count": 650,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": -0.0011293772666098774,
+              "predicted": 0.18729658935569404,
+              "margin": -0.18842596662230393,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 606,
+          "supported_surface_hits": 64
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.0
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_06",
+      "obstacle": "thin_beam",
+      "inward_contact_normal": [
+        0.9999999999999999,
+        -0.0,
+        -1.9428386308628553e-15
+      ],
+      "frames": [
+        {
+          "decision": 72,
+          "physics_tick": 1152,
+          "M": 0,
+          "original_slab_half_height": 0.02586275339126587,
+          "same_obstacle_hits": 707,
+          "same_obstacle_hit_vertical_sign": 707,
+          "sign_hits_rejected_by_slab": 707,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.014129663922045965,
+              "predicted": 0.06994449798653879,
+              "margin": -0.05581483406449282,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 337,
+          "supported_surface_hits": 270
+        },
+        {
+          "decision": 73,
+          "physics_tick": 1168,
+          "M": 0,
+          "original_slab_half_height": 0.016255953907966615,
+          "same_obstacle_hits": 704,
+          "same_obstacle_hit_vertical_sign": 704,
+          "sign_hits_rejected_by_slab": 704,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.013067845761892193,
+              "predicted": 0.09196938459875532,
+              "margin": -0.07890153883686313,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 333,
+          "supported_surface_hits": 244
+        },
+        {
+          "decision": 74,
+          "physics_tick": 1184,
+          "M": 0,
+          "original_slab_half_height": 0.01780506270834622,
+          "same_obstacle_hits": 715,
+          "same_obstacle_hit_vertical_sign": 715,
+          "sign_hits_rejected_by_slab": 715,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.009514491289249704,
+              "predicted": 0.10101368292052161,
+              "margin": -0.0914991916312719,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 361,
+          "supported_surface_hits": 219
+        },
+        {
+          "decision": 75,
+          "physics_tick": 1200,
+          "M": 15,
+          "original_slab_half_height": 0.02068800389766693,
+          "same_obstacle_hits": 736,
+          "same_obstacle_hit_vertical_sign": 736,
+          "sign_hits_rejected_by_slab": 361,
+          "sign_hits_projected_to_xy_count": 375,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.004991125001815155,
+              "predicted": 0.10031774200993611,
+              "margin": -0.09532661700812095,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 386,
+          "supported_surface_hits": 197
+        },
+        {
+          "decision": 76,
+          "physics_tick": 1216,
+          "M": 15,
+          "original_slab_half_height": 0.02878402829170227,
+          "same_obstacle_hits": 753,
+          "same_obstacle_hit_vertical_sign": 753,
+          "sign_hits_rejected_by_slab": 264,
+          "sign_hits_projected_to_xy_count": 489,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": -4.7579451579283366e-05,
+              "predicted": 0.10413963240876473,
+              "margin": -0.104187211860344,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 434,
+          "supported_surface_hits": 187
+        },
+        {
+          "decision": 77,
+          "physics_tick": 1232,
+          "M": 16,
+          "original_slab_half_height": 0.03211410760879517,
+          "same_obstacle_hits": 779,
+          "same_obstacle_hit_vertical_sign": 779,
+          "sign_hits_rejected_by_slab": 195,
+          "sign_hits_projected_to_xy_count": 584,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": -0.005906560968157438,
+              "predicted": 0.10800765107444275,
+              "margin": -0.11391421204260019,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 479,
+          "supported_surface_hits": 175
+        },
+        {
+          "decision": 78,
+          "physics_tick": 1248,
+          "M": 16,
+          "original_slab_half_height": 0.03203517556190491,
+          "same_obstacle_hits": 791,
+          "same_obstacle_hit_vertical_sign": 791,
+          "sign_hits_rejected_by_slab": 164,
+          "sign_hits_projected_to_xy_count": 627,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": -0.012414922314944832,
+              "predicted": 0.03367372067920503,
+              "margin": -0.04608864299414986,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            },
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": -0.012447797419302398,
+              "predicted": 0.12083559091631128,
+              "margin": -0.13328338833561368,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 529,
+          "supported_surface_hits": 151
+        },
+        {
+          "decision": 79,
+          "physics_tick": 1264,
+          "M": 16,
+          "original_slab_half_height": 0.025371283292770386,
+          "same_obstacle_hits": 643,
+          "same_obstacle_hit_vertical_sign": 643,
+          "sign_hits_rejected_by_slab": 177,
+          "sign_hits_projected_to_xy_count": 466,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": -0.007556740108435534,
+              "predicted": 0.03367372067920503,
+              "margin": -0.04123046078764056,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 433,
+          "supported_surface_hits": 110
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.0
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_08",
+      "obstacle": "thin_beam",
+      "inward_contact_normal": [
+        1.0,
+        -4.655391367599147e-14,
+        -0.0
+      ],
+      "frames": [
+        {
+          "decision": 58,
+          "physics_tick": 928,
+          "M": 1,
+          "original_slab_half_height": 0.02906801342964172,
+          "same_obstacle_hits": 368,
+          "same_obstacle_hit_vertical_sign": 368,
+          "sign_hits_rejected_by_slab": 368,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 59,
+          "physics_tick": 944,
+          "M": 1,
+          "original_slab_half_height": 0.02684044361114502,
+          "same_obstacle_hits": 419,
+          "same_obstacle_hit_vertical_sign": 419,
+          "sign_hits_rejected_by_slab": 419,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 60,
+          "physics_tick": 960,
+          "M": 1,
+          "original_slab_half_height": 0.0269542841179792,
+          "same_obstacle_hits": 470,
+          "same_obstacle_hit_vertical_sign": 470,
+          "sign_hits_rejected_by_slab": 470,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 61,
+          "physics_tick": 976,
+          "M": 0,
+          "original_slab_half_height": 0.02721656063498388,
+          "same_obstacle_hits": 544,
+          "same_obstacle_hit_vertical_sign": 544,
+          "sign_hits_rejected_by_slab": 544,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 62,
+          "physics_tick": 992,
+          "M": 12,
+          "original_slab_half_height": 0.02711931443986143,
+          "same_obstacle_hits": 656,
+          "same_obstacle_hit_vertical_sign": 656,
+          "sign_hits_rejected_by_slab": 613,
+          "sign_hits_projected_to_xy_count": 43,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 63,
+          "physics_tick": 1008,
+          "M": 14,
+          "original_slab_half_height": 0.031427663564682004,
+          "same_obstacle_hits": 819,
+          "same_obstacle_hit_vertical_sign": 819,
+          "sign_hits_rejected_by_slab": 641,
+          "sign_hits_projected_to_xy_count": 178,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 413,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 64,
+          "physics_tick": 1024,
+          "M": 15,
+          "original_slab_half_height": 0.030120470523834226,
+          "same_obstacle_hits": 1088,
+          "same_obstacle_hit_vertical_sign": 1088,
+          "sign_hits_rejected_by_slab": 678,
+          "sign_hits_projected_to_xy_count": 410,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 817,
+          "supported_surface_hits": 0
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.0
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_10",
+      "obstacle": "thin_beam",
+      "inward_contact_normal": [
+        0.9966036940384397,
+        5.338646778908031e-13,
+        0.08234729521323686
+      ],
+      "frames": [
+        {
+          "decision": 55,
+          "physics_tick": 880,
+          "M": 1,
+          "original_slab_half_height": 0.031487885713577274,
+          "same_obstacle_hits": 419,
+          "same_obstacle_hit_vertical_sign": 419,
+          "sign_hits_rejected_by_slab": 419,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 56,
+          "physics_tick": 896,
+          "M": 1,
+          "original_slab_half_height": 0.029374603033065796,
+          "same_obstacle_hits": 475,
+          "same_obstacle_hit_vertical_sign": 475,
+          "sign_hits_rejected_by_slab": 475,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 57,
+          "physics_tick": 912,
+          "M": 1,
+          "original_slab_half_height": 0.02614352246416577,
+          "same_obstacle_hits": 540,
+          "same_obstacle_hit_vertical_sign": 540,
+          "sign_hits_rejected_by_slab": 540,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 58,
+          "physics_tick": 928,
+          "M": 1,
+          "original_slab_half_height": 0.026798748919904622,
+          "same_obstacle_hits": 612,
+          "same_obstacle_hit_vertical_sign": 612,
+          "sign_hits_rejected_by_slab": 612,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 59,
+          "physics_tick": 944,
+          "M": 0,
+          "original_slab_half_height": 0.02703599426229242,
+          "same_obstacle_hits": 676,
+          "same_obstacle_hit_vertical_sign": 676,
+          "sign_hits_rejected_by_slab": 676,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 60,
+          "physics_tick": 960,
+          "M": 14,
+          "original_slab_half_height": 0.03209403157234192,
+          "same_obstacle_hits": 768,
+          "same_obstacle_hit_vertical_sign": 768,
+          "sign_hits_rejected_by_slab": 719,
+          "sign_hits_projected_to_xy_count": 49,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.017184161958121457,
+              "predicted": 0.177460929398712,
+              "margin": -0.16027676744059055,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": false,
+          "footprint_hits": 293,
+          "supported_surface_hits": 14
+        },
+        {
+          "decision": 61,
+          "physics_tick": 976,
+          "M": 15,
+          "original_slab_half_height": 0.03191398739814758,
+          "same_obstacle_hits": 907,
+          "same_obstacle_hit_vertical_sign": 907,
+          "sign_hits_rejected_by_slab": 735,
+          "sign_hits_projected_to_xy_count": 172,
+          "legacy_z_rows": [],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 595,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 62,
+          "physics_tick": 992,
+          "M": 10,
+          "original_slab_half_height": 0.03215651273727417,
+          "same_obstacle_hits": 706,
+          "same_obstacle_hit_vertical_sign": 706,
+          "sign_hits_rejected_by_slab": 474,
+          "sign_hits_projected_to_xy_count": 232,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 510,
+          "supported_surface_hits": 0
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.0
+    },
+    {
+      "suite": "D1",
+      "scenario_id": "suite_d_d1_12",
+      "obstacle": "thin_beam",
+      "inward_contact_normal": [
+        0.06452999878777216,
+        2.483552444505273e-09,
+        0.9979157676159097
+      ],
+      "frames": [
+        {
+          "decision": 131,
+          "physics_tick": 2096,
+          "M": 0,
+          "original_slab_half_height": 0.03168126821517944,
+          "same_obstacle_hits": 740,
+          "same_obstacle_hit_vertical_sign": 740,
+          "sign_hits_rejected_by_slab": 740,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.039217948683354445,
+              "predicted": 0.05719700809551725,
+              "margin": -0.017979059412162803,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 143,
+          "supported_surface_hits": 13
+        },
+        {
+          "decision": 132,
+          "physics_tick": 2112,
+          "M": 1,
+          "original_slab_half_height": 0.032293914556503295,
+          "same_obstacle_hits": 734,
+          "same_obstacle_hit_vertical_sign": 734,
+          "sign_hits_rejected_by_slab": 734,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.03868226017363542,
+              "predicted": 0.05983228514227422,
+              "margin": -0.021150024968638798,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 187,
+          "supported_surface_hits": 17
+        },
+        {
+          "decision": 133,
+          "physics_tick": 2128,
+          "M": 1,
+          "original_slab_half_height": 0.03186524987220764,
+          "same_obstacle_hits": 748,
+          "same_obstacle_hit_vertical_sign": 748,
+          "sign_hits_rejected_by_slab": 748,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.03822752108382306,
+              "predicted": 0.0843888232213281,
+              "margin": -0.046161302137505036,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 231,
+          "supported_surface_hits": 34
+        },
+        {
+          "decision": 134,
+          "physics_tick": 2144,
+          "M": 0,
+          "original_slab_half_height": 0.03228448987007141,
+          "same_obstacle_hits": 768,
+          "same_obstacle_hit_vertical_sign": 768,
+          "sign_hits_rejected_by_slab": 768,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.03510584924086248,
+              "predicted": 0.10969408240850681,
+              "margin": -0.07458823316764433,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 308,
+          "supported_surface_hits": 52
+        },
+        {
+          "decision": 135,
+          "physics_tick": 2160,
+          "M": 0,
+          "original_slab_half_height": 0.03234921336174011,
+          "same_obstacle_hits": 810,
+          "same_obstacle_hit_vertical_sign": 810,
+          "sign_hits_rejected_by_slab": 810,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.02986228095717448,
+              "predicted": 0.13238304381329052,
+              "margin": -0.10252076285611604,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 408,
+          "supported_surface_hits": 67
+        },
+        {
+          "decision": 136,
+          "physics_tick": 2176,
+          "M": 0,
+          "original_slab_half_height": 0.031162374019622803,
+          "same_obstacle_hits": 850,
+          "same_obstacle_hit_vertical_sign": 850,
+          "sign_hits_rejected_by_slab": 850,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.02239301133857231,
+              "predicted": 0.15210167875041264,
+              "margin": -0.12970866741184034,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 541,
+          "supported_surface_hits": 105
+        },
+        {
+          "decision": 137,
+          "physics_tick": 2192,
+          "M": 16,
+          "original_slab_half_height": 0.03248859286308288,
+          "same_obstacle_hits": 591,
+          "same_obstacle_hit_vertical_sign": 591,
+          "sign_hits_rejected_by_slab": 452,
+          "sign_hits_projected_to_xy_count": 139,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.01305521452909859,
+              "predicted": 0.16779222778154324,
+              "margin": -0.15473701325244466,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 411,
+          "supported_surface_hits": 77
+        },
+        {
+          "decision": 138,
+          "physics_tick": 2208,
+          "M": 4,
+          "original_slab_half_height": 0.03195257306098938,
+          "same_obstacle_hits": 241,
+          "same_obstacle_hit_vertical_sign": 241,
+          "sign_hits_rejected_by_slab": 192,
+          "sign_hits_projected_to_xy_count": 49,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 147,
+          "supported_surface_hits": 0
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.875
+    },
+    {
+      "suite": "D2",
+      "scenario_id": "suite_d_d2_08",
+      "obstacle": "window_lintel",
+      "inward_contact_normal": [
+        5.00766429459134e-15,
+        -1.4021460024855752e-14,
+        1.0
+      ],
+      "frames": [
+        {
+          "decision": 152,
+          "physics_tick": 2432,
+          "M": 6,
+          "original_slab_half_height": 0.032423714399337764,
+          "same_obstacle_hits": 648,
+          "same_obstacle_hit_vertical_sign": 648,
+          "sign_hits_rejected_by_slab": 648,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.04869349928779716,
+              "predicted": 0.10976105335389424,
+              "margin": -0.06106755406609708,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 380,
+          "supported_surface_hits": 208
+        },
+        {
+          "decision": 153,
+          "physics_tick": 2448,
+          "M": 6,
+          "original_slab_half_height": 0.02749351501464844,
+          "same_obstacle_hits": 672,
+          "same_obstacle_hit_vertical_sign": 672,
+          "sign_hits_rejected_by_slab": 672,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.04289513615633252,
+              "predicted": 0.13048991112406577,
+              "margin": -0.08759477496773325,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 459,
+          "supported_surface_hits": 330
+        },
+        {
+          "decision": 154,
+          "physics_tick": 2464,
+          "M": 6,
+          "original_slab_half_height": 0.030746506452560426,
+          "same_obstacle_hits": 551,
+          "same_obstacle_hit_vertical_sign": 551,
+          "sign_hits_rejected_by_slab": 551,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.035240130845408404,
+              "predicted": 0.14475228106910276,
+              "margin": -0.10951215022369436,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 400,
+          "supported_surface_hits": 340
+        },
+        {
+          "decision": 155,
+          "physics_tick": 2480,
+          "M": 7,
+          "original_slab_half_height": 0.025221353769302367,
+          "same_obstacle_hits": 393,
+          "same_obstacle_hit_vertical_sign": 393,
+          "sign_hits_rejected_by_slab": 393,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.02704386499130802,
+              "predicted": 0.15866670363885385,
+              "margin": -0.13162283864754584,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 331,
+          "supported_surface_hits": 331
+        },
+        {
+          "decision": 156,
+          "physics_tick": 2496,
+          "M": 6,
+          "original_slab_half_height": 0.02698978304862976,
+          "same_obstacle_hits": 223,
+          "same_obstacle_hit_vertical_sign": 223,
+          "sign_hits_rejected_by_slab": 223,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.016797797226439436,
+              "predicted": 0.1488239303357206,
+              "margin": -0.13202613310928119,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 182,
+          "supported_surface_hits": 172
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 1.0
+    },
+    {
+      "suite": "D2",
+      "scenario_id": "suite_d_d2_12",
+      "obstacle": "window_lintel",
+      "inward_contact_normal": [
+        -0.0,
+        7.831920167835215e-15,
+        1.0
+      ],
+      "frames": [
+        {
+          "decision": 213,
+          "physics_tick": 3408,
+          "M": 7,
+          "original_slab_half_height": 0.032446733713150024,
+          "same_obstacle_hits": 520,
+          "same_obstacle_hit_vertical_sign": 520,
+          "sign_hits_rejected_by_slab": 520,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.07181031553372459,
+              "predicted": 0.15124199715488773,
+              "margin": -0.07943168162116314,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 216,
+          "supported_surface_hits": 168
+        },
+        {
+          "decision": 214,
+          "physics_tick": 3424,
+          "M": 8,
+          "original_slab_half_height": 0.03249694228172302,
+          "same_obstacle_hits": 593,
+          "same_obstacle_hit_vertical_sign": 593,
+          "sign_hits_rejected_by_slab": 593,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.0621985798750599,
+              "predicted": 0.16773169894723466,
+              "margin": -0.10553311907217476,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 295,
+          "supported_surface_hits": 245
+        },
+        {
+          "decision": 215,
+          "physics_tick": 3440,
+          "M": 7,
+          "original_slab_half_height": 0.028712475299835206,
+          "same_obstacle_hits": 674,
+          "same_obstacle_hit_vertical_sign": 674,
+          "sign_hits_rejected_by_slab": 674,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.050967193017128,
+              "predicted": 0.18459699193918017,
+              "margin": -0.13362979892205218,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 442,
+          "supported_surface_hits": 379
+        },
+        {
+          "decision": 216,
+          "physics_tick": 3456,
+          "M": 6,
+          "original_slab_half_height": 0.027243918380252974,
+          "same_obstacle_hits": 562,
+          "same_obstacle_hit_vertical_sign": 562,
+          "sign_hits_rejected_by_slab": 562,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.037972935666742605,
+              "predicted": 0.2006830741688055,
+              "margin": -0.1627101385020629,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 441,
+          "supported_surface_hits": 390
+        },
+        {
+          "decision": 217,
+          "physics_tick": 3472,
+          "M": 7,
+          "original_slab_half_height": 0.03070228338241577,
+          "same_obstacle_hits": 345,
+          "same_obstacle_hit_vertical_sign": 345,
+          "sign_hits_rejected_by_slab": 345,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.024167447994120916,
+              "predicted": 0.19325822943638726,
+              "margin": -0.16909078144226636,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 279,
+          "supported_surface_hits": 279
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 1.0
+    },
+    {
+      "suite": "D2",
+      "scenario_id": "suite_d_d2_17",
+      "obstacle": "window_sill",
+      "inward_contact_normal": [
+        6.5684308862770695e-15,
+        -1.3136861772554139e-14,
+        -0.9999999999999999
+      ],
+      "frames": [
+        {
+          "decision": 300,
+          "physics_tick": 4800,
+          "M": 7,
+          "original_slab_half_height": 0.03244929790496826,
+          "same_obstacle_hits": 319,
+          "same_obstacle_hit_vertical_sign": 319,
+          "sign_hits_rejected_by_slab": 319,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        },
+        {
+          "decision": 301,
+          "physics_tick": 4816,
+          "M": 8,
+          "original_slab_half_height": 0.03249480605125427,
+          "same_obstacle_hits": 371,
+          "same_obstacle_hit_vertical_sign": 371,
+          "sign_hits_rejected_by_slab": 371,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.06924695519433373,
+              "predicted": 0.20669880368837873,
+              "margin": -0.13745184849404501,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 31,
+          "supported_surface_hits": 31
+        },
+        {
+          "decision": 302,
+          "physics_tick": 4832,
+          "M": 8,
+          "original_slab_half_height": 0.032367660999298095,
+          "same_obstacle_hits": 436,
+          "same_obstacle_hit_vertical_sign": 436,
+          "sign_hits_rejected_by_slab": 436,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.05373081055792901,
+              "predicted": 0.2136330582911996,
+              "margin": -0.1599022477332706,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 113,
+          "supported_surface_hits": 112
+        },
+        {
+          "decision": 303,
+          "physics_tick": 4848,
+          "M": 7,
+          "original_slab_half_height": 0.03247800588607788,
+          "same_obstacle_hits": 524,
+          "same_obstacle_hit_vertical_sign": 524,
+          "sign_hits_rejected_by_slab": 524,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.03651475206646722,
+              "predicted": 0.21910603956874186,
+              "margin": -0.18259128750227466,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 240,
+          "supported_surface_hits": 230
+        },
+        {
+          "decision": 304,
+          "physics_tick": 4864,
+          "M": 6,
+          "original_slab_half_height": 0.03245773911476135,
+          "same_obstacle_hits": 621,
+          "same_obstacle_hit_vertical_sign": 621,
+          "sign_hits_rejected_by_slab": 609,
+          "sign_hits_projected_to_xy_count": 12,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "axis": "down",
+              "source": "surface_z",
+              "available": 0.019692821494250622,
+              "predicted": 0.22352384517777396,
+              "margin": -0.20383102368352335,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 409,
+          "supported_surface_hits": 394
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.8
+    },
+    {
+      "suite": "D3",
+      "scenario_id": "suite_d_d3_05",
+      "obstacle": "roof",
+      "inward_contact_normal": [
+        -5.941103163065381e-13,
+        -3.394916093180218e-13,
+        1.0
+      ],
+      "frames": [
+        {
+          "decision": 189,
+          "physics_tick": 3024,
+          "M": 0,
+          "original_slab_half_height": 0.03193422555923462,
+          "same_obstacle_hits": 1797,
+          "same_obstacle_hit_vertical_sign": 1797,
+          "sign_hits_rejected_by_slab": 1797,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.11530794500079118,
+              "predicted": 0.1991074199405231,
+              "margin": -0.08379947493973193,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 19,
+          "supported_surface_hits": 19
+        },
+        {
+          "decision": 190,
+          "physics_tick": 3040,
+          "M": 0,
+          "original_slab_half_height": 0.032242910861968996,
+          "same_obstacle_hits": 1832,
+          "same_obstacle_hit_vertical_sign": 1832,
+          "sign_hits_rejected_by_slab": 1832,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.09946406516017366,
+              "predicted": 0.20350671975491008,
+              "margin": -0.10404265459473643,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 91,
+          "supported_surface_hits": 91
+        },
+        {
+          "decision": 191,
+          "physics_tick": 3056,
+          "M": 0,
+          "original_slab_half_height": 0.03249642014503479,
+          "same_obstacle_hits": 1876,
+          "same_obstacle_hit_vertical_sign": 1876,
+          "sign_hits_rejected_by_slab": 1876,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.08319093123753048,
+              "predicted": 0.20861227653796788,
+              "margin": -0.12542134530043741,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 294,
+          "supported_surface_hits": 294
+        },
+        {
+          "decision": 192,
+          "physics_tick": 3072,
+          "M": 1,
+          "original_slab_half_height": 0.032214647531509405,
+          "same_obstacle_hits": 1905,
+          "same_obstacle_hit_vertical_sign": 1905,
+          "sign_hits_rejected_by_slab": 1905,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.06647967646775817,
+              "predicted": 0.2136204742218723,
+              "margin": -0.14714079775411415,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 636,
+          "supported_surface_hits": 636
+        },
+        {
+          "decision": 193,
+          "physics_tick": 3088,
+          "M": 1,
+          "original_slab_half_height": 0.03232283234596252,
+          "same_obstacle_hits": 1950,
+          "same_obstacle_hit_vertical_sign": 1950,
+          "sign_hits_rejected_by_slab": 1950,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.04933585050267837,
+              "predicted": 0.21784789468626514,
+              "margin": -0.16851204418358678,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 1019,
+          "supported_surface_hits": 1019
+        },
+        {
+          "decision": 194,
+          "physics_tick": 3104,
+          "M": 1,
+          "original_slab_half_height": 0.03079142928123474,
+          "same_obstacle_hits": 2008,
+          "same_obstacle_hit_vertical_sign": 2008,
+          "sign_hits_rejected_by_slab": 2008,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.03180876297846309,
+              "predicted": 0.2202170187276305,
+              "margin": -0.18840825574916742,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 559,
+          "supported_surface_hits": 559
+        },
+        {
+          "decision": 195,
+          "physics_tick": 3120,
+          "M": 33,
+          "original_slab_half_height": 0.032433741092681885,
+          "same_obstacle_hits": 2048,
+          "same_obstacle_hit_vertical_sign": 2048,
+          "sign_hits_rejected_by_slab": 1664,
+          "sign_hits_projected_to_xy_count": 384,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.014612050720879743,
+              "predicted": 0.20210846127471443,
+              "margin": -0.1874964105538347,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 256,
+          "supported_surface_hits": 256
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 1.0
+    },
+    {
+      "suite": "D3",
+      "scenario_id": "suite_d_d3_18",
+      "obstacle": "roof",
+      "inward_contact_normal": [
+        -0.0,
+        1.7177307628482398e-13,
+        0.9999999999999999
+      ],
+      "frames": [
+        {
+          "decision": 219,
+          "physics_tick": 3504,
+          "M": 0,
+          "original_slab_half_height": 0.031063889265060426,
+          "same_obstacle_hits": 1750,
+          "same_obstacle_hit_vertical_sign": 1750,
+          "sign_hits_rejected_by_slab": 1750,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.11053079748173485,
+              "predicted": 0.18924949964526167,
+              "margin": -0.07871870216352682,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 34,
+          "supported_surface_hits": 34
+        },
+        {
+          "decision": 220,
+          "physics_tick": 3520,
+          "M": 0,
+          "original_slab_half_height": 0.027553936431330403,
+          "same_obstacle_hits": 1790,
+          "same_obstacle_hit_vertical_sign": 1790,
+          "sign_hits_rejected_by_slab": 1790,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.09564518711365784,
+              "predicted": 0.19326681564712145,
+              "margin": -0.09762162853346361,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 124,
+          "supported_surface_hits": 124
+        },
+        {
+          "decision": 221,
+          "physics_tick": 3536,
+          "M": 0,
+          "original_slab_half_height": 0.03236495137214661,
+          "same_obstacle_hits": 1836,
+          "same_obstacle_hit_vertical_sign": 1836,
+          "sign_hits_rejected_by_slab": 1836,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [],
+          "legacy_aligned": false,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.08047971432477415,
+              "predicted": 0.18975389185707198,
+              "margin": -0.10927417753229783,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 379,
+          "supported_surface_hits": 379
+        },
+        {
+          "decision": 222,
+          "physics_tick": 3552,
+          "M": 1,
+          "original_slab_half_height": 0.03246236085891724,
+          "same_obstacle_hits": 1874,
+          "same_obstacle_hit_vertical_sign": 1874,
+          "sign_hits_rejected_by_slab": 1874,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.06524944764111114,
+              "predicted": 0.19341125152744504,
+              "margin": -0.1281618038863339,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 653,
+          "supported_surface_hits": 653
+        },
+        {
+          "decision": 223,
+          "physics_tick": 3568,
+          "M": 1,
+          "original_slab_half_height": 0.03231711149215698,
+          "same_obstacle_hits": 1940,
+          "same_obstacle_hit_vertical_sign": 1940,
+          "sign_hits_rejected_by_slab": 1940,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.049809099103771806,
+              "predicted": 0.19805247403976073,
+              "margin": -0.14824337493598894,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 1032,
+          "supported_surface_hits": 1032
+        },
+        {
+          "decision": 224,
+          "physics_tick": 3584,
+          "M": 1,
+          "original_slab_half_height": 0.02949756622314453,
+          "same_obstacle_hits": 1967,
+          "same_obstacle_hit_vertical_sign": 1967,
+          "sign_hits_rejected_by_slab": 1967,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.0340104331160271,
+              "predicted": 0.2034230146801791,
+              "margin": -0.169412581564152,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 604,
+          "supported_surface_hits": 604
+        },
+        {
+          "decision": 225,
+          "physics_tick": 3600,
+          "M": 1,
+          "original_slab_half_height": 0.027943378504062477,
+          "same_obstacle_hits": 2048,
+          "same_obstacle_hit_vertical_sign": 2048,
+          "sign_hits_rejected_by_slab": 2048,
+          "sign_hits_projected_to_xy_count": 0,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [
+            {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "axis": "up",
+              "source": "surface_z",
+              "available": 0.018179103714179145,
+              "predicted": 0.1922671951415611,
+              "margin": -0.17408809142738196,
+              "cap": 0.0,
+              "unknown": false,
+              "braking_margin_exhausted": true
+            }
+          ],
+          "added_aligned": true,
+          "footprint_hits": 256,
+          "supported_surface_hits": 256
+        },
+        {
+          "decision": 226,
+          "physics_tick": 3616,
+          "M": 33,
+          "original_slab_half_height": 0.031157530546188354,
+          "same_obstacle_hits": 2153,
+          "same_obstacle_hit_vertical_sign": 2153,
+          "sign_hits_rejected_by_slab": 2025,
+          "sign_hits_projected_to_xy_count": 128,
+          "legacy_z_rows": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "legacy_aligned": true,
+          "local_patch_rows": [],
+          "added_aligned": false,
+          "footprint_hits": 0,
+          "supported_surface_hits": 0
+        }
+      ],
+      "patched_added_aligned_halfspace_fraction": 0.875
+    }
+  ]
+}

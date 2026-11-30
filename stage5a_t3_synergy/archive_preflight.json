@@ -1,0 +1,10 @@
+{
+  "binding": "4bc7aa62b9a3890c8e08141143b1e938714737d00037f8a2ad66e94ed6b307ce",
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "fixed_cases": 400,
+  "sealed_direct_cases": 448,
+  "sealed_zeroshot_unique_cases": 448,
+  "archive_rollouts_repeated": 0,
+  "new_checkpoint_cpu_load_probes": []
+}

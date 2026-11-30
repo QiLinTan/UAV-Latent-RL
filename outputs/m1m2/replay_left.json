@@ -1,0 +1,15 @@
+{
+  "schema": "state18_accel3_axis8plus2_valid_v1",
+  "steps": 2000,
+  "stage_counts": {
+    "0": 2000
+  },
+  "outcomes": {
+    "success": 4,
+    "timeout": 1
+  },
+  "parent_sha256": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+  "model_sha256": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+  "seed": 1092,
+  "bank": "left"
+}

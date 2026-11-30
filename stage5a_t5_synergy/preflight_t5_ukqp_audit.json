@@ -1,0 +1,144 @@
+{
+  "ticket": "Stage5A-Tier2-T5-Seed43-240k",
+  "tests": {
+    "smoothness": {
+      "passed": true,
+      "trajectories": [
+        {
+          "trajectory": "near obstacle level",
+          "frames": 91,
+          "max_increment": {
+            "alpha_t": 0.017365668136355317,
+            "s_t": 0.00073928342786167
+          },
+          "ground_max": 0.0
+        },
+        {
+          "trajectory": "near obstacle descending",
+          "frames": 91,
+          "max_increment": {
+            "alpha_t": 0.017436040567495592,
+            "s_t": 0.0007261381762982966
+          },
+          "ground_max": 0.1123911843688417
+        },
+        {
+          "trajectory": "clear level",
+          "frames": 91,
+          "max_increment": {
+            "alpha_t": 0.0008144715630171162,
+            "s_t": 0.0007921996796129704
+          },
+          "ground_max": 0.0
+        },
+        {
+          "trajectory": "clear descending",
+          "frames": 91,
+          "max_increment": {
+            "alpha_t": 0.0012386968003887944,
+            "s_t": 0.0008020203694831807
+          },
+          "ground_max": 0.1123911843688417
+        }
+      ],
+      "zero_ground_frames": 182,
+      "rays_per_frame": 4096,
+      "timestep_s": 0.06666666666666667,
+      "geometry": "Frozen LiDAR beam pattern, ray intersections with floor and vertical plane"
+    },
+    "pending_resume": {
+      "passed": true,
+      "frames": 128,
+      "committed": 127,
+      "successful_rows": 109,
+      "main_capacity": 60000,
+      "success_capacity": 20000,
+      "dtype": "float32",
+      "max_abs_mod_next_error": 0.0,
+      "max_abs_context_next_error": 0.0,
+      "bitwise_64_to_128": true,
+      "bitwise_sample": true
+    },
+    "static_bitwise_equivalence": {
+      "passed": true,
+      "batch": 256,
+      "bitwise_outputs": [
+        "actor",
+        "critic_q1",
+        "critic_q2"
+      ],
+      "alpha": 0.5,
+      "scale": 1.0
+    },
+    "complete_td3_update": {
+      "passed": true,
+      "critic_updates": 20,
+      "actor_updates": 10,
+      "forward_calls": {
+        "actor": 10,
+        "actor_target": 20,
+        "critic": 20,
+        "critic_target": 20
+      },
+      "actor_q1_calls": 10,
+      "qp_calls": {
+        "inference": 20,
+        "training": 10
+      },
+      "cuda_graph": true,
+      "nan_count": 0,
+      "inf_count": 0,
+      "cases": [
+        "B_4_12"
+      ],
+      "active_batch_frames": 32,
+      "critic_ms_mean": 32.49777485000057,
+      "actor_ms_mean": 35.13880590000085,
+      "pull_over_q_gradient": 1.1141386032104492,
+      "near_gradient_min": 0.0016540957149118185,
+      "far_gradient_min": 0.0010273546213284135,
+      "head_gradient_min": 0.005808534566313028
+    }
+  },
+  "passed_all": true,
+  "status": "passed",
+  "calibration": {
+    "constants": {
+      "r_safe": 0.162,
+      "tau_d": 0.0784,
+      "R_N": 1.4,
+      "R_max": 8.0,
+      "d0": 1.2,
+      "kappa_near": 2.0,
+      "kappa_far": 1.5,
+      "z_ground_eps": 0.05,
+      "d_soft": 0.05,
+      "radial_m": [
+        1.0,
+        2.4
+      ]
+    },
+    "archived_delay_inclusive_m": 0.44185418894975675,
+    "decision_delay_s": 0.06666666666666667,
+    "inference_delay_component_s": 0.01174,
+    "removed_delay_displacement_m": 0.05333333333333334,
+    "d_brake_0p8_ukqp_m": 0.3885208556164234,
+    "fit_at_0p8_m": 0.3904382145007049,
+    "independent_brake_switch_sample": {
+      "command_mps": 0.8,
+      "achieved_entry_mps": 0.7967868240552564,
+      "d_stop_m": 0.3884794448585396,
+      "measured_minus_fit_m": -0.0005724079309595842
+    },
+    "previous_direct_constant_m": 0.221289,
+    "previous_direct_measurement_m": 0.22128938601844594,
+    "selection": "Matched 0.8 m/s archived rollout minus one commanded decision interval; independent post-switch sample corroborates the result. The multi-speed fit is a cross-check.",
+    "sources": [
+      "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/uk_qp_stage3_speed_calib/envelope_derivation.json",
+      "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/uk_qp_stage3_speed_calib/summary_report.json",
+      "/mnt/c/Users/admin/Documents/ChatGPT/\u611f\u77e5/work/msgp_conv7_circ16/t4_benchmark/phase3_offline_preview/calibration_check.json"
+    ]
+  },
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "updated_at": "2026-11-27T16:04:30.498447+08:00"
+}

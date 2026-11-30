@@ -1,0 +1,199 @@
+{
+  "ticket": "UK-QP-Stage1",
+  "step": 0,
+  "status": "complete",
+  "date_asia_shanghai": "2026-11-24",
+  "source_sha256": {
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_projection\\source\\predictive_braking.py": "821451ad25e09d5cad4e1738f41825d5c3cf89f506b78f197f714d7b7afd26c0",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_projection\\source\\velocity_projection.py": "6fed35c14646806261dfc6fd9b663a1e9df32f1e7def70344a9644ae0e575faf",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\vc_rg_async_td3\\source\\vc_rg_async_td3\\generator.py": "06832ef353e5a131c8eafb8cc55172d6ce0c7ea34a076cced72df4caacf915bb",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\vc_rg_async_td3\\source\\vc_rg_async_td3\\execution.py": "d5b279b54c9b513a1ad9931bbc72774a8f92dbf9008261053c2a0703bfc11042",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-02\\uav-latent-rl-u-tequila-1\\work\\prepared-check\\project\\experiments\\direct_velocity_full_v1\\controls\\velocity_tracking.py": "90c72062e3fc323b2621778e2e7dcd56ade36209d51f59f5aabc41023460fe01",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-02\\uav-latent-rl-u-tequila-1\\work\\prepared-check\\project\\experiments\\direct_velocity_full_v1\\controls\\velocity_control_adapter.py": "cca2e957a31c3b9a2527cc3508aec5be060432a8618d2a65e0a29965a354849a",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-02\\uav-latent-rl-u-tequila-1\\work\\prepared-check\\project\\experiments\\rv1_range_cnn\\lidar.py": "2aa29ace3c00a4efb560520da094d01eae9a07b398a44c43ac77e46963c3821f",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_formal\\E1\\model.json": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\vc_rg_async_td3_r1\\gate_fast\\metrics\\gate_a.json": "c0e0c551e1a531e6483535c7df1366844e5df25923aeff5b90e241fce35bbe8b",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\vc_rg_async_td3_r1\\source\\run_r1.py": "75a9003dc4648d4818c34fac140cdc59e4d813bb993f3c26e878aa8ac7516e61",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_formal\\source\\e3_targeted.py": "04dc35f71a2b8a78553bac79ef954b2f721178a14531d350c7df60907656d9ce",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_projection\\source\\acceptance.py": "31473ba65c84c548b1916f62e3a56725f61d53986ed37a534d58a3fe5d36fa78",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_projection\\source\\paired_44.py": "ebd061e838d150223bddd505a04a82e6f270c7ca5946f5e360e7286708bb451b",
+    "C:\\Users\\admin\\Documents\\ChatGPT\\速度输出与约束\\work\\run_m0_controlled.py": "97652580bcdfdfc475ed5a6d19a1e08bb3d65ee06b244fe59caf99f9c0e9c57f",
+    "C:\\Users\\admin\\Documents\\ChatGPT\\速度输出与约束\\outputs\\m0\\run_frozen_snapshot.py": "436c832fc78e9cb388476615c37c59c85db281d122b1fa9800c73e4ee10e1936",
+    "E:\\Codex-UAV-Workspace\\archives\\rv1_240k_transfer\\checkpoint_240000.pt": "19bd596be3b612ed23d0520b8bf9390ae142ab3f8be98a68babc1c5ddf6c6980",
+    "E:\\Postgraduate\\Codex_documents\\2026-11-15\\rv1_p_long240k\\run\\checkpoint_240000.pt": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76"
+  },
+  "1_halfspaces": {
+    "frame": "world XYZ. Policy actions first map from yaw-horizontal frame. Normals point toward obstacles/bounds.",
+    "vertical": "n=+ez/-ez; d=2.75-pz / pz-0.08. No additional body-radius subtraction in these two bounds.",
+    "horizontal": "observed=scanned_mask & finite(range_m) & range_m in [origin_offset-1e-6,max_range+1e-6]. Each azimuth column with no observed ray at |direction_world.z|<=0.12 adds the normalized XY direction of middle row with b=0. On observed hits, q=origin_world+direction_world*range-position; retain |qz|<=COLLISION_H/2+delay*max(|target_z|,|actual_z|,|reference_z|). Bin by floor((atan2(qy,qx)+pi)*32/(2*pi)), choose nearest XY hit in each sector, n=(qxy/||qxy||,0), d=||qxy||-COLLISION_R.",
+    "prediction": "s=max(0,actual@n,reference@n), aplus=max(0,reference_accel@n), predicted=c0+(c1+delay)*s+(c2+delay*(0.5*delay+c1))*aplus+margin. b=0 if unknown or predicted>d; otherwise clip((d-margin-c0)/(c1+delay),0,Vmax). Append only if unknown, predicted>d, or b<Vmax-1e-10. Vmax=0.8 horizontal / 0.3 vertical.",
+    "delay_s": 0.06666666666666667,
+    "model": {
+      "horizontal": {
+        "coefficients": [
+          0.0,
+          0.551990011423614,
+          0.05859048533698035
+        ],
+        "margin": 0.08024176423869699
+      },
+      "up": {
+        "coefficients": [
+          0.0,
+          0.6179567332395869,
+          0.0
+        ],
+        "margin": 0.03367372067920503
+      },
+      "down": {
+        "coefficients": [
+          0.0,
+          0.6175010340696874,
+          0.0
+        ],
+        "margin": 0.033405206995503214
+      }
+    },
+    "body_collision_radius_m": 0.06,
+    "body_collision_height_m": 0.025,
+    "lidar_shape": [
+      32,
+      128
+    ],
+    "lidar_range_m": 8.0,
+    "lidar_origin_offset_m": 0.08,
+    "lidar_origin_height_m": 0.02,
+    "M_history": {
+      "targeted": {
+        "samples": 240,
+        "median": 4.0,
+        "max": 11,
+        "conditional_nonzero_median": 6.5,
+        "distribution": {
+          "0": 78,
+          "1": 2,
+          "2": 4,
+          "3": 9,
+          "4": 29,
+          "5": 5,
+          "6": 32,
+          "7": 16,
+          "8": 36,
+          "9": 3,
+          "10": 17,
+          "11": 9
+        }
+      },
+      "height": {
+        "samples": 843,
+        "median": 0,
+        "max": 8,
+        "conditional_nonzero_median": 1,
+        "distribution": {
+          "0": 580,
+          "1": 201,
+          "2": 4,
+          "3": 13,
+          "4": 3,
+          "5": 5,
+          "6": 6,
+          "7": 19,
+          "8": 12
+        }
+      },
+      "paired_44": {
+        "samples": 14629,
+        "median": 0,
+        "max": 13,
+        "conditional_nonzero_median": 4,
+        "distribution": {
+          "0": 11036,
+          "1": 72,
+          "2": 273,
+          "3": 547,
+          "4": 1061,
+          "5": 863,
+          "6": 273,
+          "7": 105,
+          "8": 109,
+          "9": 94,
+          "10": 95,
+          "11": 84,
+          "12": 15,
+          "13": 2
+        }
+      }
+    },
+    "M_empirical_max": 13,
+    "M_source_upper_bound": 163,
+    "M_source_bound_composition": "128 missing columns + up to 33 sector indices (atan2 can equal +pi) + 2 height rows. 162 conflicting rows in historical solver acceptance are synthetic. No pruning. Log M and timings, including full-width stress.",
+    "M_excludes": "XY SOC and two Z envelope rows."
+  },
+  "2_fallbacks": {
+    "scan_or_geometry": [
+      "missing_or_stale_scan when age unavailable/nonfinite, < -1e-9, or > delay+1e-9",
+      "partially unobserved central columns add b=0; even all unknown columns go through normal solver path",
+      "surface_at_center if nearest horizontal hit radius < 1e-10",
+      "nonfinite range is treated as unobserved, not as free space"
+    ],
+    "state": [
+      "invalid_state for nonfinite or non-3D target/position/actual/reference/acceleration",
+      "outside_calibrated_reference_domain for ||reference_xy|| > 0.8+1e-8 or |reference_z| > 0.3+1e-8"
+    ],
+    "projection": [
+      "invalid_constraints for shapes, nonfinite input, negative caps",
+      "ValueError/RuntimeError/ArithmeticError -> exception_<type>",
+      "any status except Solved/AlmostSolved, including infeasibility, numerical error, iteration or time limit",
+      "invalid_solution for bad shape/nonfinite x",
+      "infeasible_solution when halfspace/envelope residual exceeds 1e-9",
+      "control_deadline_exceeded at elapsed >=1/120 s for solved branch"
+    ],
+    "limits": {
+      "internal_seconds": 0.004,
+      "max_iterations": 80,
+      "threads": 1
+    },
+    "result": "Every early full failure returns all-zero velocity target to Fast-Jerk. Fast-Jerk still rolls from previous state. Feasible fast path uses no Clarabel call. Successful solver output is uniformly contracted for packet-envelope roundoff; partial blindness normally yields constraints, not a separate zero packet."
+  },
+  "3_fast_jerk": {
+    "limits": {
+      "acceleration": 3.2042009451573463,
+      "jerk": 20.0,
+      "ttl_ticks": 16,
+      "xy": 0.8,
+      "z": 0.3
+    },
+    "geometry": "3D L2, with separate XY disk and Z interval for velocity.",
+    "actual_implementation": "At dt=1/120, drive moves toward target along delta with ||drive_new-drive_old|| <= A*dt. Filter exact integration uses tau=2*A/J, alpha=exp(-dt/tau), B=1-alpha, E=1-B/(dt/tau); v_new=alpha*v_old+(B-E)*drive_old+E*drive_new; a_new=(drive_new-v_new)/tau. The drive has ||d'(t)||<=A and filtered ||a(t)||<=A, so ||j(t)||=||(d'(t)-a(t))/tau||<=2A/tau=J. Old layer has no explicit jerk clamp."
+  },
+  "4_reference_inheritance": "Reset v=a=0 independently of actual. Each decision sets target/sequence only. Every lower tick carries forward _drive, _velocity, _acceleration and returns endpoint. No 15 Hz measurement re-anchor. Actual velocity is used in P's estimate and lower velocity PI.",
+  "5_dslpid": {
+    "feedforward": false,
+    "chain": "ReferenceExecution sends VelocityCommand(v_ref) only; VelocityTrackingController projects it to its hard XY/Z envelope. VelocityPI requests acceleration=Kp*(applied_v-v_actual)+integral, converts mass*(a+[0,0,g]) to force. DSLAttitudeAdapter consumes force and attitude state, and uses installed DSLPID attitude gains/mixer. Installed computeControl position PID is bypassed and has no acceleration argument.",
+    "installed_source_wsl": "/opt/uav-training-20261103/venv/lib/python3.10/site-packages/gym_pybullet_drones/control/DSLPIDControl.py",
+    "installed_sha256": "b1b9f40b3289610c3b3dfdd5f9990294e4ee11ec1c1b8d1f966e5db3ed0d6312",
+    "implementation_implication": "UK-QP analytic references can exceed the soft envelope. Log analytic v/a and lower-controller applied v separately; keep native hard projection and no acceleration feedforward."
+  },
+  "6_historical_entry_points": {
+    "response": [
+      "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\vc_rg_async_td3_r1\\R1_RESPONSE_CONSTRAINT_COMPARISON.md",
+      "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\vc_rg_async_td3_r1\\source\\run_r1.py::pulses,run_trace,lag"
+    ],
+    "e3": [
+      "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_formal\\E3_TARGETED_BRAKING_AND_ALTITUDE_TESTS.md",
+      "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_formal\\source\\e3_targeted.py::run_trial,main"
+    ],
+    "narrow_and_height": [
+      "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_projection\\PROJECTION_SOLVER_DECISION.md",
+      "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\m2_vcrgp_projection\\source\\acceptance.py::targeted,height"
+    ],
+    "fixed40": [
+      "C:\\Users\\admin\\Documents\\ChatGPT\\速度输出与约束\\work\\run_m0_controlled.py::run_frozen,main (stages 0/3 seeds 0..19, level 4)",
+      "C:\\Users\\admin\\Documents\\ChatGPT\\速度输出与约束\\outputs\\m0\\run_frozen_snapshot.py",
+      "E:\\Postgraduate\\Codex_documents\\2026-11-10\\files-pasted-by-the-user-codex\\outputs\\vc_rg_async_td3\\source\\vc_rg_async_td3\\evaluate.py::episode,rv1_setup"
+    ],
+    "historical_paired44_distinction": "paired_44.py adds four Stage0/3 cases to the forty. Use only original 40 for Level 3.",
+    "e3_coverage": "Report names four horizontal fixtures (front, front_low_speed, side, narrow), with up/down and other height fixtures separate. Run all four plus five archived fixed-command height fixtures. Narrow doubles as the 4 s comparison.",
+    "runtime": "/opt/uav-training-20261103/venv/bin/python under Ubuntu-UAV-admin. P-T checkpoint is in the E: long-run archive."
+  }
+}

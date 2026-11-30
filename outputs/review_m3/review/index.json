@@ -1,0 +1,1787 @@
+[
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 0,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 22.766666666666666,
+    "final_distance": 0.1999907350393897,
+    "geometry": "7cdc35acaf9921d9074626de6fbabedfef20968007d1bf9f089ac8ae7066d1f4",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2000_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 342,
+    "mean_correction": 0.018670801906038377,
+    "fraction_corrected": 0.06140350877192982,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 0,
+    "arm": "E0_1k",
+    "outcome": "success",
+    "elapsed": 26.708333333333332,
+    "final_distance": 0.19787711263593402,
+    "geometry": "7cdc35acaf9921d9074626de6fbabedfef20968007d1bf9f089ac8ae7066d1f4",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2000_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 401,
+    "mean_correction": 0.07843796980057695,
+    "fraction_corrected": 0.16957605985037408,
+    "first_low_progress": 211,
+    "low_progress": 0.046679244299760114,
+    "first_window": {
+      "correction": 0.48351049328491336,
+      "active": 15,
+      "raw_speed": 0.7999999877821203,
+      "safe_speed": 0.47934254435027046,
+      "actual_speed": 0.3158763774820936,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 0,
+    "arm": "E1_1k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 3.4412675238073716,
+    "geometry": "7cdc35acaf9921d9074626de6fbabedfef20968007d1bf9f089ac8ae7066d1f4",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2000_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.33561146748678544,
+    "fraction_corrected": 0.8535773710482529,
+    "first_low_progress": 324,
+    "low_progress": 0.04693825314880229,
+    "first_window": {
+      "correction": 0.5365791726921375,
+      "active": 15,
+      "raw_speed": 0.7975411342681846,
+      "safe_speed": 0.5611437256089464,
+      "actual_speed": 0.27454237958325695,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 9,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 25.7,
+    "final_distance": 0.19770183359851387,
+    "geometry": "441765361676df2110d8ec914ee9739629aba6cdc375066b4f281ae1c189d412",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2009_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 386,
+    "mean_correction": 0.1444086925048942,
+    "fraction_corrected": 0.31865284974093266,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 9,
+    "arm": "E0_1k",
+    "outcome": "success",
+    "elapsed": 27.333333333333332,
+    "final_distance": 0.19905482439353775,
+    "geometry": "441765361676df2110d8ec914ee9739629aba6cdc375066b4f281ae1c189d412",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2009_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 410,
+    "mean_correction": 0.1407618205703023,
+    "fraction_corrected": 0.28292682926829266,
+    "first_low_progress": 137,
+    "low_progress": 0.03293603844478987,
+    "first_window": {
+      "correction": 0.8419229630196656,
+      "active": 15,
+      "raw_speed": 0.7999999796376496,
+      "safe_speed": 0.07604315633660381,
+      "actual_speed": 0.08088852534814794,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 9,
+    "arm": "E1_1k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 3.850976699773278,
+    "geometry": "441765361676df2110d8ec914ee9739629aba6cdc375066b4f281ae1c189d412",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2009_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.34136734286944626,
+    "fraction_corrected": 0.7287853577371048,
+    "first_low_progress": 331,
+    "low_progress": 0.02993365101534229,
+    "first_window": {
+      "correction": 0.7636434395411248,
+      "active": 15,
+      "raw_speed": 0.7784813973925553,
+      "safe_speed": 0.07581836242739248,
+      "actual_speed": 0.18784472581190922,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 11,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 21.208333333333332,
+    "final_distance": 0.1967215272748435,
+    "geometry": "83b9b11bf8540793d93d0847acd7293c7ad0515918a654b4aa739bd57c7e9c4e",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2011_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 319,
+    "mean_correction": 0.006595380049152741,
+    "fraction_corrected": 0.018808777429467086,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 11,
+    "arm": "E0_1k",
+    "outcome": "success",
+    "elapsed": 26.641666666666666,
+    "final_distance": 0.19803134662860203,
+    "geometry": "83b9b11bf8540793d93d0847acd7293c7ad0515918a654b4aa739bd57c7e9c4e",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2011_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 400,
+    "mean_correction": 0.14943427575714718,
+    "fraction_corrected": 0.3725,
+    "first_low_progress": 296,
+    "low_progress": 0.033304348631074454,
+    "first_window": {
+      "correction": 0.6336645369556565,
+      "active": 15,
+      "raw_speed": 0.7966656924314519,
+      "safe_speed": 0.33380797709329385,
+      "actual_speed": 0.3430102717296455,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 11,
+    "arm": "E1_1k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 0.6895571545115503,
+    "geometry": "83b9b11bf8540793d93d0847acd7293c7ad0515918a654b4aa739bd57c7e9c4e",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2011_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.32356867641255704,
+    "fraction_corrected": 0.7004991680532446,
+    "first_low_progress": 192,
+    "low_progress": 0.04793276588615569,
+    "first_window": {
+      "correction": 0.8117449991717474,
+      "active": 15,
+      "raw_speed": 0.7999999890549984,
+      "safe_speed": 0.11179362935162249,
+      "actual_speed": 0.07845426594933932,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 13,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 21.65833333333333,
+    "final_distance": 0.197622028721326,
+    "geometry": "877f011bd8f371f9f1d240bf5c20c108441883712cff376da965d05baead3b97",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2013_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 325,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 13,
+    "arm": "E0_1k",
+    "outcome": "success",
+    "elapsed": 22.266666666666666,
+    "final_distance": 0.19747530655535472,
+    "geometry": "877f011bd8f371f9f1d240bf5c20c108441883712cff376da965d05baead3b97",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2013_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 334,
+    "mean_correction": 0.03640572916368213,
+    "fraction_corrected": 0.12874251497005987,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 13,
+    "arm": "E1_1k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 1.9371716382468311,
+    "geometry": "877f011bd8f371f9f1d240bf5c20c108441883712cff376da965d05baead3b97",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2013_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.2084562303889775,
+    "fraction_corrected": 0.5956738768718802,
+    "first_low_progress": 366,
+    "low_progress": 0.028561496148042487,
+    "first_window": {
+      "correction": 0.2811106512860452,
+      "active": 14,
+      "raw_speed": 0.745665652694329,
+      "safe_speed": 0.5523521139175038,
+      "actual_speed": 0.28644275795742924,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 16,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 22.675,
+    "final_distance": 0.19645553331919396,
+    "geometry": "3a315a75fa1a2babb9694b0e0d61343f10c398819026b936d864bb7c07bb0ee3",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2016_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 341,
+    "mean_correction": 0.07540677582396432,
+    "fraction_corrected": 0.16422287390029325,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 16,
+    "arm": "E0_1k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 1.3355227423840683,
+    "geometry": "3a315a75fa1a2babb9694b0e0d61343f10c398819026b936d864bb7c07bb0ee3",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2016_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.22154939420033373,
+    "fraction_corrected": 0.4459234608985025,
+    "first_low_progress": 362,
+    "low_progress": 0.019502205757481628,
+    "first_window": {
+      "correction": 0.516753748130138,
+      "active": 15,
+      "raw_speed": 0.7591058910533548,
+      "safe_speed": 0.37467673310103755,
+      "actual_speed": 0.49554838820164165,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M1",
+    "stage": 3,
+    "seed": 16,
+    "arm": "E1_1k",
+    "outcome": "success",
+    "elapsed": 39.55,
+    "final_distance": 0.19737436731494598,
+    "geometry": "3a315a75fa1a2babb9694b0e0d61343f10c398819026b936d864bb7c07bb0ee3",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2016_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 594,
+    "mean_correction": 0.3349380861290573,
+    "fraction_corrected": 0.6026936026936027,
+    "first_low_progress": 69,
+    "low_progress": 0.047263208131743895,
+    "first_window": {
+      "correction": 0.8509667641602817,
+      "active": 15,
+      "raw_speed": 0.7999999845131825,
+      "safe_speed": 0.004357386723130314,
+      "actual_speed": 0.055142629840743494,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 2,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 20.666666666666668,
+    "final_distance": 0.19885642737702786,
+    "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2002_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 310,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 2,
+    "arm": "E0_5k",
+    "outcome": "success",
+    "elapsed": 21.558333333333334,
+    "final_distance": 0.1981717686924818,
+    "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2002_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 324,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 2,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 20.466666666666665,
+    "final_distance": 0.1993735558468438,
+    "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2002_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 307,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 2,
+    "arm": "E2_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 0.39180301335404183,
+    "geometry": "846b76a7a7bec327d705f5f0fc09a5a496c55d10f1d0cc29872232fe8183d4c7",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2002_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 3,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 21.308333333333334,
+    "final_distance": 0.19776919202770857,
+    "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2003_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 320,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 3,
+    "arm": "E0_5k",
+    "outcome": "success",
+    "elapsed": 23.808333333333334,
+    "final_distance": 0.1990039078173552,
+    "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2003_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 358,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 3,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 21.85,
+    "final_distance": 0.19877830006596275,
+    "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2003_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 328,
+    "mean_correction": 0.06341026756827965,
+    "fraction_corrected": 0.2225609756097561,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 3,
+    "arm": "E2_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 1.5954120841742185,
+    "geometry": "6049ec4a42d680ea2add7f075d22b805361ee899adc9fb1a35add458cbf2619f",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2003_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": 330,
+    "low_progress": -0.12260929323023384,
+    "first_window": {
+      "correction": 0.0,
+      "active": 0,
+      "raw_speed": 0.4966370452254704,
+      "safe_speed": 0.4966370452254704,
+      "actual_speed": 0.3088144302860885,
+      "turns": 2
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 8,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 21.1,
+    "final_distance": 0.19995135285072183,
+    "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2008_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 317,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 8,
+    "arm": "E0_5k",
+    "outcome": "success",
+    "elapsed": 22.208333333333332,
+    "final_distance": 0.19975332302733884,
+    "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2008_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 334,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 8,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 20.766666666666666,
+    "final_distance": 0.19690281057580533,
+    "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2008_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 312,
+    "mean_correction": 0.0010488868690011817,
+    "fraction_corrected": 0.003205128205128205,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 8,
+    "arm": "E2_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 1.817769525252822,
+    "geometry": "979c026b0f94c4c4ab99af740ca53e60e2576832876da65012b9ac6123469412",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2008_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.000878542391375414,
+    "fraction_corrected": 0.004991680532445923,
+    "first_low_progress": 348,
+    "low_progress": -0.087704831305224,
+    "first_window": {
+      "correction": 0.0,
+      "active": 0,
+      "raw_speed": 0.7111735896445723,
+      "safe_speed": 0.7111735896445723,
+      "actual_speed": 0.3415103221045512,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 18,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 20.858333333333334,
+    "final_distance": 0.19821941349360792,
+    "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2018_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 313,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 18,
+    "arm": "E0_5k",
+    "outcome": "success",
+    "elapsed": 22.133333333333333,
+    "final_distance": 0.19934585471967117,
+    "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2018_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 332,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 18,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 21.45,
+    "final_distance": 0.19669997738404277,
+    "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2018_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 322,
+    "mean_correction": 0.0004259882291061073,
+    "fraction_corrected": 0.003105590062111801,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 18,
+    "arm": "E2_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 0.5943071372181296,
+    "geometry": "1f5d901ed9afbf9a8d6031842ce497d207e434ad67f7a9cb78b0faecc3ebd47c",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2018_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": 339,
+    "low_progress": -0.15602209336042594,
+    "first_window": {
+      "correction": 0.0,
+      "active": 0,
+      "raw_speed": 0.6246324462099336,
+      "safe_speed": 0.6246324462099336,
+      "actual_speed": 0.21386622212108808,
+      "turns": 2
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 19,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 21.966666666666665,
+    "final_distance": 0.1948787284795551,
+    "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2019_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 330,
+    "mean_correction": 0.02335170572666882,
+    "fraction_corrected": 0.07575757575757576,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 19,
+    "arm": "E0_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 0.7118774201442312,
+    "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2019_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.018081818241549426,
+    "fraction_corrected": 0.036605657237936774,
+    "first_low_progress": 344,
+    "low_progress": -0.2039682954030403,
+    "first_window": {
+      "correction": 0.0,
+      "active": 0,
+      "raw_speed": 0.6738682574705751,
+      "safe_speed": 0.6738682574705751,
+      "actual_speed": 0.31301055762741375,
+      "turns": 1
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 19,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 21.275,
+    "final_distance": 0.1978806562811062,
+    "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2019_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 320,
+    "mean_correction": 0.021790808981167933,
+    "fraction_corrected": 0.046875,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 19,
+    "arm": "E2_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 1.1196256010798922,
+    "geometry": "f48b272c97770501ed980b856e559b811faeaefd0c931d9fe238f33341cf20af",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2019_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.036907151048117835,
+    "fraction_corrected": 0.06988352745424292,
+    "first_low_progress": 238,
+    "low_progress": 0.04657752689362926,
+    "first_window": {
+      "correction": 0.4811302703124817,
+      "active": 14,
+      "raw_speed": 0.7606278112986381,
+      "safe_speed": 0.460711260491211,
+      "actual_speed": 0.2924334120888357,
+      "turns": 2
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 1,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 26.716666666666665,
+    "final_distance": 0.19675570270860712,
+    "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2001_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 401,
+    "mean_correction": 0.17812709571134494,
+    "fraction_corrected": 0.3516209476309227,
+    "first_low_progress": 142,
+    "low_progress": 0.0471215137217289,
+    "first_window": {
+      "correction": 0.5675767415699556,
+      "active": 15,
+      "raw_speed": 0.7999964572293283,
+      "safe_speed": 0.3197362098971285,
+      "actual_speed": 0.3023940622154225,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 1,
+    "arm": "E0_5k",
+    "outcome": "success",
+    "elapsed": 27.724999999999998,
+    "final_distance": 0.19847849804009418,
+    "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2001_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 416,
+    "mean_correction": 0.13507874182764198,
+    "fraction_corrected": 0.29086538461538464,
+    "first_low_progress": 338,
+    "low_progress": 0.02693796386082803,
+    "first_window": {
+      "correction": 0.40983818454871856,
+      "active": 15,
+      "raw_speed": 0.7995127330444962,
+      "safe_speed": 0.5910144587940678,
+      "actual_speed": 0.3635193061487631,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 1,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 24.525,
+    "final_distance": 0.1989850232650757,
+    "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2001_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 368,
+    "mean_correction": 0.05695571687939046,
+    "fraction_corrected": 0.1793478260869565,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 1,
+    "arm": "E2_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 0.9544951563731064,
+    "geometry": "f7420ce85d26efb9d451a76d7cddc8da8e706fd16e0ce224dad46ba30ef40d31",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2001_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.10673540013176396,
+    "fraction_corrected": 0.20632279534109818,
+    "first_low_progress": 321,
+    "low_progress": 0.049024605061288806,
+    "first_window": {
+      "correction": 0.7483669768917195,
+      "active": 15,
+      "raw_speed": 0.7982064397768484,
+      "safe_speed": 0.12284300761222472,
+      "actual_speed": 0.06838150831696682,
+      "turns": 0
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 10,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 22.983333333333334,
+    "final_distance": 0.1958104545655809,
+    "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 345,
+    "mean_correction": 0.03201890556682564,
+    "fraction_corrected": 0.09855072463768116,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 10,
+    "arm": "E0_5k",
+    "outcome": "success",
+    "elapsed": 25.183333333333334,
+    "final_distance": 0.19878695896970822,
+    "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 378,
+    "mean_correction": 0.04174531100288278,
+    "fraction_corrected": 0.11375661375661375,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 10,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 22.558333333333334,
+    "final_distance": 0.19660451557997247,
+    "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 339,
+    "mean_correction": 0.04793994854499761,
+    "fraction_corrected": 0.10619469026548672,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 3,
+    "seed": 10,
+    "arm": "E2_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 0.49417074925634985,
+    "geometry": "04600381d870e596ab2c364deb2ebc208d8f369743ea99b702549e797f3e6a8b",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.02065205375632533,
+    "fraction_corrected": 0.04326123128119801,
+    "first_low_progress": 334,
+    "low_progress": 0.043146360073775036,
+    "first_window": {
+      "correction": 0.0,
+      "active": 0,
+      "raw_speed": 0.6430675778002956,
+      "safe_speed": 0.6430675778002956,
+      "actual_speed": 0.4389696214159982,
+      "turns": 3
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 10,
+    "arm": "parent",
+    "outcome": "success",
+    "elapsed": 20.691666666666666,
+    "final_distance": 0.19930937739237994,
+    "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 311,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 10,
+    "arm": "E0_5k",
+    "outcome": "timeout",
+    "elapsed": 40.016666666666666,
+    "final_distance": 0.39518012808869574,
+    "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 601,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": 329,
+    "low_progress": 0.04391686781803039,
+    "first_window": {
+      "correction": 0.0,
+      "active": 0,
+      "raw_speed": 0.5318005828446016,
+      "safe_speed": 0.5318005828446016,
+      "actual_speed": 0.22958510811754165,
+      "turns": 2
+    }
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 10,
+    "arm": "E2_1k",
+    "outcome": "success",
+    "elapsed": 20.741666666666667,
+    "final_distance": 0.19812200308132377,
+    "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 312,
+    "mean_correction": 0.0,
+    "fraction_corrected": 0.0,
+    "first_low_progress": null,
+    "low_progress": null,
+    "first_window": null
+  },
+  {
+    "study": "M2",
+    "stage": 0,
+    "seed": 10,
+    "arm": "E2_5k",
+    "outcome": "success",
+    "elapsed": 24.275,
+    "final_distance": 0.19887774311890435,
+    "geometry": "5861c58be2beb7ed4de9c8477a490b2534924ba611342f036a971efeeb4da01e",
+    "initial": {
+      "position": [
+        -8.0,
+        0.0,
+        1.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "map_id": "ego_forest_20x10_seed2010_v1",
+      "target": [
+        8.0,
+        0.0,
+        1.0
+      ]
+    },
+    "decisions": 365,
+    "mean_correction": 0.10237754068359915,
+    "fraction_corrected": 0.15342465753424658,
+    "first_low_progress": 111,
+    "low_progress": 0.04591039234445127,
+    "first_window": {
+      "correction": 0.7734253603158951,
+      "active": 15,
+      "raw_speed": 0.7734253602912238,
+      "safe_speed": 2.4851021076978958e-11,
+      "actual_speed": 0.04167544146897535,
+      "turns": 0
+    }
+  }
+]

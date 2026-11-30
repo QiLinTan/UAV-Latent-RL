@@ -1,0 +1,452 @@
+[
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 43,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t5_synergy/runs/t5_diff_ukqp_seed43_240k/checkpoint_080000.pt",
+    "file": "checkpoint_080000.pt",
+    "checkpoint_sha256": "a4664d7a55c88487e0997f585af3c17f7f08ba9717f03b42fcb75b48d12a6dba"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 43,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t5_synergy/runs/t5_diff_ukqp_seed43_240k/checkpoint_120000.pt",
+    "file": "checkpoint_120000.pt",
+    "checkpoint_sha256": "565f7c128c27b4fede318354b70da0011ced3892ba2b26a43fd16f99aea08bea"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 43,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t5_synergy/runs/t5_diff_ukqp_seed43_240k/checkpoint_160000.pt",
+    "file": "checkpoint_160000.pt",
+    "checkpoint_sha256": "da97bae6082664f3d2595473206e9f03f57be7ec331202d0f0884270a221b0ad"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 43,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t5_synergy/runs/t5_diff_ukqp_seed43_240k/checkpoint_200000.pt",
+    "file": "checkpoint_200000.pt",
+    "checkpoint_sha256": "87879c2db74e4e87246f3da84de2eff45ad98350a0924b9141f469b168b19f61"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 43,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t5_synergy/runs/t5_diff_ukqp_seed43_240k/checkpoint_240000.pt",
+    "file": "checkpoint_240000.pt",
+    "checkpoint_sha256": "e1a39c8a6422b70ab3b2d4e4c282a4e2b4245660e8f8dd03dd810dc52839e80b"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 44,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed44/checkpoint_080000.pt.gz",
+    "checkpoint_sha256": "670e345e0880ddc8d981cf171ea3ca89acb9a6b3cc7fef510d9c815c55aac4a6",
+    "storage_sha256": "bbaf0e7d30dfbd48880e1ffe34cce10a1826d2efe14fd6a723a31e94f54e7e8a",
+    "bytes": 570441879,
+    "stored_bytes": 60509927,
+    "file": "checkpoint_080000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 44,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed44/checkpoint_120000.pt.gz",
+    "checkpoint_sha256": "140e518b32527a0cd9f2cd3bdd7a440e8f90d9c279c9b6f8495bc5cb74d6b681",
+    "storage_sha256": "6d10a7771d305ddc10e2767acdd41687eb3f2b465192ab758dea0591b6cb9997",
+    "bytes": 570598679,
+    "stored_bytes": 60515550,
+    "file": "checkpoint_120000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 44,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed44/checkpoint_160000.pt.gz",
+    "checkpoint_sha256": "4704630d8a5a6246be466e7af6870d5df980de5c010999d640c73fc4375b4daf",
+    "storage_sha256": "0ed21ca8d5ddb7a2a4608365613a481145cf8f52daaf267af1fc98bc86669bfe",
+    "bytes": 571053975,
+    "stored_bytes": 59772101,
+    "file": "checkpoint_160000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 44,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed44/checkpoint_200000.pt.gz",
+    "checkpoint_sha256": "57dfb8349363084fcae39e01e561738c9a84cf137974a73d4b895f200d7b14e1",
+    "storage_sha256": "2773ec8e8d383278b5a1f86867a55332cf346b1da33be572e48fd09d415283cf",
+    "bytes": 614577943,
+    "stored_bytes": 67171252,
+    "file": "checkpoint_200000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 44,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed44/checkpoint_240000.pt.gz",
+    "checkpoint_sha256": "7d8802a28dc8790d9fef1112bda5cab42c5f854c781bb6efbb09f4de6c445db9",
+    "storage_sha256": "7d0b70a56d046dd10de76d7d6f9556672694c9bcaaf7abe36b2c6e132b5ea51c",
+    "bytes": 701366103,
+    "stored_bytes": 81894226,
+    "file": "checkpoint_240000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 45,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed45/checkpoint_080000.pt.gz",
+    "checkpoint_sha256": "ff9c6ca71446edd0d4d75118c1c2cbf6cf26c5a63872b0d964c5c4333c96a5e1",
+    "storage_sha256": "664eee0d910c34b4270206730b7e8b0ca55e15599df218a242a1aa0ba3cc4ad2",
+    "bytes": 570183639,
+    "stored_bytes": 60296495,
+    "file": "checkpoint_080000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 45,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed45/checkpoint_120000.pt.gz",
+    "checkpoint_sha256": "0ee618e5c145c53d82b6bad98c1470079e863d2f9d9ec39c8f885ca3f16b5b63",
+    "storage_sha256": "f7c0cb1416b42a5ea81b4a15aa8f6139a90df0a256693e6e00aea42459eedd71",
+    "bytes": 570386391,
+    "stored_bytes": 60521902,
+    "file": "checkpoint_120000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 45,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed45/checkpoint_160000.pt.gz",
+    "checkpoint_sha256": "df637a209ccfb45cd8f39591a9906bfd3ffe4863815de4eca46b901cd04640b8",
+    "storage_sha256": "c86c106df6bb7fa7f57599b4dea84cbc9923743d11b0b8ef3afb6315c72f2fed",
+    "bytes": 570892311,
+    "stored_bytes": 60463633,
+    "file": "checkpoint_160000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 45,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed45/checkpoint_200000.pt.gz",
+    "checkpoint_sha256": "197180e7597eba0d601c3614ed8fe9060126f2847ba25369312572b24766d143",
+    "storage_sha256": "dd008f1193639d72bfab95ebb7bda6138a2d5916b43258c37b39545a26af93bb",
+    "bytes": 615146199,
+    "stored_bytes": 67152598,
+    "file": "checkpoint_200000.pt.gz"
+  },
+  {
+    "arm": "T5-Diff-UKQP",
+    "seed": 45,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t5_diff_seed45/checkpoint_240000.pt.gz",
+    "checkpoint_sha256": "756e7be870e3b48a949c8111e27b26933e8ecd9f5383d36d96fa76f06aabafad",
+    "storage_sha256": "8a6a3d405936a4b236218c2a0b0d7b001f9fc12c63e3d500a90f64cf83a9f9e9",
+    "bytes": 701314071,
+    "stored_bytes": 81381142,
+    "file": "checkpoint_240000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 43,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_diff_ukqp_seed43_240k/checkpoint_080000.pt",
+    "file": "checkpoint_080000.pt",
+    "checkpoint_sha256": "ca6b3756f3c321a6cdbbc9541f4f2b2db8a6d4c1058cb79cab8c6daf4a650d7a"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 43,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_diff_ukqp_seed43_240k/checkpoint_120000.pt",
+    "file": "checkpoint_120000.pt",
+    "checkpoint_sha256": "299495574d79302953f8c8aac3891ae7d9c731cd150a53ee9cc6233664b24bc1"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 43,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_diff_ukqp_seed43_240k/checkpoint_160000.pt",
+    "file": "checkpoint_160000.pt",
+    "checkpoint_sha256": "a7d3f06a5dd01e78706f690d16c76d82d8b6e33cfdf1fe7a8631313945f6707f"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 43,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_diff_ukqp_seed43_240k/checkpoint_200000.pt",
+    "file": "checkpoint_200000.pt",
+    "checkpoint_sha256": "5f9b96a2a7de561a0f782a2e7f4ab8d58922e44ca40ae9a188302e6e46f8f4df"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 43,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_diff_ukqp_seed43_240k/checkpoint_240000.pt",
+    "file": "checkpoint_240000.pt",
+    "checkpoint_sha256": "e82423b112607f5bd0f121c6fdc0d7296c4a83057b1520a2f17173a55f1c6904"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 44,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed44/checkpoint_080000.pt.gz",
+    "checkpoint_sha256": "45d3ef8b7b83bc94656452160751b0ba7d90763bb8409069866494f1dc6f90af",
+    "storage_sha256": "605d1dfc6af864468cc55af85c70db2e61d9680bbf0af7528aaa950ccdd28f44",
+    "bytes": 566705431,
+    "stored_bytes": 56388893,
+    "file": "checkpoint_080000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 44,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed44/checkpoint_120000.pt.gz",
+    "checkpoint_sha256": "ebbdbfd450932a769d6d42dec7554eff7347b9a2a56fb8ca269d251c9639485e",
+    "storage_sha256": "1399710f27b0a84e42ea51eda0f8298a8da6329a2abc492290d6e005325ff4da",
+    "bytes": 568637975,
+    "stored_bytes": 57451822,
+    "file": "checkpoint_120000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 44,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed44/checkpoint_160000.pt.gz",
+    "checkpoint_sha256": "8f9782fdf8fe303b4d1d79d097fb0b5ac231bca6de130389d043c9f6db0bf93d",
+    "storage_sha256": "d9d330b3e55914abf15a832934aa1cbad4b9c33120dfb456eaa492e92d23c2c7",
+    "bytes": 566878231,
+    "stored_bytes": 57366627,
+    "file": "checkpoint_160000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 44,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed44/checkpoint_200000.pt.gz",
+    "checkpoint_sha256": "7efa62391009d29f7e86dc7bf56bea1cf0bd2b55b525fc551bfa7eeeb783e6c1",
+    "storage_sha256": "9fc92e0e2d7eed000a861e3d12e891fccfb7ffe13579c0278b8efd9b43e0aee7",
+    "bytes": 566913047,
+    "stored_bytes": 57255735,
+    "file": "checkpoint_200000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 44,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed44/checkpoint_240000.pt.gz",
+    "checkpoint_sha256": "3d29c2bc47ac76bce6d15ca2e3091481c4aebcd9ca65ec582bf0ba97912844cf",
+    "storage_sha256": "806bd6e3d9971aa33fd82fbdde70c81ad67144d552accb35ec8d73aeaba2c926",
+    "bytes": 630458391,
+    "stored_bytes": 66227712,
+    "file": "checkpoint_240000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 45,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed45/checkpoint_080000.pt.gz",
+    "checkpoint_sha256": "9eefd1dacc60e42c1ea6817b70db16b7bcd55188b56fe746c14f90440510e910",
+    "storage_sha256": "c1a12358ecbc8ccf01e3b9f9be4c162061072b2271de927ac03c989553e5e3f0",
+    "bytes": 566614167,
+    "stored_bytes": 55897898,
+    "file": "checkpoint_080000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 45,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed45/checkpoint_120000.pt.gz",
+    "checkpoint_sha256": "4909dfaebf6bb2cc22cc26da377f72c49177959a9e2087eb929dc70de5caae9f",
+    "storage_sha256": "f2498130602a9203bfd0b03cac4d63af1bee2e054a50514feeb5cbf1e0a6174f",
+    "bytes": 565946391,
+    "stored_bytes": 55914237,
+    "file": "checkpoint_120000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 45,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed45/checkpoint_160000.pt.gz",
+    "checkpoint_sha256": "ae64f9fd60396ffcd42c5ba589fcff392dc7f1c9d2c87f19a7cb2544a7721930",
+    "storage_sha256": "e27e38800ae81805a307a69eb8b03345fa01781f89d6dca9f05dfe935090030b",
+    "bytes": 565926935,
+    "stored_bytes": 55977826,
+    "file": "checkpoint_160000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 45,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed45/checkpoint_200000.pt.gz",
+    "checkpoint_sha256": "e06b819884da129e3d6417b96396fc29f4b2d5716a074f641f37fad66029e1a2",
+    "storage_sha256": "901622821eebb24110d1b2a620afce68544ccc0ec4dfbe7e9c108f2cb2c87256",
+    "bytes": 610163671,
+    "stored_bytes": 62272050,
+    "file": "checkpoint_200000.pt.gz"
+  },
+  {
+    "arm": "T3-Diff-UKQP",
+    "seed": 45,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_diff_seed45/checkpoint_240000.pt.gz",
+    "checkpoint_sha256": "db884aea624563a1e508a230e2e6b85cbdbf21f2c4ad47fbd7a2c1105a25d074",
+    "storage_sha256": "ffb959cf302d5c6bcb857b556b5e9891afc0c657084a4ce3e807644c600793e0",
+    "bytes": 693148631,
+    "stored_bytes": 75468833,
+    "file": "checkpoint_240000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 43,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_blackbox_ukqp_seed43_240k/checkpoint_080000.pt",
+    "file": "checkpoint_080000.pt",
+    "checkpoint_sha256": "69d91adf2ed1a30fa62134ff92e196f4a1ec1778193ed37a10fadba0a62586fb"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 43,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_blackbox_ukqp_seed43_240k/checkpoint_120000.pt",
+    "file": "checkpoint_120000.pt",
+    "checkpoint_sha256": "b1ac38c9f0e2c723dbc38d6216564eb6a3ff6a06e3c4783bb55d02a8e93a58f5"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 43,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_blackbox_ukqp_seed43_240k/checkpoint_160000.pt",
+    "file": "checkpoint_160000.pt",
+    "checkpoint_sha256": "271e03f8f9c03b2ed413b748720b52cd92ddc58b34f13b4d9241dca6cf8d5e12"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 43,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_blackbox_ukqp_seed43_240k/checkpoint_200000.pt",
+    "file": "checkpoint_200000.pt",
+    "checkpoint_sha256": "b2ff161384e51c6ea9f872b96ee0be4e69338b6fb918e44a707a862367590ee3"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 43,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_t3_synergy/runs/t3_blackbox_ukqp_seed43_240k/checkpoint_240000.pt",
+    "file": "checkpoint_240000.pt",
+    "checkpoint_sha256": "5dc7ba7ac502ac57dd3f6199c2971949a0023573c5a8ab51b5cd8e80b3070e20"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 44,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed44/checkpoint_080000.pt.gz",
+    "checkpoint_sha256": "11af5412299becab586ed5b4e3a5643818d4d36ce98358ff715fe7bdaf7639c5",
+    "storage_sha256": "29cffe525f11360abdf5afad0739e6944976cf4b065c7bcbecaa250cdee8eca7",
+    "bytes": 565612119,
+    "stored_bytes": 56946584,
+    "file": "checkpoint_080000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 44,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed44/checkpoint_120000.pt.gz",
+    "checkpoint_sha256": "e83c1966646b68b420d89e576e9999eb1e528ca049b9b8d69445e3faec38b030",
+    "storage_sha256": "2266aee3e7e55e4f17a3fe6decd46ce49c0c48917f9b897d4e51160a56acafed",
+    "bytes": 566963159,
+    "stored_bytes": 57343073,
+    "file": "checkpoint_120000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 44,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed44/checkpoint_160000.pt.gz",
+    "checkpoint_sha256": "dae428401b08ee1eada01148f743b2fba2ebc687c74772a6c8496c16f2a43db4",
+    "storage_sha256": "cfc7e4691bf249c2ed4db87fcec7db6564abfcc9c143cc9c67f75e1dbd585e0a",
+    "bytes": 565696151,
+    "stored_bytes": 56390135,
+    "file": "checkpoint_160000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 44,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed44/checkpoint_200000.pt.gz",
+    "checkpoint_sha256": "efeb238071a4c3a259a7a6ba53863460782c5d905b76a7accf4f72b46a42a15c",
+    "storage_sha256": "92cc1eba36388e8793b49484516efcdfe8bcb33faa8b017982e3e92f1c937c8d",
+    "bytes": 565748439,
+    "stored_bytes": 55907132,
+    "file": "checkpoint_200000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 44,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed44/checkpoint_240000.pt.gz",
+    "checkpoint_sha256": "6941c6486edb61a80aef232c60406dc6f79fd478ee04c52e4e485f93d492dc3f",
+    "storage_sha256": "63c8fdb8332950b0d56b5d736a14f5767f4ca027e7b8b5e14c36ec7b65a78017",
+    "bytes": 609317143,
+    "stored_bytes": 62155361,
+    "file": "checkpoint_240000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 45,
+    "step": 80000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed45/checkpoint_080000.pt.gz",
+    "checkpoint_sha256": "1e16c71bd4ce7e12a62b70de4f7c6fc015052a65db79bd5af6c398b089cbbb87",
+    "storage_sha256": "17576e74b4e3fc5b6cb3541f607b403aa120de0260a9e85a1b86320eac178b72",
+    "bytes": 566402135,
+    "stored_bytes": 55913957,
+    "file": "checkpoint_080000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 45,
+    "step": 120000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed45/checkpoint_120000.pt.gz",
+    "checkpoint_sha256": "fa0f73edbf97013bfdfab6ced50e8381031fc4ff45bbe46a7d282ebb1743f4b7",
+    "storage_sha256": "d4ff5c42e96af1578bf8f331bc1d21d55136d634314a765fb749d3d4aa2356be",
+    "bytes": 565829335,
+    "stored_bytes": 55897071,
+    "file": "checkpoint_120000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 45,
+    "step": 160000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed45/checkpoint_160000.pt.gz",
+    "checkpoint_sha256": "e9f498aefda4f91440f84239e77d2e7000e208028b33a236036933cf9853c9a1",
+    "storage_sha256": "77b0e20c6d447b7f92259013c8ab62117e0c93e0ea294f3cfbbb3e1590bb2bcf",
+    "bytes": 567134487,
+    "stored_bytes": 55772076,
+    "file": "checkpoint_160000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 45,
+    "step": 200000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed45/checkpoint_200000.pt.gz",
+    "checkpoint_sha256": "0587075c057525e3723f436c0fd966fa9a874a6f44881d96c6ed370661cbd52a",
+    "storage_sha256": "ded3bf913510d761c73f0ae8023ba0bb147483d77a4aa1c43e85d2b6ebf02cd4",
+    "bytes": 566084311,
+    "stored_bytes": 55507091,
+    "file": "checkpoint_200000.pt.gz"
+  },
+  {
+    "arm": "T3-Blackbox-UKQP",
+    "seed": 45,
+    "step": 240000,
+    "path": "/mnt/c/Users/admin/Documents/ChatGPT/\u901f\u5ea6\u8f93\u51fa\u4e0e\u7ea6\u675f/stage5a_3seed_closure/runs/t3_blackbox_seed45/checkpoint_240000.pt.gz",
+    "checkpoint_sha256": "fdcf2ee31b6f1c974b5cb1dca44dd2eb7ce00912e32eefce8d086c3586aaf182",
+    "storage_sha256": "f2e19287fb4d81eeeb597050557957a648fbb1220345b0a3762accc287fe671b",
+    "bytes": 610267479,
+    "stored_bytes": 61958679,
+    "file": "checkpoint_240000.pt.gz"
+  }
+]

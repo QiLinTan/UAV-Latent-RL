@@ -1,0 +1,60 @@
+{
+  "group": "T3-Diff-UKQP",
+  "step": 117099,
+  "status": "Solved",
+  "M": 0,
+  "residual": 0.0,
+  "clarabel_status": "Solved",
+  "clarabel_solution_finite": true,
+  "clarabel_residuals": {
+    "res_primal": 4.1363789724664294e-15,
+    "res_dual": 2.429323232131869e-14
+  },
+  "clarabel_iterations": 14,
+  "v_0": [
+    0.7735791386328003,
+    0.13342187441496095,
+    -0.07009390439107278
+  ],
+  "a_0": [
+    0.01852411712308723,
+    -0.19769507354600446,
+    -0.4620498964276762
+  ],
+  "target": [
+    0.7651456197261906,
+    0.233564082456665,
+    0.008047944121062755
+  ],
+  "halfspace_normals": [],
+  "halfspace_bounds": [],
+  "packet_physics_tick": 592,
+  "fallback_mode": null,
+  "fallback": false,
+  "native_braking_jerk": null,
+  "gpu_diff_v_H_finite": true,
+  "cpu_replay_v_H_world": [
+    0.7734766644098564,
+    0.1369122835617254,
+    -0.0987989124780169
+  ],
+  "cpu_replay_u_exec_norm": [
+    0.9668898582458496,
+    0.17089125514030457,
+    -0.3293296992778778
+  ],
+  "first_interval_reference_world": [
+    0.7742857504196813,
+    0.12618741853810653,
+    -0.0917196041683286
+  ],
+  "gpu_diagnostic": "track_b_batch1_no_grad",
+  "gpu_diff_v_H_world": [
+    0.7734766602516174,
+    0.13691231608390808,
+    -0.09879884123802185
+  ],
+  "gpu_safety_slack_max": 0.0,
+  "gpu_speed_slack": 0.0,
+  "gpu_vs_cpu_replay_v_H_l2_mps": 7.842270214996188e-08
+}

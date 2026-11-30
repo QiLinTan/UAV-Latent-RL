@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "counts": {
+    "endpoints": 2300,
+    "states": 230,
+    "stage0_states": 46,
+    "outside_checks": 251,
+    "stage3_states": 92,
+    "front_states": 23,
+    "narrow_states": 23,
+    "upper_states": 23,
+    "lower_states": 23
+  },
+  "max_interior_probe_error": 0.0,
+  "max_float32_endpoint_residual": 2.1466714184015245e-08,
+  "zero_feasible_axis_count": 129,
+  "reported_invalid_for_stale_scan": true,
+  "feature_us": {
+    "p50": 847.1985,
+    "p95": 1878.782049999999,
+    "p99": 3293.6895500000037,
+    "maximum": 6991.626
+  },
+  "parent_sha256": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+  "model_sha256": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3"
+}

@@ -1,0 +1,58 @@
+{
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "training_steps": 0,
+  "groups": {
+    "t3_diff/native": {
+      "terminals": {
+        "success": 191,
+        "timeout": 22,
+        "collision": 11
+      },
+      "jerk_pre_contact_coverage": 224,
+      "decisions": 65975,
+      "fallback_count": 0,
+      "full_decision_over_66_67_ms": 0,
+      "numerical_anomalies": 0,
+      "MaxTime": 0
+    },
+    "t3_diff/zpatch": {
+      "terminals": {
+        "success": 196,
+        "timeout": 24,
+        "collision": 4
+      },
+      "jerk_pre_contact_coverage": 224,
+      "decisions": 66801,
+      "fallback_count": 0,
+      "full_decision_over_66_67_ms": 0,
+      "numerical_anomalies": 0,
+      "MaxTime": 0
+    },
+    "t3_blackbox/native": {
+      "terminals": {
+        "success": 164,
+        "timeout": 60
+      },
+      "jerk_pre_contact_coverage": 224,
+      "decisions": 87559,
+      "fallback_count": 0,
+      "full_decision_over_66_67_ms": 0,
+      "numerical_anomalies": 0,
+      "MaxTime": 0
+    },
+    "t3_blackbox/zpatch": {
+      "terminals": {
+        "success": 164,
+        "timeout": 60
+      },
+      "jerk_pre_contact_coverage": 224,
+      "decisions": 87516,
+      "fallback_count": 0,
+      "full_decision_over_66_67_ms": 0,
+      "numerical_anomalies": 0,
+      "MaxTime": 0
+    }
+  },
+  "archive_index_rows": 2016
+}

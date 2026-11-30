@@ -1,0 +1,18 @@
+{
+  "ticket": "Stage5A-Tier1-T3-Seed43-240k",
+  "status": "paused",
+  "updated_at": "2026-11-25T20:27:17.727601+08:00",
+  "group": "T3-Diff-UKQP",
+  "step": 117099,
+  "checkpoint_step": 116000,
+  "random_first_1000": "efa2c792a4da9b68ec8e806b5216c3a68f7235b517fab1ea33a99638f3fab45d",
+  "latest_q_abs_max": 43.814979553222656,
+  "start_level": 3,
+  "obstacle_stage": 0,
+  "total_fallbacks": 0,
+  "reason": "CPU Clarabel has no finite terminal-horizon solution",
+  "exception": "RuntimeError",
+  "gate_triggered": true,
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage5a_t3_synergy/train_stage5a.py\", line 252, in main\n    results.append(run_group(cfg, group, frozen, progress))\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage5a_t3_synergy/train_stage5a.py\", line 162, in run_group\n    row, trace, info, reward, success = collect_transition(plant, state, action, cfg)\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage4_2_td3_wiring/wiring_tests.py\", line 23, in collect_transition\n    raw, reward, terminal, truncated, info, trace = plant.step(action)\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage4_2_td3_wiring/wiring_environment.py\", line 150, in step\n    result = self.env.step(action)\n  File \"/opt/uav-training-20261103/rv1_project/experiments/direct_velocity_full_v1/envs/curriculum_adapter.py\", line 88, in step\n    o,r,t,u,i=super().step(action)\n  File \"/opt/uav-training-20261103/rv1_project/experiments/rv1_range_cnn/environment.py\", line 68, in step\n    state,r,t,u,info=super().step(action)\n  File \"/opt/uav-training-20261103/rv1_project/experiments/direct_velocity_full_v1/envs/direct_velocity_full.py\", line 76, in step\n    rpm,d=self.controller.update(packet if inner==0 else None,self.motion_state())\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/uk_qp_v2_2_decoupled/decoupled_execution.py\", line 85, in update\n    result = super().update(packet, state)\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/uk_qp_v2_ff/execution.py\", line 60, in update\n    self.plan = self.layer.solve(np.zeros(3) if full_stop else target, self.velocity,\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage4_2_td3_wiring/wiring_environment.py\", line 114, in capture_solve\n    check(solution is not None and str(solution.status) in (\"Solved\", \"AlmostSolved\")\n  File \"/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage4_2_td3_wiring/wiring_environment.py\", line 46, in check\n    raise RuntimeError(message)\nRuntimeError: CPU Clarabel has no finite terminal-horizon solution\n",
+  "pause_gate": "runtime_crash"
+}

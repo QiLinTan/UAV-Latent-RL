@@ -1,0 +1,57 @@
+{
+  "ticket": "Stage4.2-TD3-DiffUKQP-Smoke",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "solver_mode": "graph",
+  "tests": {
+    "pending_resume": {
+      "passed": true,
+      "steps": 128,
+      "committed": 127,
+      "exact_next_context_max_abs_error": 0.0,
+      "bitwise_64_to_128": true,
+      "bitwise_sample": true,
+      "successful_rows": 109,
+      "full_capacity": 80000,
+      "array_bytes": 625760000,
+      "measured_rss_delta_bytes": 598118400
+    },
+    "action_contract": {
+      "passed": true,
+      "frames": 128,
+      "physical_error_mean_mps": 2.6123657903553976e-07,
+      "physical_error_p99_mps": 1.991259573514981e-06,
+      "physical_error_max_mps": 2.6809873361344216e-06,
+      "raw_command_max_coordinate_error": 7.254893097385917e-08,
+      "unbounded_normalized_exec_frames": 0
+    },
+    "complete_updates": {
+      "passed": true,
+      "critic_updates": 20,
+      "actor_updates": 10,
+      "active_batch_frames": 32,
+      "nan_count": 0,
+      "inf_count": 0,
+      "near_gradient_min": 0.0023569019977003336,
+      "far_gradient_min": 0.001389739103615284,
+      "head_gradient_min": 0.009489874355494976,
+      "pull_over_q_param_gradient": 0.7663840651512146,
+      "graph_eager_vjp_agreement": true
+    },
+    "update_cost": {
+      "passed": true,
+      "critic_update_mean_ms": 17.562743399999903,
+      "actor_update_mean_ms": 10.41123320000139,
+      "peak_memory_MB": 206.874624,
+      "mode": "graph"
+    },
+    "blackbox_isolation": {
+      "passed": true,
+      "frames_per_group": 1000,
+      "identical_frames": 1000,
+      "active_real_source_rows": 82,
+      "sha256": "1fba2d9b02da90c0850fcee8c4558f9f19482b7b69104eee124967a029cf34ce",
+      "qp_calls_during_blackbox_update": 0
+    }
+  },
+  "passed_all": true
+}

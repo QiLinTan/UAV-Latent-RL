@@ -1,0 +1,260 @@
+{
+  "stage": "dev",
+  "expected": 42,
+  "runs_per_map": 60,
+  "rows": [
+    {
+      "name": "dev_cruise_00",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "dev_cruise_01",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "dev_cruise_02",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "dev_cruise_03",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "dev_cruise_04",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "dev_cruise_05",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "dev_front_00",
+      "scene": "front",
+      "full": false,
+      "preview": 0.5680979657673375
+    },
+    {
+      "name": "dev_front_01",
+      "scene": "front",
+      "full": false,
+      "preview": 0.567417997791685
+    },
+    {
+      "name": "dev_front_02",
+      "scene": "front",
+      "full": false,
+      "preview": 0.6660544913596466
+    },
+    {
+      "name": "dev_front_03",
+      "scene": "front",
+      "full": false,
+      "preview": 0.5669977999824528
+    },
+    {
+      "name": "dev_front_04",
+      "scene": "front",
+      "full": false,
+      "preview": 0.5657764219975984
+    },
+    {
+      "name": "dev_front_05",
+      "scene": "front",
+      "full": false,
+      "preview": 0.5656910419582366
+    },
+    {
+      "name": "dev_narrow_00",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.3177027302542747
+    },
+    {
+      "name": "dev_narrow_01",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.09236354663948955
+    },
+    {
+      "name": "dev_narrow_02",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.4998028659749212
+    },
+    {
+      "name": "dev_narrow_03",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.08230816593445686
+    },
+    {
+      "name": "dev_narrow_04",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.7725508618051642
+    },
+    {
+      "name": "dev_narrow_05",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.10426899336449919
+    },
+    {
+      "name": "dev_narrow_06",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.11133319428680218
+    },
+    {
+      "name": "dev_narrow_07",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.30896677907442927
+    },
+    {
+      "name": "dev_narrow_08",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.08424439677797144
+    },
+    {
+      "name": "dev_narrow_09",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.08110511267114771
+    },
+    {
+      "name": "dev_side_multi_00",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.11148696634643762
+    },
+    {
+      "name": "dev_side_multi_01",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.41849863877284715
+    },
+    {
+      "name": "dev_side_multi_02",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.1024806329050996
+    },
+    {
+      "name": "dev_side_multi_03",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.4084317240096296
+    },
+    {
+      "name": "dev_side_multi_04",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.7828055307976274
+    },
+    {
+      "name": "dev_side_multi_05",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.39642422392520177
+    },
+    {
+      "name": "dev_side_multi_06",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.7709727575687666
+    },
+    {
+      "name": "dev_side_multi_07",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.3699602060041709
+    },
+    {
+      "name": "dev_side_multi_08",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.776924225364455
+    },
+    {
+      "name": "dev_side_multi_09",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.40133084236552996
+    },
+    {
+      "name": "dev_side_single_00",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.0913059894634265
+    },
+    {
+      "name": "dev_side_single_01",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.5868012362926255
+    },
+    {
+      "name": "dev_side_single_02",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.6592946793839098
+    },
+    {
+      "name": "dev_side_single_03",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.5808102282636527
+    },
+    {
+      "name": "dev_side_single_04",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.5159087143843252
+    },
+    {
+      "name": "dev_side_single_05",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.4369561946881684
+    },
+    {
+      "name": "dev_side_single_06",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.7170084437124186
+    },
+    {
+      "name": "dev_side_single_07",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.583512838924503
+    },
+    {
+      "name": "dev_side_single_08",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.70040060954184
+    },
+    {
+      "name": "dev_side_single_09",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.44746394927379807
+    }
+  ],
+  "errors": []
+}

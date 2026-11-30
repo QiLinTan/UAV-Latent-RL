@@ -1,0 +1,28 @@
+{
+  "error": null,
+  "steps": 121,
+  "pool_index": 30,
+  "start_source": "original",
+  "base_fields": [
+    "step_counter",
+    "physics_ticks",
+    "accepted_world",
+    "_prev_pos",
+    "_prev_goal_dist",
+    "_last_collision",
+    "_last_clearance",
+    "_last_reward_terms",
+    "_last_done_reason",
+    "_last_motor_rpm",
+    "_reset_count",
+    "action_buffer",
+    "last_clipped_action"
+  ],
+  "physics": [],
+  "controller": [],
+  "sensor_max_abs": 0.0,
+  "upper_tick": 121,
+  "expected_upper_tick": 121,
+  "lidar_scan_count": 122,
+  "expected_scan_count": 122
+}

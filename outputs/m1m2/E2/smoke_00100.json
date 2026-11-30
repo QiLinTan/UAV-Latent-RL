@@ -1,0 +1,10 @@
+{
+  "step": 100,
+  "physics_and_observation_resume_exact": true,
+  "feature_norms": {
+    "actor": 0.1821528971195221,
+    "q1": 0.1730046570301056,
+    "q2": 0.15161648392677307
+  },
+  "training_outcomes": {}
+}

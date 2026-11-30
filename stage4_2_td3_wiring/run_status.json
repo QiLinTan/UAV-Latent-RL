@@ -1,0 +1,9 @@
+{
+  "ticket": "Stage4.2-TD3-DiffUKQP-Smoke",
+  "status": "complete",
+  "updated_at": "2026-11-25T16:58:22.108962+08:00",
+  "group": null,
+  "step": 20000,
+  "latest_q_abs_max": 35.78152084350586,
+  "stage5a_eligible": false
+}

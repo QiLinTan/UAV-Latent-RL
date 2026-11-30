@@ -1,0 +1,260 @@
+{
+  "stage": "confirm",
+  "expected": 42,
+  "runs_per_map": 6,
+  "rows": [
+    {
+      "name": "confirm_cruise_00",
+      "scene": "cruise",
+      "full": true,
+      "preview": 0.0
+    },
+    {
+      "name": "confirm_cruise_01",
+      "scene": "cruise",
+      "full": true,
+      "preview": 0.0
+    },
+    {
+      "name": "confirm_cruise_02",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "confirm_cruise_03",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "confirm_cruise_04",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "confirm_cruise_05",
+      "scene": "cruise",
+      "full": false,
+      "preview": 0.0
+    },
+    {
+      "name": "confirm_front_00",
+      "scene": "front",
+      "full": true,
+      "preview": 0.665291920573702
+    },
+    {
+      "name": "confirm_front_01",
+      "scene": "front",
+      "full": true,
+      "preview": 0.5936444893737491
+    },
+    {
+      "name": "confirm_front_02",
+      "scene": "front",
+      "full": false,
+      "preview": 0.565775632871374
+    },
+    {
+      "name": "confirm_front_03",
+      "scene": "front",
+      "full": false,
+      "preview": 0.5656916618379771
+    },
+    {
+      "name": "confirm_front_04",
+      "scene": "front",
+      "full": false,
+      "preview": 0.5676390171055112
+    },
+    {
+      "name": "confirm_front_05",
+      "scene": "front",
+      "full": false,
+      "preview": 0.5659654020869724
+    },
+    {
+      "name": "confirm_narrow_00",
+      "scene": "narrow",
+      "full": true,
+      "preview": 0.4592847831836023
+    },
+    {
+      "name": "confirm_narrow_01",
+      "scene": "narrow",
+      "full": true,
+      "preview": 0.09912775779799592
+    },
+    {
+      "name": "confirm_narrow_02",
+      "scene": "narrow",
+      "full": true,
+      "preview": 0.7853782215109686
+    },
+    {
+      "name": "confirm_narrow_03",
+      "scene": "narrow",
+      "full": true,
+      "preview": 0.07975427323989949
+    },
+    {
+      "name": "confirm_narrow_04",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.09266845052962669
+    },
+    {
+      "name": "confirm_narrow_05",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.10681445594053021
+    },
+    {
+      "name": "confirm_narrow_06",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.12385587716463506
+    },
+    {
+      "name": "confirm_narrow_07",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.5248834403039889
+    },
+    {
+      "name": "confirm_narrow_08",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.2784256302115867
+    },
+    {
+      "name": "confirm_narrow_09",
+      "scene": "narrow",
+      "full": false,
+      "preview": 0.7962907861039412
+    },
+    {
+      "name": "confirm_side_multi_00",
+      "scene": "side_multi",
+      "full": true,
+      "preview": 0.13085683043745736
+    },
+    {
+      "name": "confirm_side_multi_01",
+      "scene": "side_multi",
+      "full": true,
+      "preview": 0.3255852556958233
+    },
+    {
+      "name": "confirm_side_multi_02",
+      "scene": "side_multi",
+      "full": true,
+      "preview": 0.12455110716227616
+    },
+    {
+      "name": "confirm_side_multi_03",
+      "scene": "side_multi",
+      "full": true,
+      "preview": 0.4089709738412087
+    },
+    {
+      "name": "confirm_side_multi_04",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.11205322882006792
+    },
+    {
+      "name": "confirm_side_multi_05",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.31433859655326546
+    },
+    {
+      "name": "confirm_side_multi_06",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.7809147930925147
+    },
+    {
+      "name": "confirm_side_multi_07",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.44092207340649014
+    },
+    {
+      "name": "confirm_side_multi_08",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.09559589697493243
+    },
+    {
+      "name": "confirm_side_multi_09",
+      "scene": "side_multi",
+      "full": false,
+      "preview": 0.34918123232837517
+    },
+    {
+      "name": "confirm_side_single_00",
+      "scene": "side_single",
+      "full": true,
+      "preview": 0.10390941250818722
+    },
+    {
+      "name": "confirm_side_single_01",
+      "scene": "side_single",
+      "full": true,
+      "preview": 0.6096902979926256
+    },
+    {
+      "name": "confirm_side_single_02",
+      "scene": "side_single",
+      "full": true,
+      "preview": 0.7238138819383146
+    },
+    {
+      "name": "confirm_side_single_03",
+      "scene": "side_single",
+      "full": true,
+      "preview": 0.5816438515897808
+    },
+    {
+      "name": "confirm_side_single_04",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.5159104555383007
+    },
+    {
+      "name": "confirm_side_single_05",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.48894536787252496
+    },
+    {
+      "name": "confirm_side_single_06",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.6235115110514664
+    },
+    {
+      "name": "confirm_side_single_07",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.48604297336521013
+    },
+    {
+      "name": "confirm_side_single_08",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.10818645012259914
+    },
+    {
+      "name": "confirm_side_single_09",
+      "scene": "side_single",
+      "full": false,
+      "preview": 0.5514942349120107
+    }
+  ],
+  "errors": []
+}

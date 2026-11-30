@@ -1,0 +1,14 @@
+{"group":"T5-Diff-UKQP","step":172000,"reason":"restore_boundary","M":null,"discarded_instances":1,"solve_index":0}
+{"group":"T5-Diff-UKQP","step":177001,"reason":"periodic_5000","M":null,"discarded_instances":13,"solve_index":5000}
+{"group":"T5-Diff-UKQP","step":182001,"reason":"periodic_5000","M":null,"discarded_instances":12,"solve_index":10000}
+{"group":"T5-Diff-UKQP","step":187001,"reason":"periodic_5000","M":null,"discarded_instances":16,"solve_index":15000}
+{"group":"T5-Diff-UKQP","step":192001,"reason":"periodic_5000","M":null,"discarded_instances":12,"solve_index":20000}
+{"group":"T5-Diff-UKQP","step":197001,"reason":"periodic_5000","M":null,"discarded_instances":13,"solve_index":25000}
+{"group":"T5-Diff-UKQP","step":202001,"reason":"periodic_5000","M":null,"discarded_instances":13,"solve_index":30000}
+{"group":"T5-Diff-UKQP","step":207001,"reason":"periodic_5000","M":null,"discarded_instances":16,"solve_index":35000}
+{"group":"T5-Diff-UKQP","step":212001,"reason":"periodic_5000","M":null,"discarded_instances":14,"solve_index":40000}
+{"group":"T5-Diff-UKQP","step":217001,"reason":"periodic_5000","M":null,"discarded_instances":12,"solve_index":45000}
+{"group":"T5-Diff-UKQP","step":222001,"reason":"periodic_5000","M":null,"discarded_instances":11,"solve_index":50000}
+{"group":"T5-Diff-UKQP","step":227001,"reason":"periodic_5000","M":null,"discarded_instances":12,"solve_index":55000}
+{"group":"T5-Diff-UKQP","step":232001,"reason":"periodic_5000","M":null,"discarded_instances":14,"solve_index":60000}
+{"group":"T5-Diff-UKQP","step":237001,"reason":"periodic_5000","M":null,"discarded_instances":13,"solve_index":65000}

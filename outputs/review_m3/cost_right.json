@@ -1,0 +1,13 @@
+{
+  "same_original_arrays": true,
+  "source_replay_sha256": "e6117159833b2309905023d23ce08a6a891e9c0b85a5c6a2720863056873736a",
+  "steps": 4000,
+  "success_sizes": {
+    "10": 0,
+    "20": 1000,
+    "30": 1000,
+    "40": 1000
+  },
+  "cost_nonzero": 169,
+  "cost_mean": 0.014231899523978742
+}

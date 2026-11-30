@@ -1,0 +1,66 @@
+{
+  "scope": [
+    "M0-R",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "split": {
+    "initial": "60 new procedural training fixtures and 60 independently seeded development fixtures; six types, ten each per split",
+    "fixed": "historical Stage0/3 40 only retention evaluations",
+    "sealed": "unused"
+  },
+  "stage": {
+    "m0r": {
+      "nodes": [
+        0,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "arrival_min_40": 39,
+      "max_paired_time_increase": 0.05,
+      "max_intervention_increase_pp": 2,
+      "max_longest_stall_increase_s": 0.5,
+      "new_severe_max": 0,
+      "optional_next": 5000
+    },
+    "r1": {
+      "protocol_A": "hold same world velocity; P still evaluated each decision",
+      "protocol_B": "one replacement then parent",
+      "horizons_120hz": [
+        24,
+        60,
+        120
+      ],
+      "absolute_clearance_m": 0.1,
+      "relative_clearance_loss_m": 0.025,
+      "min_progress_gain_1s_m": 0.04,
+      "obstacle_continuation_3s_gain_m": 0.06,
+      "dev_independent_examples_per_class": 3,
+      "min_problem_classes": 2,
+      "required_anchor_rate": 0.95
+    },
+    "r2": {
+      "c_low": 0.05,
+      "c_high": 0.25,
+      "min_positive_coverage": 0.7,
+      "max_cruise_activation": 0.1,
+      "min_problem_classes_with_coverage": 2,
+      "required_min_examples_per_class": 3,
+      "comparison_uses_gated_executed_action": true
+    },
+    "r3": {
+      "training_anchors_range": [
+        500,
+        1000
+      ],
+      "parent_update": false,
+      "max_horizontal_delta_mps": 0.2,
+      "max_vertical_delta_mps": 0.1,
+      "max_paired_time_increase": 0.05,
+      "arrival_min_40": 39
+    }
+  }
+}

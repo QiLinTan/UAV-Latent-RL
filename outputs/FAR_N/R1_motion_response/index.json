@@ -1,0 +1,1086 @@
+{
+  "registered_cases": 120,
+  "rows": [
+    {
+      "id": "dev_cruise_000",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_001",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_002",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_003",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_004",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_005",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_006",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_007",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_008",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_cruise_009",
+      "scene": "cruise",
+      "split": "dev",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_000",
+      "scene": "front",
+      "split": "dev",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_001",
+      "scene": "front",
+      "split": "dev",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_002",
+      "scene": "front",
+      "split": "dev",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_003",
+      "scene": "front",
+      "split": "dev",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_004",
+      "scene": "front",
+      "split": "dev",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_005",
+      "scene": "front",
+      "split": "dev",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_006",
+      "scene": "front",
+      "split": "dev",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_007",
+      "scene": "front",
+      "split": "dev",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_008",
+      "scene": "front",
+      "split": "dev",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_front_009",
+      "scene": "front",
+      "split": "dev",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_000",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_001",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_002",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.03196857453734181
+    },
+    {
+      "id": "dev_narrow_003",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_004",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_005",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_006",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_007",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_008",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_narrow_009",
+      "scene": "narrow",
+      "split": "dev",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_000",
+      "scene": "side",
+      "split": "dev",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_001",
+      "scene": "side",
+      "split": "dev",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_002",
+      "scene": "side",
+      "split": "dev",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_003",
+      "scene": "side",
+      "split": "dev",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_004",
+      "scene": "side",
+      "split": "dev",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_005",
+      "scene": "side",
+      "split": "dev",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_006",
+      "scene": "side",
+      "split": "dev",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_007",
+      "scene": "side",
+      "split": "dev",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_008",
+      "scene": "side",
+      "split": "dev",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_side_009",
+      "scene": "side",
+      "split": "dev",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_000",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_001",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_002",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_003",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_004",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_005",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_006",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_007",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_008",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_terminal_009",
+      "scene": "terminal",
+      "split": "dev",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_000",
+      "scene": "turns",
+      "split": "dev",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_001",
+      "scene": "turns",
+      "split": "dev",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_002",
+      "scene": "turns",
+      "split": "dev",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_003",
+      "scene": "turns",
+      "split": "dev",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_004",
+      "scene": "turns",
+      "split": "dev",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_005",
+      "scene": "turns",
+      "split": "dev",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_006",
+      "scene": "turns",
+      "split": "dev",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_007",
+      "scene": "turns",
+      "split": "dev",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_008",
+      "scene": "turns",
+      "split": "dev",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "dev_turns_009",
+      "scene": "turns",
+      "split": "dev",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_000",
+      "scene": "cruise",
+      "split": "train",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_001",
+      "scene": "cruise",
+      "split": "train",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_002",
+      "scene": "cruise",
+      "split": "train",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_003",
+      "scene": "cruise",
+      "split": "train",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_004",
+      "scene": "cruise",
+      "split": "train",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_005",
+      "scene": "cruise",
+      "split": "train",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_006",
+      "scene": "cruise",
+      "split": "train",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_007",
+      "scene": "cruise",
+      "split": "train",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_008",
+      "scene": "cruise",
+      "split": "train",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_cruise_009",
+      "scene": "cruise",
+      "split": "train",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_000",
+      "scene": "front",
+      "split": "train",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_001",
+      "scene": "front",
+      "split": "train",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_002",
+      "scene": "front",
+      "split": "train",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_003",
+      "scene": "front",
+      "split": "train",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_004",
+      "scene": "front",
+      "split": "train",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_005",
+      "scene": "front",
+      "split": "train",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_006",
+      "scene": "front",
+      "split": "train",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_front_007",
+      "scene": "front",
+      "split": "train",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5933901347267084
+    },
+    {
+      "id": "train_front_008",
+      "scene": "front",
+      "split": "train",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.5656924105976139
+    },
+    {
+      "id": "train_front_009",
+      "scene": "front",
+      "split": "train",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.6737017664821725
+    },
+    {
+      "id": "train_narrow_000",
+      "scene": "narrow",
+      "split": "train",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_narrow_001",
+      "scene": "narrow",
+      "split": "train",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.36251894741503427
+    },
+    {
+      "id": "train_narrow_002",
+      "scene": "narrow",
+      "split": "train",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_narrow_003",
+      "scene": "narrow",
+      "split": "train",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_narrow_004",
+      "scene": "narrow",
+      "split": "train",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.042689747573894994
+    },
+    {
+      "id": "train_narrow_005",
+      "scene": "narrow",
+      "split": "train",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_narrow_006",
+      "scene": "narrow",
+      "split": "train",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.01920835377872878
+    },
+    {
+      "id": "train_narrow_007",
+      "scene": "narrow",
+      "split": "train",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.05450099044876728
+    },
+    {
+      "id": "train_narrow_008",
+      "scene": "narrow",
+      "split": "train",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.4568179878388653
+    },
+    {
+      "id": "train_narrow_009",
+      "scene": "narrow",
+      "split": "train",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.054826819424347494
+    },
+    {
+      "id": "train_side_000",
+      "scene": "side",
+      "split": "train",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.06823839027276941
+    },
+    {
+      "id": "train_side_001",
+      "scene": "side",
+      "split": "train",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_side_002",
+      "scene": "side",
+      "split": "train",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.06013906886618144
+    },
+    {
+      "id": "train_side_003",
+      "scene": "side",
+      "split": "train",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_side_004",
+      "scene": "side",
+      "split": "train",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_side_005",
+      "scene": "side",
+      "split": "train",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_side_006",
+      "scene": "side",
+      "split": "train",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_side_007",
+      "scene": "side",
+      "split": "train",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_side_008",
+      "scene": "side",
+      "split": "train",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0876398917977875
+    },
+    {
+      "id": "train_side_009",
+      "scene": "side",
+      "split": "train",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_000",
+      "scene": "terminal",
+      "split": "train",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_001",
+      "scene": "terminal",
+      "split": "train",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_002",
+      "scene": "terminal",
+      "split": "train",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_003",
+      "scene": "terminal",
+      "split": "train",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_004",
+      "scene": "terminal",
+      "split": "train",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_005",
+      "scene": "terminal",
+      "split": "train",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_006",
+      "scene": "terminal",
+      "split": "train",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_007",
+      "scene": "terminal",
+      "split": "train",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_008",
+      "scene": "terminal",
+      "split": "train",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_terminal_009",
+      "scene": "terminal",
+      "split": "train",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_000",
+      "scene": "turns",
+      "split": "train",
+      "index": 0,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_001",
+      "scene": "turns",
+      "split": "train",
+      "index": 1,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_002",
+      "scene": "turns",
+      "split": "train",
+      "index": 2,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_003",
+      "scene": "turns",
+      "split": "train",
+      "index": 3,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_004",
+      "scene": "turns",
+      "split": "train",
+      "index": 4,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_005",
+      "scene": "turns",
+      "split": "train",
+      "index": 5,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_006",
+      "scene": "turns",
+      "split": "train",
+      "index": 6,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_007",
+      "scene": "turns",
+      "split": "train",
+      "index": 7,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_008",
+      "scene": "turns",
+      "split": "train",
+      "index": 8,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    },
+    {
+      "id": "train_turns_009",
+      "scene": "turns",
+      "split": "train",
+      "index": 9,
+      "teacher": null,
+      "targets_found": 0,
+      "preview_correction": 0.0
+    }
+  ],
+  "failures": []
+}

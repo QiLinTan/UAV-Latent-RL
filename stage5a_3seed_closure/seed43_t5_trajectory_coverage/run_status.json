@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "total": 672,
+  "completed": 672,
+  "workers": 9,
+  "cuda_visible_devices": "",
+  "training_steps": 0,
+  "cohorts": {
+    "T5-Diff-UKQP/200000/native": {
+      "A_forest": {
+        "success": 80
+      },
+      "A_aperture": {
+        "success": 21,
+        "xy_bound": 3
+      },
+      "B": {
+        "xy_bound": 3,
+        "success": 17
+      },
+      "C": {
+        "success": 20
+      },
+      "D1": {
+        "success": 8,
+        "xy_bound": 12
+      },
+      "D2": {
+        "success": 13,
+        "timeout": 6,
+        "xy_bound": 1
+      },
+      "D3": {
+        "success": 3,
+        "collision": 16,
+        "timeout": 1
+      },
+      "D4": {
+        "timeout": 12,
+        "collision": 8
+      }
+    },
+    "T5-Diff-UKQP/240000/native": {
+      "A_forest": {
+        "success": 80
+      },
+      "A_aperture": {
+        "success": 18,
+        "xy_bound": 6
+      },
+      "B": {
+        "xy_bound": 1,
+        "success": 19
+      },
+      "C": {
+        "success": 20
+      },
+      "D1": {
+        "success": 10,
+        "xy_bound": 10
+      },
+      "D2": {
+        "success": 19,
+        "collision": 1
+      },
+      "D3": {
+        "success": 15,
+        "collision": 4,
+        "timeout": 1
+      },
+      "D4": {
+        "timeout": 5,
+        "collision": 15
+      }
+    },
+    "T5-Diff-UKQP/240000/zpatch": {
+      "A_forest": {
+        "success": 80
+      },
+      "A_aperture": {
+        "success": 18,
+        "xy_bound": 6
+      },
+      "B": {
+        "xy_bound": 1,
+        "success": 19
+      },
+      "C": {
+        "success": 20
+      },
+      "D1": {
+        "success": 10,
+        "xy_bound": 10
+      },
+      "D2": {
+        "success": 20
+      },
+      "D3": {
+        "success": 20
+      },
+      "D4": {
+        "timeout": 20
+      }
+    }
+  }
+}

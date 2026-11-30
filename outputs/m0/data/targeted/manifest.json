@@ -1,0 +1,402 @@
+{
+  "results": {
+    "('cruise', 2)": {
+      "scene": "cruise",
+      "variant": 2,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('cruise', 0)": {
+      "scene": "cruise",
+      "variant": 0,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('cruise', 1)": {
+      "scene": "cruise",
+      "variant": 1,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('cruise', 3)": {
+      "scene": "cruise",
+      "variant": 3,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('cruise', 4)": {
+      "scene": "cruise",
+      "variant": 4,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('front', 0)": {
+      "scene": "front",
+      "variant": 0,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('side', 0)": {
+      "scene": "side",
+      "variant": 0,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('front', 1)": {
+      "scene": "front",
+      "variant": 1,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('front', 4)": {
+      "scene": "front",
+      "variant": 4,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('front', 3)": {
+      "scene": "front",
+      "variant": 3,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('front', 2)": {
+      "scene": "front",
+      "variant": 2,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('side', 1)": {
+      "scene": "side",
+      "variant": 1,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('side', 2)": {
+      "scene": "side",
+      "variant": 2,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('side', 4)": {
+      "scene": "side",
+      "variant": 4,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('side', 3)": {
+      "scene": "side",
+      "variant": 3,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('narrow', 1)": {
+      "scene": "narrow",
+      "variant": 1,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('narrow', 0)": {
+      "scene": "narrow",
+      "variant": 0,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('narrow', 2)": {
+      "scene": "narrow",
+      "variant": 2,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('turns', 0)": {
+      "scene": "turns",
+      "variant": 0,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('turns', 1)": {
+      "scene": "turns",
+      "variant": 1,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('turns', 2)": {
+      "scene": "turns",
+      "variant": 2,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('narrow', 3)": {
+      "scene": "narrow",
+      "variant": 3,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('narrow', 4)": {
+      "scene": "narrow",
+      "variant": 4,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('turns', 3)": {
+      "scene": "turns",
+      "variant": 3,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('turns', 4)": {
+      "scene": "turns",
+      "variant": 4,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('height', 0)": {
+      "scene": "height",
+      "variant": 0,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('height', 1)": {
+      "scene": "height",
+      "variant": 1,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('height', 2)": {
+      "scene": "height",
+      "variant": 2,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('height', 3)": {
+      "scene": "height",
+      "variant": 3,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    },
+    "('height', 4)": {
+      "scene": "height",
+      "variant": 4,
+      "alias_snapshots": 8,
+      "arms": [
+        "natural",
+        "repeat",
+        "velocity",
+        "acceleration",
+        "joint_projected",
+        "joint_fixed"
+      ]
+    }
+  },
+  "provenance": {
+    "archive": "19bd596be3b612ed23d0520b8bf9390ae142ab3f8be98a68babc1c5ddf6c6980",
+    "pt": "7f7ecd856842707eb66ef86a253f268441e61dea0e9984ac6112e113adb62b76",
+    "model": "47582e2bbd312e99fc4834a8be0dda37717915e6101790f8c04a59067a39d4c3",
+    "gate": "c0e0c551e1a531e6483535c7df1366844e5df25923aeff5b90e241fce35bbe8b",
+    "script": "97652580bcdfdfc475ed5a6d19a1e08bb3d65ee06b244fe59caf99f9c0e9c57f"
+  },
+  "smoke": false
+}

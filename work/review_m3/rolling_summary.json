@@ -1,0 +1,330 @@
+{
+  "review": {
+    "M1": {
+      "episodes": [
+        {
+          "stage": 3,
+          "seed": 0,
+          "stall_s": 21.6,
+          "raw_goal_low": 1,
+          "projection_removes_goal_component": 10,
+          "active_projection": 15,
+          "means": [
+            0.3723727794997004,
+            0.053880606473799636,
+            0.05062493052420081,
+            0.04002061625499378
+          ],
+          "path_length": 20.264666044759203,
+          "final_distance": 3.4412675238073716
+        },
+        {
+          "stage": 3,
+          "seed": 9,
+          "stall_s": 22.066666666666666,
+          "raw_goal_low": 14,
+          "projection_removes_goal_component": 1,
+          "active_projection": 15,
+          "means": [
+            -0.14913598531863811,
+            -0.09816030273431293,
+            -0.046204348399803516,
+            0.015698403579773243
+          ],
+          "path_length": 19.691408672481845,
+          "final_distance": 3.850976699773278
+        },
+        {
+          "stage": 3,
+          "seed": 11,
+          "stall_s": 12.8,
+          "raw_goal_low": 0,
+          "projection_removes_goal_component": 15,
+          "active_projection": 15,
+          "means": [
+            0.5398887725958099,
+            0.0008594057039861856,
+            0.03339993256021159,
+            0.039309819166279764
+          ],
+          "path_length": 21.430711701242874,
+          "final_distance": 0.6895571545115503
+        },
+        {
+          "stage": 3,
+          "seed": 13,
+          "stall_s": 24.4,
+          "raw_goal_low": 13,
+          "projection_removes_goal_component": 0,
+          "active_projection": 14,
+          "means": [
+            -0.22676203232584466,
+            -0.3671535225074038,
+            -0.12777143513124986,
+            0.006245601830031079
+          ],
+          "path_length": 20.574551759458586,
+          "final_distance": 1.9371716382468311
+        }
+      ],
+      "same_state_n": 180,
+      "muted_delta_median": 0.0014356296226092605,
+      "muted_delta_max": 0.05830043196194136,
+      "muted_delta_over_0_point1": 0,
+      "mixed_axis_mismatches": 0
+    },
+    "M2": {
+      "episodes": [
+        {
+          "stage": 0,
+          "seed": 2,
+          "stall_s": null,
+          "raw_goal_low": null,
+          "projection_removes_goal_component": null,
+          "active_projection": null,
+          "means": null,
+          "path_length": 24.21472069032843,
+          "final_distance": 0.39180301335404183
+        },
+        {
+          "stage": 0,
+          "seed": 3,
+          "stall_s": 22.0,
+          "raw_goal_low": 9,
+          "projection_removes_goal_component": 0,
+          "active_projection": 0,
+          "means": [
+            -0.025774458400580777,
+            -0.025774458400580777,
+            -0.11316183541650625,
+            -0.10938076123609582
+          ],
+          "path_length": 22.332666426139962,
+          "final_distance": 1.5954120841742185
+        },
+        {
+          "stage": 0,
+          "seed": 8,
+          "stall_s": 23.2,
+          "raw_goal_low": 7,
+          "projection_removes_goal_component": 0,
+          "active_projection": 0,
+          "means": [
+            0.23133482322526722,
+            0.23133482322526722,
+            0.012303331399280765,
+            -0.06814936799388267
+          ],
+          "path_length": 21.5735839755077,
+          "final_distance": 1.817769525252822
+        },
+        {
+          "stage": 0,
+          "seed": 18,
+          "stall_s": 22.6,
+          "raw_goal_low": 7,
+          "projection_removes_goal_component": 0,
+          "active_projection": 0,
+          "means": [
+            0.05156150259631211,
+            0.05156150259631211,
+            -0.09286749326319069,
+            -0.1473879195219791
+          ],
+          "path_length": 21.688171903610833,
+          "final_distance": 0.5943071372181296
+        },
+        {
+          "stage": 0,
+          "seed": 19,
+          "stall_s": 15.866666666666667,
+          "raw_goal_low": 4,
+          "projection_removes_goal_component": 8,
+          "active_projection": 14,
+          "means": [
+            0.4056696839970612,
+            -0.02050000847685347,
+            0.007801280051884995,
+            0.03335160601383003
+          ],
+          "path_length": 21.927611633179676,
+          "final_distance": 1.1196256010798922
+        },
+        {
+          "stage": 3,
+          "seed": 1,
+          "stall_s": 21.4,
+          "raw_goal_low": 0,
+          "projection_removes_goal_component": 15,
+          "active_projection": 15,
+          "means": [
+            0.7304448617094177,
+            0.031149014292964333,
+            0.04741679171483835,
+            0.04354426710977555
+          ],
+          "path_length": 21.143608302173128,
+          "final_distance": 0.9544951563731064
+        },
+        {
+          "stage": 3,
+          "seed": 10,
+          "stall_s": 22.266666666666666,
+          "raw_goal_low": 6,
+          "projection_removes_goal_component": 0,
+          "active_projection": 0,
+          "means": [
+            0.1919802529656735,
+            0.1919802529656735,
+            0.0971437831262641,
+            0.05932614639069807
+          ],
+          "path_length": 21.838238691142827,
+          "final_distance": 0.49417074925634985
+        }
+      ],
+      "same_state_n": 315,
+      "muted_delta_median": 0.26544118655898824,
+      "muted_delta_max": 1.1000447282875438,
+      "muted_delta_over_0_point1": 235,
+      "mixed_axis_mismatches": 1
+    }
+  },
+  "calibration": {
+    "epsilon": 0.025,
+    "cap": 1.0,
+    "effective_threshold_mps": 0.05,
+    "nonterminal_decisions": 13157,
+    "effective_decisions": 753,
+    "outcomes": {
+      "unchanged": 12322,
+      "directional_limit": 835
+    },
+    "median_abs_original_upper_reward": 0.39475765450211864,
+    "median_effective_cost": 0.3553727252619884,
+    "weights": {
+      "weak": 0.055541355095709,
+      "medium": 0.111082710191418,
+      "strong": 0.222165420382836
+    }
+  },
+  "replay_costs": {
+    "left": {
+      "same_original_arrays": true,
+      "source_replay_sha256": "ceee82cc5044ee93b5d3996bd572f4ed22d9ea3addc343423a7ec9b7c0e92fc9",
+      "steps": 2000,
+      "success_sizes": {
+        "10": 1000,
+        "20": 0,
+        "30": 0,
+        "40": 0
+      },
+      "cost_nonzero": 18,
+      "cost_mean": 0.0019233920758287644
+    },
+    "right": {
+      "same_original_arrays": true,
+      "source_replay_sha256": "e6117159833b2309905023d23ce08a6a891e9c0b85a5c6a2720863056873736a",
+      "steps": 4000,
+      "success_sizes": {
+        "10": 0,
+        "20": 1000,
+        "30": 1000,
+        "40": 1000
+      },
+      "cost_nonzero": 169,
+      "cost_mean": 0.014231899523978742
+    }
+  },
+  "arms": {
+    "weak": {
+      "status": {
+        "status": "TRAINING",
+        "step": 2900,
+        "group": "E0",
+        "counts": {
+          "3": 885,
+          "1": 334,
+          "2": 761,
+          "0": 920
+        },
+        "outcomes": {
+          "success": 6,
+          "timeout": 1
+        },
+        "steps_per_second": 9.113898448221216,
+        "feature_norms": {}
+      },
+      "comparisons": {
+        "eval_01000": {
+          "E0": {
+            "success": 12,
+            "cases": 12,
+            "outcomes": {
+              "success": 12
+            },
+            "severe": 0,
+            "solver_bad": 0,
+            "mean_success_seconds": 24.118750000000002,
+            "decisions": 4345,
+            "near": 441,
+            "intervention_rate": 0.1578826237054085,
+            "near_intervention_rate": 0.8163265306122449,
+            "near_correction_mean": 0.39649488790863263,
+            "correction_mean": 0.06964630723918067,
+            "correction_p95": 0.6080547015666699,
+            "jerk_mean": 2.406129415605303,
+            "tracking_rmse_mean": 0.12077346857145087,
+            "flips": 14,
+            "actual_misses": 8,
+            "quick_flip_returns": 4,
+            "challenges": {}
+          },
+          "M3": {
+            "success": 10,
+            "cases": 12,
+            "outcomes": {
+              "success": 10,
+              "timeout": 2
+            },
+            "severe": 0,
+            "solver_bad": 0,
+            "mean_success_seconds": 25.509999999999998,
+            "decisions": 5032,
+            "near": 675,
+            "intervention_rate": 0.37380763116057236,
+            "near_intervention_rate": 0.9362962962962963,
+            "near_correction_mean": 0.4815604710056646,
+            "correction_mean": 0.14349303859036305,
+            "correction_p95": 0.6979221343399228,
+            "jerk_mean": 2.350605553403249,
+            "tracking_rmse_mean": 0.12382424354159761,
+            "flips": 50,
+            "actual_misses": 32,
+            "quick_flip_returns": 23,
+            "challenges": {}
+          },
+          "common_success": 10,
+          "paired_seconds_change": 0.08058879593349566,
+          "recovered": [],
+          "lost": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              11
+            ]
+          ]
+        }
+      },
+      "training_penalty": {
+        "steps": 2997,
+        "nonzero": 460,
+        "mean": 0.004787520796666243,
+        "max": 0.055541355095709
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "STOPPED_GATE",
+  "step": 5000,
+  "summary": {
+    "outcomes": {
+      "success": 39,
+      "timeout": 1
+    },
+    "success": 39,
+    "common": 39,
+    "paired_time_change": 0.007210135056241018,
+    "intervention_rate": 0.07015861305791221,
+    "interventions_per_flight_s": 1.0535936850851684,
+    "turn_events_per_flight_s": 0.060933388727323096,
+    "jerk_mean": 2.418464753731223,
+    "longest_stall_s": 1.0666666666666667,
+    "parent_intervention_rate": 0.05705842236872016,
+    "parent_longest_stall_s": 0.3333333333333333,
+    "failed_gate": [
+      "longest_stall_increase_above_0_50_s"
+    ]
+  }
+}

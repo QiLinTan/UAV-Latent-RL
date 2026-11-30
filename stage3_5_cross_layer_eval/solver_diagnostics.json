@@ -1,0 +1,1441 @@
+{
+  "threshold": 0.01,
+  "tier1_groups": [
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_forest",
+      "seeds": [
+        43
+      ],
+      "episodes": 80,
+      "decisions": 26599,
+      "fallbacks": 1,
+      "fallback_rate": 3.759539832324523e-05,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_aperture",
+      "seeds": [
+        43
+      ],
+      "episodes": 24,
+      "decisions": 3495,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "B",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7791,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "C",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7088,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D1",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 2307,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D2",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 4442,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D3",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 13025,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D4",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 10064,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_forest",
+      "seeds": [
+        43
+      ],
+      "episodes": 80,
+      "decisions": 26951,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_aperture",
+      "seeds": [
+        43
+      ],
+      "episodes": 24,
+      "decisions": 3577,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "B",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7859,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "C",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7160,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D1",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 2321,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D2",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 4602,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D3",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 13105,
+      "fallbacks": 1,
+      "fallback_rate": 7.630675314765356e-05,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D4",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 10055,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_forest",
+      "seeds": [
+        43
+      ],
+      "episodes": 80,
+      "decisions": 27858,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_aperture",
+      "seeds": [
+        43
+      ],
+      "episodes": 24,
+      "decisions": 4582,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "B",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7451,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "C",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7329,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D1",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 3827,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D2",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 4120,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D3",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7782,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D4",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 6353,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_forest",
+      "seeds": [
+        43
+      ],
+      "episodes": 80,
+      "decisions": 28124,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_aperture",
+      "seeds": [
+        43
+      ],
+      "episodes": 24,
+      "decisions": 4694,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "B",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7700,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "C",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7950,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D1",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 3856,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D2",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 3982,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D3",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7472,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D4",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7090,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_forest",
+      "seeds": [
+        43
+      ],
+      "episodes": 80,
+      "decisions": 28082,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_aperture",
+      "seeds": [
+        43
+      ],
+      "episodes": 24,
+      "decisions": 3701,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "B",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 8134,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "C",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7641,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D1",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 2901,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D2",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 5708,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D3",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 5425,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D4",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 10778,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_forest",
+      "seeds": [
+        43
+      ],
+      "episodes": 80,
+      "decisions": 28164,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_aperture",
+      "seeds": [
+        43
+      ],
+      "episodes": 24,
+      "decisions": 3468,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "B",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 8235,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "C",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 7716,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D1",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 3073,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D2",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 4892,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D3",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 5572,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D4",
+      "seeds": [
+        43
+      ],
+      "episodes": 20,
+      "decisions": 10778,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    }
+  ],
+  "tier2_groups": [
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_forest",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 160,
+      "decisions": 54583,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_aperture",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 48,
+      "decisions": 5574,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "B",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 15588,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "C",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 13939,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D1",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 7718,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D2",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 7724,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D3",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 24863,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D4",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 12498,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_forest",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 160,
+      "decisions": 55970,
+      "fallbacks": 1,
+      "fallback_rate": 1.7866714311238165e-05,
+      "passed": true,
+      "solver_events": [
+        {
+          "model": "RV1",
+          "seed": 45,
+          "middleware": "UK-QP-V2.2-Lat",
+          "suite": "A_forest",
+          "scenario": "A_forest_3_04",
+          "decision_frame_zero_based": 117,
+          "fallback": true,
+          "halfspaces_M": 8,
+          "physics_tick": 1872,
+          "residual": 1.2278342982341428e-06,
+          "status": "residual_exceeded"
+        }
+      ]
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_aperture",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 48,
+      "decisions": 6145,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "B",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 16175,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "C",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 14381,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D1",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 7680,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D2",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 8012,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D3",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 25188,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "RV1",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D4",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 12932,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_forest",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 160,
+      "decisions": 53951,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_aperture",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 48,
+      "decisions": 9902,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "B",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 15042,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "C",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 13820,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D1",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 9039,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D2",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 9926,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D3",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 14064,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D4",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 12287,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_forest",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 160,
+      "decisions": 54498,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_aperture",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 48,
+      "decisions": 10752,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "B",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 15062,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "C",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 14263,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D1",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 9515,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D2",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 11007,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D3",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 13186,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T3",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D4",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 12084,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_forest",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 160,
+      "decisions": 53084,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "A_aperture",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 48,
+      "decisions": 9452,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "B",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 15292,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "C",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 14264,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D1",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 8066,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D2",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 11937,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D3",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 16187,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "Baseline-FF-0.8",
+      "suite": "D4",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 19906,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_forest",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 160,
+      "decisions": 53626,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "A_aperture",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 48,
+      "decisions": 8636,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "B",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 15813,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "C",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 14188,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D1",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 7493,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D2",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 11547,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D3",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 16237,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    },
+    {
+      "model": "T5",
+      "middleware": "UK-QP-V2.2-Lat",
+      "suite": "D4",
+      "seeds": [
+        44,
+        45
+      ],
+      "episodes": 40,
+      "decisions": 19763,
+      "fallbacks": 0,
+      "fallback_rate": 0.0,
+      "passed": true,
+      "solver_events": []
+    }
+  ],
+  "gate": "Pause on nonfinite data, rollout crash, or a completed model/middleware/suite group above 1.0%.",
+  "seeds_per_tier2_group": [
+    44,
+    45
+  ],
+  "seed43_diagnostic_replay": {
+    "model": "RV1",
+    "seed": 43,
+    "middleware": "UK-QP-V2.2-Lat",
+    "suite": "D3",
+    "scenario": "suite_d_d3_15",
+    "original_status": "residual_exceeded",
+    "original_decision_frame_zero_based": null,
+    "original_halfspaces_M": null,
+    "original_residual": null,
+    "replay_matches_archived_rollout": true,
+    "replay_path": "/mnt/c/Users/admin/Documents/ChatGPT/速度输出与约束/stage3_5_cross_layer_eval/diagnostics/seed43_rv1_lat_suite_d_d3_15_replay.json.gz",
+    "replay_solver_events": [
+      {
+        "decision_frame_zero_based": 305,
+        "fallback": true,
+        "halfspaces_M": 10,
+        "physics_tick": 4880,
+        "residual": 1.3076405203094055e-07,
+        "status": "residual_exceeded"
+      }
+    ]
+  }
+}

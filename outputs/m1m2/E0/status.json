@@ -1,0 +1,15 @@
+{
+  "status": "PHASE_COMPLETE",
+  "step": 5000,
+  "group": "E0",
+  "training_outcomes": {
+    "success": 13
+  },
+  "counts": {
+    "3": 1797,
+    "1": 341,
+    "2": 1448,
+    "0": 1414
+  },
+  "feature_norms": {}
+}

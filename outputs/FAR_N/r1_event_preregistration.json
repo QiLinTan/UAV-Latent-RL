@@ -1,0 +1,12 @@
+{
+  "reason": "Nominal scripted anchor can occur before P engages. Supplement obstacle anchor coverage without changing the declared candidate evidence thresholds.",
+  "count": 60,
+  "scenes": [
+    "front",
+    "side",
+    "narrow"
+  ],
+  "cases": "indices 100–109 for train and dev; disjoint geometry seeds",
+  "selection": "first parent preview correction >0.075 m/s after step 12, else maximum observed over up to 40 scripted decisions",
+  "gate": "use the unchanged original standard for candidate benefit and safety; report nominal and event samples separately"
+}

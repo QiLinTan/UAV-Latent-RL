@@ -1,0 +1,62 @@
+{
+  "hypotheses": [
+    "single-shot gain at 3 seconds transfers to new geometries",
+    "relative corrections held for more decisions add benefit over one shot",
+    "gain cannot be attributed solely to holding the parent command"
+  ],
+  "splits": {
+    "development": "42 new seeds; 10+10 side single and multi, 10 narrow, 6 front, 6 cruise",
+    "confirmation": "42 disjoint new seeds with identical class counts; accessed only after locking strategy and duration",
+    "whole_rollout": "first four ordinal maps per side_single/side_multi/narrow and first two per front/cruise; specified before outcomes",
+    "historical": "old fixtures only for engineering checks; fixed 40 and sealed test maps unused"
+  },
+  "K": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    15
+  ],
+  "fixed_clock": [
+    0.2,
+    0.5,
+    1,
+    2,
+    3
+  ],
+  "post_handoff_seconds": 2,
+  "anchor": "scripted x cruise, select first frozen-parent P-preview correction >.075 m/s starting at 12 cycles, otherwise the maximum up to cycle 36; cruise fixed 15",
+  "candidates": [
+    "rotate-30",
+    "rotate-15",
+    "rotate+15",
+    "rotate+30",
+    "tangent_left",
+    "tangent_right"
+  ],
+  "scope": "independent frozen comparison, one adjustment window per episode, no training or deployment",
+  "safety": {
+    "min_clearance_m": 0.1,
+    "max_clearance_loss_m": 0.025,
+    "severe_max": 0,
+    "p_fallback_max": 0
+  },
+  "outcome": {
+    "primary_gain_m_3s": 0.06,
+    "harm_threshold_m_3s": -0.06,
+    "paired_unit": "one independently generated fixture",
+    "select": "average safe win rate on three target strata with one vote per map; sort by hit fraction, then fewer unsafe/negative, then median gain, shorter duration, alphabetical. Separately lock the best one-shot. Use no confirmation outcome during lock.",
+    "confirm_gate": {
+      "safety_fraction_min": 0.9,
+      "target_hit_fraction_min": 0.3,
+      "target_harm_fraction_max": 0.2,
+      "median_gain_gt_m": 0,
+      "at_least_three_safe_wins_in_one_side_class": true,
+      "severe_requirement": "no severe events or P fallback in confirmation for a retained rule",
+      "cruise_primary": "no >.06m negative case and no safety loss",
+      "full_gate": "no parent-success case lost, no severe/P fallback, common arrival time increase <=5%, report path and stall"
+    },
+    "duration_claim": "compare winner to same operator K1 as well as best locked K1; added-duration signal requires at least +.015 m median gain vs same operator K1 and no greater harmful fraction. Paired CIs exploratory."
+  }
+}
